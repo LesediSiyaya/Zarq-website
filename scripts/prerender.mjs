@@ -96,7 +96,7 @@ const digitalService = {
   email: c.contact.email,
   telephone: '+27730286401',
   priceRange: `R${Math.min(...allPrices).toLocaleString('en-US')} – R${Math.max(...allPrices).toLocaleString('en-US')}`,
-  availableChannel: { '@type': 'ServiceChannel', serviceUrl: url('/contact'), name: 'Online and in Matatiele' },
+  contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: c.contact.email, telephone: '+27730286401', url: url('/contact'), areaServed: 'ZA', availableLanguage: 'en' },
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'ZARQ Digital services',
