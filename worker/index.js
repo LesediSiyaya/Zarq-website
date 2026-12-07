@@ -20,6 +20,44 @@ export default {
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);
     }
+    if (url.pathname.startsWith('/social/') && url.pathname.endsWith('.mp4')) {
+      return serveVideo(request, env);
+    }
     return env.ASSETS.fetch(request);
   },
 };
+
+// Videos in /social/ are fetched by scheduling tools (Buffer, Instagram), which check the
+// file size with a HEAD request and download in byte ranges. Answer both properly.
+async function serveVideo(request, env) {
+  const asset = await env.ASSETS.fetch(new Request(request.url, { method: 'GET' }));
+  if (!asset.ok) return asset;
+  const body = await asset.arrayBuffer();
+  const size = body.byteLength;
+  const headers = new Headers({
+    'Content-Type': 'video/mp4',
+    'Accept-Ranges': 'bytes',
+    'Cache-Control': 'public, max-age=3600',
+  });
+  const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('Range') || '');
+  let start = 0;
+  let end = size - 1;
+  let status = 200;
+  if (range && (range[1] || range[2])) {
+    if (range[1]) {
+      start = Number(range[1]);
+      if (range[2]) end = Math.min(Number(range[2]), size - 1);
+    } else {
+      start = Math.max(size - Number(range[2]), 0);
+    }
+    if (start > end || start >= size) {
+      headers.set('Content-Range', `bytes */${size}`);
+      return new Response(null, { status: 416, headers });
+    }
+    status = 206;
+    headers.set('Content-Range', `bytes ${start}-${end}/${size}`);
+  }
+  headers.set('Content-Length', String(end - start + 1));
+  const payload = request.method === 'HEAD' ? null : body.slice(start, end + 1);
+  return new Response(payload, { status, headers });
+}
