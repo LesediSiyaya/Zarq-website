@@ -30,7 +30,7 @@ export const pages: PageMeta[] = [
     name: 'Programmes',
     title: 'Coding, AI & STEM Classes for Youth in Matatiele',
     description:
-      'Practical coding, robotics, AI, web development and digital skills for young people in Matatiele and online, through ZARQ Academy, learner tracks, Labs and ZARQ Hub.',
+      'Practical coding, robotics, AI and web skills for young people in Matatiele and online, through ZARQ Academy, learner tracks, Labs and ZARQ Hub.',
   },
   {
     path: '/digital',
@@ -61,7 +61,7 @@ export const pages: PageMeta[] = [
     parent: '/programmes',
     title: 'Free Coding Classes for Kids & Youth in Matatiele',
     description:
-      'Free coding, robotics, AI and web development classes for young people aged 5 and up, in Matatiele and online. Devices and kits provided. Register your interest.',
+      'Free coding, robotics, AI and web classes for ages 5 and up, in Matatiele and online. Devices and kits provided. Register your interest today.',
   },
   {
     path: '/programmes/digital-kindness',
@@ -69,7 +69,7 @@ export const pages: PageMeta[] = [
     parent: '/programmes',
     title: 'Digital Kindness: Online Safety & Responsible AI for Youth',
     description:
-      'Part of every ZARQ class: kindness online, digital wellbeing, responsible AI, online safety and using technology for good. Free for learners in Matatiele and online.',
+      'Part of every ZARQ class: kindness online, wellbeing, responsible AI, online safety and tech for good. Free for learners in Matatiele and online.',
   },
   {
     path: '/partners',
@@ -109,7 +109,7 @@ export const pages: PageMeta[] = [
     path: '/privacy',
     name: 'Privacy Policy',
     title: 'Privacy Policy',
-    description: 'How ZARQ collects, uses and protects your personal information, in line with POPIA.',
+    description: 'How ZARQ collects, uses, stores and protects your personal information under POPIA, your rights over your data, and how to contact us about it.',
   },
   {
     path: '/404',
