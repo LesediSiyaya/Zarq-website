@@ -3,8 +3,8 @@
 ## Stack
 - Vite 6 + React 18 + react-router 7 SPA, Tailwind v4. Build-time prerender (`scripts/prerender.mjs`) writes flat HTML per route (`dist/about.html`, `dist/programmes/digital-kindness.html`), plus sitemap, robots.txt, llms.txt, llms-full.txt and JSON-LD (Organization with legalName/identifier, Service/Offer, FAQPage, breadcrumbs).
 - Hosting: Cloudflare Worker **"zarq"** (Workers Builds from `main`), `wrangler.jsonc`, assets from `./dist`, `run_worker_first`. `worker/index.js` 301-redirects any other host to zarq.co.za. Custom domains zarq.co.za and www. Old Pages project novatechhub.pages.dev redirects too.
-- DNS on Cloudflare, domain registered at xneelo. Email on Zoho (MX/SPF/DKIM set; DMARC suggested: `_dmarc` TXT `v=DMARC1; p=none; rua=mailto:admin@zarq.co.za`).
-- Forms: Web3Forms (`src/app/components/zarq/web3forms.ts`), delivers to admin@zarq.co.za, honeypot field. Web3Forms rejects datacenter IPs, so the owner tests forms on the live site.
+- DNS on Cloudflare, domain registered at xneelo. Email on Zoho (MX/SPF/DKIM set; DMARC live in monitor mode: `_dmarc` TXT `v=DMARC1; p=none; rua=mailto:admin@zarq.co.za`).
+- Forms: Web3Forms (`src/app/components/zarq/web3forms.ts`), delivers to admin@zarq.co.za (same Zoho inbox as info@; keep it), honeypot field. Web3Forms rejects datacenter IPs, so the owner tests forms on the live site.
 - Analytics: GA4 G-ML4HXH48R0, loads only after consent (`analytics.ts`, localStorage `zarq_analytics_consent`). Events: generate_lead, sign_up, whatsapp_click, partner_pack_download.
 - Search Console verified for zarq.co.za; sitemap https://zarq.co.za/sitemap.xml.
 
