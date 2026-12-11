@@ -66,7 +66,7 @@ const globalGraph = [
     '@type': 'Person',
     '@id': FOUNDER,
     name: c.founder.name,
-    jobTitle: 'Founder',
+    jobTitle: 'Founder & Director',
     image: `${SITE_URL}${c.founder.photo}`,
     worksFor: { '@id': ORG },
     description:

@@ -5,7 +5,7 @@ The single source of website copy is `src/app/components/zarq/content.ts`. When 
 ## Company
 - Legal name: **ZARQ (PTY) LTD**, CIPC reg. no. **2026/828877/07**
 - **Level 1 B-BBEE contributor, 135% procurement recognition** (sworn affidavit, renewed yearly)
-- Founder: **Lesedi Siyaya** (she/her). BSc Information Technology, business analysis, websites, apps, UI/UX, digital products, AI. Headshot: `public/founder-lesedi-headshot.jpg`.
+- Founder: **Lesedi Siyaya** (she/her), title **Founder & Director**. BSc Information Technology, business analysis, websites, apps, UI/UX, digital products, AI. Headshot: `public/founder-lesedi-headshot.jpg`.
 - Based in Maluti, Matatiele, Eastern Cape. ZARQ Digital works online across South Africa.
 - Public email **info@zarq.co.za** · Phone/WhatsApp 073 028 6401 · Instagram @zarq_sa · Website zarq.co.za
 - Email (Zoho, one mailbox): admin@ is the login and service-account address (never publish it); lesedi@ and info@ are aliases in the same inbox. Default From is lesedi@ ("Lesedi Siyaya"); info@ sends as "ZARQ", admin@ as "ZARQ Admin". Signatures in Zoho: "Lesedi - Full" (lesedi@ new mail), "ZARQ - Short (replies)", "ZARQ Info", "ZARQ Admin". Text-only HTML, Georgia/Arial fallbacks, title **Founder & Director**, no address line. Zoho's signature API returns 500 when updating with assign fields; create a new signature instead.

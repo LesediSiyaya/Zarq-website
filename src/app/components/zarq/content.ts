@@ -27,7 +27,7 @@ export const company = {
 
 export const founder = {
   name: 'Lesedi Siyaya',
-  role: 'Founder, ZARQ',
+  role: 'Founder & Director, ZARQ',
   photo: '/founder-lesedi-headshot.jpg',
   photoAlt: 'Lesedi Siyaya, founder of ZARQ',
 };
