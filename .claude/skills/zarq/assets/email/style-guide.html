@@ -1,0 +1,195 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IS;src:url(../../../../../public/fonts/instrument-serif-400.woff2)}
+@font-face{font-family:IS;font-style:italic;src:url(../../../../../public/fonts/instrument-serif-400-italic.woff2)}
+@font-face{font-family:G;font-weight:400;src:url(../../../../../public/fonts/geist-400.woff2)}
+@font-face{font-family:G;font-weight:500;src:url(../../../../../public/fonts/geist-500.woff2)}
+@font-face{font-family:G;font-weight:600;src:url(../../../../../public/fonts/geist-600.woff2)}
+@font-face{font-family:GM;src:url(../../../../../public/fonts/geist-mono-500.woff2)}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:G;color:#0B0F19;font-size:9.6pt;line-height:1.45}
+.pg{width:210mm;height:297mm;padding:15mm 16mm 13mm;position:relative;background:#FAFAF7;page-break-after:always;overflow:hidden}
+.pg:last-child{page-break-after:auto}
+.eb{font-family:GM;font-size:7pt;letter-spacing:.22em;text-transform:uppercase;color:#8A3B62}
+.pill{display:inline-block;border:1px solid #8A3B62;border-radius:99px;padding:2px 9px}
+h1{font-family:IS;font-weight:400;font-size:36pt;line-height:1;margin:8px 0 6px;letter-spacing:-.01em}
+h1 i{color:#8A3B62}
+h2{font-family:IS;font-weight:400;font-size:17pt;line-height:1.1;margin:0 0 6px}
+h2 i{color:#8A3B62}
+.lead{font-size:10.5pt;color:#374151;max-width:150mm;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px}
+.card{background:#fff;border:1px solid #EDE7EA;border-radius:10px;padding:10px 12px}
+.blush{background:#FFF1F6;border-color:#FFC8DD}
+.ink{background:#0B0F19;color:#F5F5F4;border:0}
+.ink .eb{color:#FFC8DD}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;vertical-align:top;padding:4px 6px 4px 0;border-bottom:1px solid #F0EAED;font-size:9pt}
+th{font-family:GM;font-weight:500;font-size:6.6pt;letter-spacing:.16em;text-transform:uppercase;color:#6B7280}
+tr:last-child td{border-bottom:0}
+ul{margin:4px 0 0;padding-left:14px} li{margin:2px 0}
+.do,.dont{font-family:GM;font-size:6.6pt;letter-spacing:.14em;text-transform:uppercase;padding:1px 6px;border-radius:99px;margin-right:4px}
+.do{background:#E7F6EC;color:#1E6B3A}.dont{background:#FDE8EC;color:#9F1D3B}
+.ex{display:block;margin:3px 0 6px;color:#374151}
+.q{font-family:IS;font-style:italic;font-size:11pt;color:#8A3B62}
+.foot{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font-family:GM;font-size:6.5pt;letter-spacing:.18em;text-transform:uppercase;color:#9CA3AF}
+.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55}
+.mono{font-family:GM;font-size:8pt}
+.chk li{list-style:none;margin-left:-14px}
+.chk li:before{content:"\25A2  ";color:#8A3B62}
+</style></head><body>
+
+<div class="pg">
+<div class="blob" style="width:70mm;height:70mm;background:#FFC8DD;right:-18mm;top:-22mm"></div>
+<div class="blob" style="width:50mm;height:50mm;background:#E7C6FF;right:28mm;top:-20mm"></div>
+<div style="position:relative">
+<div class="eb"><span class="pill">ZARQ · Email style guide · v1.0</span></div>
+<h1>How ZARQ <i>sounds in the inbox.</i></h1>
+<p class="lead">Every email is a small piece of the brand. Keep it warm, clear and useful: smart with tech, kind with people. This page covers which address to use, how we write, and what to check before sending.</p>
+</div>
+
+<div class="grid" style="position:relative">
+<div class="card" style="grid-column:1/3">
+<div class="eb" style="margin-bottom:4px">01 · Which address, when</div>
+<table>
+<tr><th style="width:30%">Address</th><th style="width:18%">Shows as</th><th>Use it for</th></tr>
+<tr><td><b>lesedi@zarq.co.za</b><br><span style="color:#6B7280">default</span></td><td>Lesedi Siyaya</td><td>Clients, quotes, projects, partners, sponsors, schools. Anything where a person-to-person relationship matters.</td></tr>
+<tr><td><b>info@zarq.co.za</b><br><span style="color:#6B7280">public</span></td><td>ZARQ</td><td>General enquiries, parents and class registrations, replies from the website and Instagram. Signs off as “The ZARQ team”.</td></tr>
+<tr><td><b>admin@zarq.co.za</b><br><span style="color:#6B7280">private</span></td><td>ZARQ Admin</td><td>Logins and service accounts only (Zoho, Cloudflare, Google, Buffer, domain). Never publish it and don’t use it for client mail.</td></tr>
+</table>
+<div style="margin-top:5px;color:#6B7280;font-size:8.6pt">All three land in the same inbox. Before you send, check the From line and switch it if needed.</div>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">02 · Our voice</div>
+<div class="q" style="margin-bottom:5px">Warm, clear, a little youthful. Never try-hard.</div>
+<ul>
+<li><b>Human first.</b> Write like you’d speak to a respected client across a table.</li>
+<li><b>Short and plain.</b> One idea per paragraph, 2–3 sentences each.</li>
+<li><b>Light energy.</b> “Welcome aboard!” or “Free, no catch” is fine. One exclamation mark per email, at most.</li>
+<li><b>Helpful, not salesy.</b> Explain options; let people decide.</li>
+<li><b>No emojis or slang</b> with clients, partners or schools.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">03 · Say it like this</div>
+<span class="do">Do</span> It was great chatting with you about your website.<span class="ex"></span>
+<span class="dont">Avoid</span> Further to our telephonic discussion of the above…<span class="ex"></span>
+<span class="do">Do</span> Just reply “Let’s go” and I’ll send the invoice.<span class="ex"></span>
+<span class="dont">Avoid</span> Kindly revert at your earliest convenience.<span class="ex"></span>
+<span class="do">Do</span> Dates are being finalised. You’ll be the first to know.<span class="ex"></span>
+<span class="dont">Avoid</span> Classes start soon!!! 🎉🎉<span class="ex"></span>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">04 · Shape of every email</div>
+<ol style="margin:4px 0 0;padding-left:15px">
+<li><b>Greeting:</b> “Hi [first name],” (“Dear” only for formal or government contacts)</li>
+<li><b>Why you’re writing,</b> in the first line</li>
+<li><b>The details,</b> as short paragraphs or a short list</li>
+<li><b>One clear next step:</b> what they do, and what you’ll do</li>
+<li><b>Sign-off</b>, then the signature (added automatically)</li>
+</ol>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">05 · Subject lines</div>
+<ul>
+<li>Say what’s inside, in under 60 characters.</li>
+<li>Name the project or person: <span class="mono">Here’s your quote: Thandi’s Salon website</span></li>
+<li>Sentence case, no ALL CAPS, no “URGENT”, no emojis.</li>
+<li>Keep the thread’s subject when replying.</li>
+</ul>
+</div>
+</div>
+<div class="foot"><span>ZARQ (PTY) LTD · Reg. 2026/828877/07</span><span>01 / 02</span></div>
+</div>
+
+<div class="pg">
+<div class="grid">
+<div class="card">
+<div class="eb" style="margin-bottom:4px">06 · Sign-offs</div>
+<table>
+<tr><td style="width:44%">Quotes, follow-ups</td><td>Speak soon,</td></tr>
+<tr><td>New clients, good news</td><td>Excited for this,</td></tr>
+<tr><td>Parents and learners</td><td>See you soon,</td></tr>
+<tr><td>Partners, sponsors, formal</td><td>Warm regards,</td></tr>
+<tr><td>Everyday replies</td><td>Thanks, / Kind regards,</td></tr>
+</table>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">07 · Look and format</div>
+<ul>
+<li>Use Zoho’s default font. Don’t add colours, big text or images in the body.</li>
+<li>Bold only the one thing people must not miss.</li>
+<li>Links: write the real address (<span class="mono">zarq.co.za/contact</span>), not “click here”.</li>
+<li>Signatures are set per address. Don’t paste extra logos or banners.</li>
+</ul>
+</div>
+
+<div class="card blush" style="grid-column:1/3">
+<div class="eb" style="margin-bottom:4px">08 · Brand facts: always get these right</div>
+<div class="grid" style="gap:2px 16px">
+<ul style="margin:0">
+<li>Always <b>ZARQ</b> in capitals. Never “Zarq”.</li>
+<li>Legal name: <b>ZARQ (PTY) LTD</b>, reg. no. 2026/828877/07.</li>
+<li>B-BBEE: <b>Level 1 contributor</b>, 135% procurement recognition. Say “contributor”, never “certified”.</li>
+<li>Lesedi’s title: <b>Founder &amp; Director</b>.</li>
+</ul>
+<ul style="margin:0">
+<li>Prices are <b>excl. VAT</b>, and match the website. Say “launch prices”, with no end date until one is decided.</li>
+<li>Classes: free, ages 5+, Matatiele and online. Start date: “being finalised”.</li>
+<li>No made-up results, numbers, quotes or testimonials. Statistics always name their source.</li>
+</ul>
+</div>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">09 · Attachments</div>
+<ul>
+<li>Send PDFs, not Word files.</li>
+<li>Name files clearly:<br><span class="mono">ZARQ_Quote_ClientName_2027-01.pdf</span></li>
+<li><b>Partner pack:</b> attach it, or link <span class="mono">zarq.co.za/zarq-partner-pack.pdf</span></li>
+<li>Mention every attachment in the email body.</li>
+<li>Over 10 MB? Share a link instead.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">10 · Safety and privacy (POPIA)</div>
+<ul>
+<li>Banking details go on the <b>invoice</b> only. If anyone “changes” their bank details by email, call them first.</li>
+<li>Email several parents at once? Put them in <b>BCC</b>.</li>
+<li>Never share a learner’s details, photos or progress without the parent’s consent.</li>
+<li>Never send passwords or one-time codes by email.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="eb" style="margin-bottom:4px">11 · Templates in Zoho</div>
+<table>
+<tr><td style="width:56%">Here’s your quote</td><td>lesedi@</td></tr>
+<tr><td>Welcome aboard! What happens next</td><td>lesedi@</td></tr>
+<tr><td>You’re on the list (classes)</td><td>info@</td></tr>
+<tr><td>Partnership introduction</td><td>lesedi@</td></tr>
+</table>
+<div style="margin-top:4px;color:#6B7280;font-size:8.6pt">New Mail → Templates. Replace every yellow [bracket] before sending.</div>
+</div>
+
+<div class="card ink">
+<div class="eb" style="margin-bottom:5px">12 · Before you hit send</div>
+<ul class="chk" style="margin:0">
+<li>Right <b>From</b> address and signature?</li>
+<li>Name spelled correctly? No [brackets] left?</li>
+<li>Prices, dates and facts match the website?</li>
+<li>Attachments actually attached?</li>
+<li>One clear next step?</li>
+<li>Would you be happy if this was forwarded?</li>
+</ul>
+</div>
+</div>
+<div style="margin-top:12px;font-family:IS;font-size:15pt">Smart with tech. <i style="color:#8A3B62">Kind with people.</i></div>
+<div class="foot"><span>ZARQ · Email style guide · v1.0 · December 2026</span><span>02 / 02</span></div>
+</div>
+</body></html>
