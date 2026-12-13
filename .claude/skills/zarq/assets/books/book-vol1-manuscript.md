@@ -3457,7 +3457,7 @@ Chommie's distance sensor noticed it. Chommie stopped. Turned. Rolled forward. T
 
 Lwazi looked at the program. He looked at Chommie. He looked at the program again, his eyes moving slowly down each line.
 
-"I think," he said, "it's because after it turns, nothing tells it to turn *back*. Step three needs another step."
+"There's a bug in here," he said. "I can feel it. Give me a week."
 
 Everyone stared at him.
 
