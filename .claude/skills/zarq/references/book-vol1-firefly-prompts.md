@@ -92,6 +92,15 @@ Front view only plus three expressions; **3:2 landscape**.
 - [ ] Same style as the approved style test.
 - [ ] Older children (12–14) wouldn't find it babyish.
 
+## Approved so far
+
+| Code | Firefly file | Status |
+|---|---|---|
+| V1-A1-storeroom-v2 | Inside a small, dusty storeroom … goT | Approved as style reference (13 Dec 2026). Chommie, crew and hands checked at full size. **To do later:** remove the words "Community Hall", "Old Chairs" and "Hall Supplies" with Generative fill. |
+| V1-A2-eishloop | Simple clean line diagram six ro … YJK | Approved. Predict sits at the top; steps run clockwise. |
+
+Rejected: the first storeroom (Chommie had an arm), the Eish Loop version BNu (loop starts at Explain), and "Create a cartoon illustration…" (readable signs, humanoid robot, Ayanda without her wheelchair).
+
 ## Notes for review
 
 - Wheels: the chapters give Chommie wheels from the start (Chapter 2: "motors and wheels"), but the bible says Volume 1 "gains a light sensor eye and wheels". The prompts follow the chapters. The bible line has been updated to match.
