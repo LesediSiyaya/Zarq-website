@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:794,height:1123}});
+await p.goto('file://'+process.argv[2]);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);
+const info=await p.evaluate(()=>{const pages=[...document.querySelectorAll('.page')];
+ const over=pages.map((pg,i)=>{const pr=pg.getBoundingClientRect();const ft=pg.querySelector('.foot').getBoundingClientRect().top;let maxb=0;
+  pg.querySelectorAll('*').forEach(e=>{if(e.closest('.foot'))return;const r=e.getBoundingClientRect();if(r.height)maxb=Math.max(maxb,r.bottom)});return {page:i+1,gap:Math.round(ft-maxb)}});
+ const f=[...document.querySelectorAll('[data-f]')].map(e=>{const pg=e.closest('.page');const i=pages.indexOf(pg);const pr=pg.getBoundingClientRect();const r=e.getBoundingClientRect();
+  return {n:e.dataset.f,t:e.dataset.t,p:i,x:r.left-pr.left,y:r.top-pr.top,w:r.width,h:r.height}});return {over,f}});
+fs.writeFileSync('fields.json',JSON.stringify(info.f));console.log(JSON.stringify(info.over));
+await p.pdf({path:'design.pdf',format:'A4',printBackground:true,preferCSSPageSize:true});
+for(let i=0;i<8;i++){} await b.close();})();
