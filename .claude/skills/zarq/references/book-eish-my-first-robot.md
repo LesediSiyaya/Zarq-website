@@ -58,6 +58,9 @@ Maluti View: a fictional neighbourhood inspired by the Matatiele area (mountains
 ### Supporting adults
 - Mam' Zola: the club facilitator. Safety first, asks good questions, never gives the answer straight away.
 - Gogo Mabandla: Lwazi's grandmother. Sharp, funny, sceptical of robots until the crew helps with her groceries.
+- Mr Dube: owns the spaza shop on the crew's walk home. Practical and warm; happy to let robots do the heavy lifting, but believes the counter is about people. First appears in Chapter 4.
+  Look: older man, flat cap, apron, friendly smile; hand-painted shop sign with no real brand names.
+- Aunt Mpho: Naledi's aunt, a nurse at the big hospital in the city. First appears in Chapter 3.
 
 ## Tone guide
 - Write to "you", like a patient, funny older mentor.
