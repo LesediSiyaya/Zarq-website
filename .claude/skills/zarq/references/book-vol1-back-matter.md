@@ -325,6 +325,6 @@ Next stop: Volume 2, *Sharp Sharp, Robot!*
 - The glossary is generated from every chapter's "New words, no stress" table (157 words), plus "inventor" and "simulation" from the bible glossary because the front matter uses them (marked "Intro"), 159 in all. Where a word was defined in more than one chapter, one definition was chosen or merged: input, output, debug, predict and iteration were merged; bug uses the Chapter 15 version; controller, program and calibrate use their first definition.
 - Bible glossary words not in any chapter table: "power source" and "hydraulic" (Chapter 7 teaches "hydraulics"). Left out; add them if wanted.
 - Sesotho and isiXhosa columns are blank on purpose, for first-language speakers to fill in and a second reviewer to check.
-- Materials list "Reusable putty" is used instead of a brand name. Chapters 7, 17 and 18 still say "Prestik"; see the editorial review.
+- "Reusable putty" is used instead of the brand name Prestik throughout (Chapters 7, 17, 18 and the materials list).
 - Safety: swallowed button battery and magnet warnings are standard child-safety guidance. A safety reviewer should check the final wording before print.
 - The certificate says "not a formal qualification" and does not claim accreditation. If ZARQ later issues certificates through an accredited programme, change the wording then.

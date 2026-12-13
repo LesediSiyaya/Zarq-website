@@ -189,7 +189,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Fact-checked December 2026 (all confirmed): spider legs extended by hydraulic pressure (haemolymph) because some leg joints lack extensor muscles, and dead spiders curl their legs; TLB/excavator arms use hydraulic cylinders; car brakes are hydraulic. Syringe size and force (smaller piston = more force on the bigger one per Pascal's principle) matches the Level Up answer.
 - Sources: https://news.rice.edu/news/2022/rice-engineers-get-grip-necrobotic-spiders
 - New supporting character: **Bra Sipho**, TLB operator (one scene). Add to the bible if approved.
-- Safety: syringes without needles only, new from a pharmacy; adult cuts thick cardboard; water spills only. "Prestik" is a common South African name for reusable adhesive putty; swap for "reusable putty" if brand names are to be avoided.
+- Safety: syringes without needles only, new from a pharmacy; adult cuts thick cardboard; water spills only. "Reusable putty" is used instead of the brand name Prestik (decided Dec 2026).
 - The brief named a "syringe-and-straw" arm. Tubing is recommended because straws leak; the straw option is kept as a fallback.
 - Forward references: Chapter 8 (energy and batteries), Chapter 17 (Cardboard Champion uses this arm).
 - Build level: whole chapter is Cardboard Model. No electricity.
@@ -452,7 +452,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Fact-checked December 2026 (all confirmed): corrugated board's fluting acting like arches/columns; cardboard furniture strong enough to sit on exists; clay models used in car design.
 - Sources: general engineering knowledge (corrugated fluting, cardboard furniture, clay modelling in car design are widely documented). No dated or numeric claims in the text.
 - Safety: adults cut thick card with craft knives, cut skewer tips and make holes; child-safe scissors only for learners; glue guns only low-temperature and with an adult.
-- "Prestik" is a South African brand name for reusable putty; consider "reusable putty" if brand names are to be avoided.
+- "Reusable putty" is used instead of the brand name Prestik (decided Dec 2026).
 - The cool drink boxes and chips boxes in the illustrations must not show real brands.
 - Forward references: Chapter 18 (brushbot), Chapter 21 (Kasi Sweeper and litter), Part 9 (showcase).
 - Build level: Cardboard Model with Adult needed for cutting.
@@ -480,7 +480,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Sources: https://arxiv.org/abs/1302.5952
 - **Change from the original plan:** the brief described a toothbrush-head brushbot. Toothbrush-head brushbots normally use coin cells, which this book does not allow. This version uses a hand-sized scrubbing brush that can carry a 2 × AA holder. A toothbrush-head version could appear in a facilitator's guide only if a safe AA-powered design is tested first.
 - Safety: adult present throughout; secure weights; covered vibration motors preferred for younger groups; AA only; hair tied back.
-- Prestik: consider "reusable putty" if brand names are to be avoided.
+- "Reusable putty" is used instead of the brand name Prestik (decided Dec 2026).
 - Forward references: Chapter 19 (programming a real robot).
 - Build level: Real Robot with Adult needed.
 - Estimated class time: one 90-minute session.
@@ -772,6 +772,6 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - The glossary is generated from every chapter's "New words, no stress" table (157 words), plus "inventor" and "simulation" from the bible glossary because the front matter uses them (marked "Intro"), 159 in all. Where a word was defined in more than one chapter, one definition was chosen or merged: input, output, debug, predict and iteration were merged; bug uses the Chapter 15 version; controller, program and calibrate use their first definition.
 - Bible glossary words not in any chapter table: "power source" and "hydraulic" (Chapter 7 teaches "hydraulics"). Left out; add them if wanted.
 - Sesotho and isiXhosa columns are blank on purpose, for first-language speakers to fill in and a second reviewer to check.
-- Materials list "Reusable putty" is used instead of a brand name. Chapters 7, 17 and 18 still say "Prestik"; see the editorial review.
+- "Reusable putty" is used instead of the brand name Prestik throughout (Chapters 7, 17, 18 and the materials list).
 - Safety: swallowed button battery and magnet warnings are standard child-safety guidance. A safety reviewer should check the final wording before print.
 - The certificate says "not a formal qualification" and does not claim accreditation. If ZARQ later issues certificates through an accredited programme, change the wording then.

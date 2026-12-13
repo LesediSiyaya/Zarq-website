@@ -1877,7 +1877,7 @@ Lights, speakers and screens are **outputs** too. They don't move anything, but 
 
 > [Adult needed] An adult cuts any thick cardboard with a craft knife, and checks that the syringes have **no needles**. Never use a syringe with a needle, or one that has been used for medicine.
 
-> **No tubing?** A drinking straw can work if you seal both ends very tightly with tape or Prestik, but it may leak. Tubing works best.
+> **No tubing?** A drinking straw can work if you seal both ends very tightly with tape or reusable putty, but it may leak. Tubing works best.
 
 ### Steps
 1. **Fill the system.** Push one syringe plunger all the way in. Put its tip in the water and pull the plunger out halfway to suck up water. Do the same with the second syringe, but push its plunger all the way in, so it is empty.
@@ -4379,7 +4379,7 @@ Cardboard is one of the best materials for a first robot model. It's free or che
 1. Measure and draw your base on strong card, following your blueprint. A good starter size is about 20 cm × 12 cm.
 2. Make it strong: glue two layers together with the tubes running in different directions.
 3. **Make the axles:** tape two wider straws across the underside, one near the front and one near the back. Slide a skewer through each.
-4. **Make the wheels:** an adult makes a small hole in the centre of each bottle cap. Push the caps onto the ends of the skewers. A blob of Prestik or a tight wrap of tape on the skewer stops them sliding off.
+4. **Make the wheels:** an adult makes a small hole in the centre of each bottle cap. Push the caps onto the ends of the skewers. A blob of reusable putty or a tight wrap of tape on the skewer stops them sliding off.
 5. **Test:** put it on the floor and give it a gentle push. Does it roll straight? If not, check that the axles are straight across.
 
 **Add the body and a moving part (choose one):**
@@ -4628,7 +4628,7 @@ It has no sensors and no controller. So is it a robot? Not quite by our Chapter 
 - A **scrubbing brush** about the size of your hand, with bristles that lean or can be bent to lean slightly one way (a nail brush or a small dish brush works well)
 - A **2 × AA battery holder** with wires, ideally with an on/off switch, and 2 AA batteries
 - A **small DC motor** (1.5–3 V hobby motor) **plus** an off-centre weight, **or** a small ready-made vibration motor that works on 1.5–3 V
-- For the weight: a small blob of Prestik, a piece of cork or a small bead pushed onto the shaft, **slightly off-centre**
+- For the weight: a small blob of reusable putty, a piece of cork or a small bead pushed onto the shaft, **slightly off-centre**
 - Double-sided foam tape or strong tape
 - Small cable ties or rubber bands
 - Googly eyes, pipe cleaners and paper for decorating (optional)

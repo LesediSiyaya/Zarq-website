@@ -110,7 +110,7 @@ It has no sensors and no controller. So is it a robot? Not quite by our Chapter 
 - A **scrubbing brush** about the size of your hand, with bristles that lean or can be bent to lean slightly one way (a nail brush or a small dish brush works well)
 - A **2 × AA battery holder** with wires, ideally with an on/off switch, and 2 AA batteries
 - A **small DC motor** (1.5–3 V hobby motor) **plus** an off-centre weight, **or** a small ready-made vibration motor that works on 1.5–3 V
-- For the weight: a small blob of Prestik, a piece of cork or a small bead pushed onto the shaft, **slightly off-centre**
+- For the weight: a small blob of reusable putty, a piece of cork or a small bead pushed onto the shaft, **slightly off-centre**
 - Double-sided foam tape or strong tape
 - Small cable ties or rubber bands
 - Googly eyes, pipe cleaners and paper for decorating (optional)
@@ -281,7 +281,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Sources: https://arxiv.org/abs/1302.5952
 - **Change from the original plan:** the brief described a toothbrush-head brushbot. Toothbrush-head brushbots normally use coin cells, which this book does not allow. This version uses a hand-sized scrubbing brush that can carry a 2 × AA holder. A toothbrush-head version could appear in a facilitator's guide only if a safe AA-powered design is tested first.
 - Safety: adult present throughout; secure weights; covered vibration motors preferred for younger groups; AA only; hair tied back.
-- Prestik: consider "reusable putty" if brand names are to be avoided.
+- "Reusable putty" is used instead of the brand name Prestik (decided Dec 2026).
 - Forward references: Chapter 19 (programming a real robot).
 - Build level: Real Robot with Adult needed.
 - Estimated class time: one 90-minute session.

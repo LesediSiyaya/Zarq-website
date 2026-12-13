@@ -51,7 +51,7 @@ Maluti View: a fictional neighbourhood inspired by the Matatiele area (mountains
 ### Chommie · the robot mascot
 - A small robot the crew finds at the start of Volume 1 as a half-built project in the club's storeroom, and slowly finishes and upgrades through the series.
 - Personality: eager, polite, takes every instruction literally, which causes funny mix-ups that teach precise instructions. Says "Instruction received!" and, when confused, "Instruction unclear. Should I…?" Loves the word "sharp".
-- Grows with the series: Vol 1 gains a light sensor "eye" and wheels; Vol 2 gains a proper controller, obstacle sensor and a speaker; Vol 3 learns to recognise patterns (simple AI) and helps at the community showcase.
+- Grows with the series: Vol 1 (already on wheels when found) gains a light sensor "eye" and its first power-up; Vol 2 gains a proper controller, obstacle sensor and a speaker; Vol 3 learns to recognise patterns (simple AI) and helps at the community showcase.
 - Look: body made from a lunchbox-sized box, two wheels and a back caster, a round screen face that shows simple expressions (dot eyes, line mouth), one antenna with a bottle-cap tip, a small rose-coloured square "power dot" on its chest (from the ZARQ Q mark).
 - Rule: Chommie never does anything a real robot of that kind could not do. In story scenes it may speak (characters imagine its voice), but explanation boxes always describe what a real robot would do.
 
@@ -78,8 +78,8 @@ Maluti View: a fictional neighbourhood inspired by the Matatiele area (mountains
 ## Visual style guide
 - Look: modern illustrated activity book. Flat vector illustration with light paper texture; warm, realistic South African settings and diverse, true-to-life skin tones and hair. Characters expressive but not cartoonishly exaggerated, so 12–14-year-olds are not embarrassed.
 - Two art types, never mixed: story art (characters, scenes) and diagram art (clean line drawings, labelled, technically accurate, neutral colours with one highlight colour).
-- Colour: ZARQ base of Paper #F7F5F2 and Obsidian #0B0F19; Volume 1 lead colour Glacier Teal #A0D2D6 with supporting Heather Lavender #B3AAD2 and Quartz Rose #E4AEB1; one warm accent for highlights and safety notes, Sunrise Yellow #F2C14E (proposed, children's books only).
-- Type: headings in Outfit (rounded geometric, friendly); body in Geist at 13–14 pt with 1.5 line spacing for readability; dialogue in speech bubbles in Geist Medium.
+- Colour (approved Dec 2026): ZARQ neutrals as in the portfolio and website, Paper #FAFAF7 and Ink #0B0F19; Volume 1 accent Glacier Teal #A0D2D6 (Volume 2 lilac, Volume 3 rose), with small touches of Heather Lavender #B3AAD2 and Quartz Rose #E4AEB1; Sunrise Yellow #F2C14E for safety notes and the Eish box only (children's books only).
+- Type (approved Dec 2026): headings in Instrument Serif, with an italic accent-coloured half as in the ZARQ portfolio ("Yoh! What Even Is a *Robot?*"), big titles only; body in Geist at 13–14 pt with 1.5 line spacing for readability; small uppercase labels (PART 1 · CHAPTER 1, build-level tags, footers) in Geist Mono; dialogue in speech bubbles in Geist Medium.
 - Icons: Cardboard Model (box), Simulation (screen), Real Robot (lightning bolt); Starter (seedling); Level Up (up arrow); Adult needed (two hands); Eish Loop (six-step circle); Hawu! Fun Fact (exclamation burst); Sharp Sharp! checkpoint (badge).
 - Page types: chapter opener spread; concept page; Kasi conversation strip (comic panels); activity page with numbered steps and photos/illustrations of each step; write-and-draw boxes with lines; Eish box (yellow edge); Challenge accepted box (lavender edge); quick recap card; New words box.
 - Logo: ZARQ Q seal on the back cover and title page; small Q mark in page footers.

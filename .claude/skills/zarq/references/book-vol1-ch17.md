@@ -112,7 +112,7 @@ Cardboard is one of the best materials for a first robot model. It's free or che
 1. Measure and draw your base on strong card, following your blueprint. A good starter size is about 20 cm × 12 cm.
 2. Make it strong: glue two layers together with the tubes running in different directions.
 3. **Make the axles:** tape two wider straws across the underside, one near the front and one near the back. Slide a skewer through each.
-4. **Make the wheels:** an adult makes a small hole in the centre of each bottle cap. Push the caps onto the ends of the skewers. A blob of Prestik or a tight wrap of tape on the skewer stops them sliding off.
+4. **Make the wheels:** an adult makes a small hole in the centre of each bottle cap. Push the caps onto the ends of the skewers. A blob of reusable putty or a tight wrap of tape on the skewer stops them sliding off.
 5. **Test:** put it on the floor and give it a gentle push. Does it roll straight? If not, check that the axles are straight across.
 
 **Add the body and a moving part (choose one):**
@@ -283,7 +283,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Fact-checked December 2026 (all confirmed): corrugated board's fluting acting like arches/columns; cardboard furniture strong enough to sit on exists; clay models used in car design.
 - Sources: general engineering knowledge (corrugated fluting, cardboard furniture, clay modelling in car design are widely documented). No dated or numeric claims in the text.
 - Safety: adults cut thick card with craft knives, cut skewer tips and make holes; child-safe scissors only for learners; glue guns only low-temperature and with an adult.
-- "Prestik" is a South African brand name for reusable putty; consider "reusable putty" if brand names are to be avoided.
+- "Reusable putty" is used instead of the brand name Prestik (decided Dec 2026).
 - The cool drink boxes and chips boxes in the illustrations must not show real brands.
 - Forward references: Chapter 18 (brushbot), Chapter 21 (Kasi Sweeper and litter), Part 9 (showcase).
 - Build level: Cardboard Model with Adult needed for cutting.

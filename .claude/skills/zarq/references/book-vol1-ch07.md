@@ -106,7 +106,7 @@ Lights, speakers and screens are **outputs** too. They don't move anything, but 
 
 > [Adult needed] An adult cuts any thick cardboard with a craft knife, and checks that the syringes have **no needles**. Never use a syringe with a needle, or one that has been used for medicine.
 
-> **No tubing?** A drinking straw can work if you seal both ends very tightly with tape or Prestik, but it may leak. Tubing works best.
+> **No tubing?** A drinking straw can work if you seal both ends very tightly with tape or reusable putty, but it may leak. Tubing works best.
 
 ### Steps
 1. **Fill the system.** Push one syringe plunger all the way in. Put its tip in the water and pull the plunger out halfway to suck up water. Do the same with the second syringe, but push its plunger all the way in, so it is empty.
@@ -266,7 +266,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Fact-checked December 2026 (all confirmed): spider legs extended by hydraulic pressure (haemolymph) because some leg joints lack extensor muscles, and dead spiders curl their legs; TLB/excavator arms use hydraulic cylinders; car brakes are hydraulic. Syringe size and force (smaller piston = more force on the bigger one per Pascal's principle) matches the Level Up answer.
 - Sources: https://news.rice.edu/news/2022/rice-engineers-get-grip-necrobotic-spiders
 - New supporting character: **Bra Sipho**, TLB operator (one scene). Add to the bible if approved.
-- Safety: syringes without needles only, new from a pharmacy; adult cuts thick cardboard; water spills only. "Prestik" is a common South African name for reusable adhesive putty; swap for "reusable putty" if brand names are to be avoided.
+- Safety: syringes without needles only, new from a pharmacy; adult cuts thick cardboard; water spills only. "Reusable putty" is used instead of the brand name Prestik (decided Dec 2026).
 - The brief named a "syringe-and-straw" arm. Tubing is recommended because straws leak; the straw option is kept as a fallback.
 - Forward references: Chapter 8 (energy and batteries), Chapter 17 (Cardboard Champion uses this arm).
 - Build level: whole chapter is Cardboard Model. No electricity.
