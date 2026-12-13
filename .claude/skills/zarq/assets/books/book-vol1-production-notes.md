@@ -197,3 +197,79 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Part 4 (Chapter 9 onwards: instructions and sequences), Chapter 18 (brushbot, which also uses AA power), Chapter 22 (alarms).
 - Build level: Real Robot with Adult needed. Starter version is a no-electricity body game.
 - Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 9 · Step by Step: Instructions and Sequences
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 9.1 · Chapter opener.** Long hall: Mam' Zola, playing the robot with stiff arms, has walked past the table and is pressed against the far wall. Lwazi shouting "STOP!"; Naledi sitting on the floor laughing; Chommie at the door.
+- **IMG 9.2 · Sequence (diagram art).** Three numbered cards: socks, shoes, laces, with arrows. Below, the wrong order: a shoe with a sock pulled over the top.
+- **IMG 9.3 · Hawu! Ada Lovelace.** A woman in 1840s dress writing at a desk covered in papers with tables of numbers, a drawing of a large gear-filled calculating machine beside her. Respectful, not cartoonish.
+- **IMG 9.4 · Kasi conversation strip.** Four panels in Gogo Mabandla's kitchen as described in section 4: flour, a mixing bowl, a numbered recipe card in Naledi's hand; Gogo tapping her nose.
+- **IMG 9.5 · Sandwich robot.** A child "robot" solemnly rubbing a closed jam tub across a slice of bread while the Programmer facepalms. Blunt spreader on the table.
+- **IMG 9.6 · Back-to-back drawing.** Two children sitting back to back; one holding a simple house drawing, the other drawing something strange.
+- **IMG 9.7 · Ending.** Close-up of feet: Tumi's small shoes beside Mam' Zola's long shoes; Ayanda pointing; Chommie lying on its side after a high five.
+
+## Notes for review
+- Fact checks before print: Ada Lovelace's notes on the Analytical Engine were published in 1843 and included a method for calculating Bernoulli numbers; the Analytical Engine was designed by Charles Babbage but never completed. "Often called the first computer programmer" is the safe wording (some historians debate the title).
+- Food safety: peanut butter (from the original plan) replaced with jam or margarine because of nut allergies; cardboard props offered as an alternative. Blunt knives or spreaders only.
+- Ujeqe is steamed bread; quantities and times in Gogo's dialogue are approximate and only used to make the point about exact instructions.
+- Forward references: Chapter 10 (grid), Chapter 15 (debugging).
+- Build level: Cardboard Model (unplugged programming).
+- Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 10 · Grid Games: Writing Your First Algorithm
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 10.1 · Chapter opener.** A large masking-tape grid on the hall floor. Tumi stands in one square comparing his small feet with Mam' Zola's; Lwazi poses like a king; Naledi and Ayanda kneel, finishing the tape lines.
+- **IMG 10.2 · Three commands (diagram art).** Three arrow cards with a small top-view robot (with a clear "nose") showing: one square forward; a quarter turn left on the spot; a quarter turn right on the spot.
+- **IMG 10.3 · Robot's left (diagram art).** A child facing the reader with a robot beside them, both labelled "MY LEFT" and "MY RIGHT", showing they're opposite to the reader's view.
+- **IMG 10.4 · Hawu! al-Khwarizmi.** A scholar in a library in old Baghdad, writing numbers and diagrams in a large book, with shelves of scrolls behind. Respectful, historically inspired, no specific portrait claimed.
+- **IMG 10.5 · Kasi conversation strip.** Four panels outside Mr Dube's spaza shop as described in section 4: a visitor (young adult woman with a backpack) asking for directions; Naledi pointing clearly; Mr Dube laughing in the doorway.
+- **IMG 10.6 · Floor-grid game.** Three children: a Programmer laying arrow cards in a row, a Robot child turning on the spot in a square, a Checker following with a finger. Cushions as obstacles, a ball as treasure.
+- **IMG 10.7 · Eish! wrong left.** Tumi sitting in a cushion, laughing, pointing to his own left; Lwazi pointing to *his* left, the opposite way. Small arrows show each one's left.
+- **IMG 10.8 · Ending.** Lwazi proudly holding two long pages covered in arrow cards; Tumi colouring in the arrows; Ayanda circling a repeating chunk with her finger.
+
+## Notes for review
+- Fact checks before print: the word "algorithm" from the Latinised name of Muhammad ibn Musa al-Khwarizmi, who worked at the House of Wisdom in Baghdad in the 9th century (about 1,200 years ago). Warehouse robots that bring shelves to workers (goods-to-person systems) are in use in some large warehouses; wording kept general, no company named.
+- Morabaraba is a traditional Southern African board game, used as a familiar comparison.
+- Directions in the kasi conversation are fictional (Maluti View); no real streets named.
+- Forward references: Chapter 11 (patterns), Chapter 12 (loops).
+- Build level: Cardboard Model (unplugged programming).
+- Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 11 · Spot the Pattern, Save the Steps
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 11.1 · Chapter opener.** Naledi holding up a long dance card, then a short one; Ayanda pointing at the repeats; Lwazi mid-dance-step, slightly off balance.
+- **IMG 11.2 · Repeating unit (diagram art).** A row of coloured beads (red, white, white) × 3, with the first unit circled and an arrow to "repeat 3 times: red, white, white".
+- **IMG 11.3 · Patterns around us.** Spot drawings: a beaded necklace with a clear repeating unit; a house wall with Ndebele-style geometric painting (inspired by the tradition, no copy of a specific artist's work); a drummer; a brick path; a sewing machine stitch line.
+- **IMG 11.4 · Hawu! Ndebele patterns.** A car shape covered in bold geometric patterns in a gallery setting, with people admiring it. No brand marks, no portrait of the artist.
+- **IMG 11.5 · Kasi conversation strip.** Four panels on Gogo Mabandla's stoep as described in section 4: a bowl of red, white and blue beads; Gogo's careful hands; Lwazi's chaotic "freestyle" strand.
+- **IMG 11.6 · Dance programmers.** A group of children doing a step-clap-stamp dance in a hall, one reading from a short program card.
+- **IMG 11.7 · Eish! wrong unit.** Two necklaces side by side: the wanted red-white-white pattern and Lwazi's red-white one; Naledi frowning, Lwazi smug.
+- **IMG 11.8 · Ending.** Heritage day at school: Grade 5s bowing in traditional and school outfits; Gogo in the audience clapping, her hat slipping. Inset: Lwazi's two-page algorithm crossed out with one line underneath.
+- **IMG 11.9 · Part 4 badge.** Round passport badge: a numbered list, a grid arrow and a bead pattern, with "PROGRAMMER" and "PART 4" lettering, Glacier Teal accent.
+
+## Notes for review
+- Fact checks before print: Esther Mahlangu, Ndebele artist from Mpumalanga, painted an art car in 1991 (the car maker's name is left out on purpose); her work has been exhibited internationally.
+- Cultural sensitivity: beadwork and Ndebele painting are described as living traditions with respect, not as "decoration". Ask a cultural reviewer to check the beadwork wording and the colours used in Gogo's necklace (colours carry meaning in some traditions).
+- The emoji beads in Part A are placeholders; replace them with drawn coloured circles in the designed book.
+- Heritage Day (24 September) is mentioned without a date.
+- Forward references: Chapter 12 (loops), Chapter 15 (Lwazi becomes Doctor Debug).
+- Build level: Cardboard Model (unplugged programming).
+- Estimated class time: one 60–90 minute session.

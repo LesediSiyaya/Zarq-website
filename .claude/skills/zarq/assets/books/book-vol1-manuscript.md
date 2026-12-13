@@ -4,7 +4,7 @@
 
 ZARQ Young Inventors · Volume 1
 
-Review draft · 8 of 28 chapters compiled
+Review draft · 11 of 28 chapters compiled
 
 ---
 
@@ -18,6 +18,9 @@ Review draft · 8 of 28 chapters compiled
 6. The Robot Brain: Controllers
 7. Making Things Move: Actuators and Motors
 8. No Power, No Party: Energy and Batteries
+9. Step by Step: Instructions and Sequences
+10. Grid Games: Writing Your First Algorithm
+11. Spot the Pattern, Save the Steps
 
 ---
 
@@ -2000,6 +2003,719 @@ Colour in your **Part 3 badge** in your Inventor Passport. You've officially bui
 
 ---
 
+## Chapter 9 · Step by Step: Instructions and Sequences
+
+> **Part 4 · Think Like a Robot**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - find out why robots need exact instructions
+> - learn what a sequence is and why order matters
+> - "program" a friend to make a sandwich
+> - write clear, step-by-step instructions
+
+---
+
+### 1. Chommie gets lost
+
+Chommie sat at the hall door. Ayanda had put a cardboard box on the table at the other end of the hall.
+
+"Your job," said Mam' Zola, "is to tell Chommie how to get from the door to the box. Pretend Chommie can understand words. But remember: Chommie does exactly what you say. Nothing more, nothing less."
+
+"Easy," said Lwazi. "Chommie, go to the box."
+
+Mam' Zola, playing Chommie, didn't move. "Instruction unclear. Which box? Where is it? How do I go?"
+
+"Okay, okay. Go forward."
+
+Mam' Zola walked forward. And forward. And forward, right past the table, until she was pressed against the far wall.
+
+"STOP!" shouted Lwazi.
+
+Mam' Zola stopped. "You didn't tell me when to stop."
+
+Naledi was laughing so hard she had to sit down. "Yoh, Lwazi. Chommie will end up in Lesotho."
+
+---
+
+### 2. Meet the big idea: exact instructions, in the right order
+
+A robot can't guess what you mean. It does **exactly** what its instructions say.
+
+**Instructions** tell a robot what to do. Good instructions are:
+- **clear:** only one way to understand them ("move forward 3 steps", not "go over there")
+- **complete:** no missing steps, including when to stop
+- **in the right order**
+
+A list of instructions done one after another, in order, is called a **sequence**. When you get the order wrong, the result can be silly, or even dangerous.
+
+> Try it: put these in the right order.
+> *Put on your shoes · Put on your socks · Tie your laces*
+> Now try them in a different order. What happens?
+
+A **program** is a set of instructions written for a computer or robot. When you write a program, you are a **programmer**.
+
+---
+
+### 3. Real life: instructions everywhere
+
+- **Recipes** are sequences. Bake the bread before you mix the dough, and it won't work.
+- **Traffic lights** follow a sequence: green, amber, red. If amber came after red, drivers would be confused.
+- **Factory robots** follow long sequences: pick up the part, turn, place it, let go, go back, again and again.
+- **Washing machines** follow a sequence: fill, wash, drain, rinse, spin. Spinning before draining would make a mess.
+- **Safety instructions** on medicine bottles and fire drills are written as clear, numbered steps for the same reason: in a hurry, people need to know exactly what to do, in order.
+
+> **Hawu! Fun Fact**
+> One of the first computer programs was written in 1843, more than 100 years before modern computers existed. Ada Lovelace wrote a step-by-step plan for a calculating machine that had been designed but never fully built. She's often called the first computer programmer.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Saturday morning. Gogo Mabandla's kitchen. Gogo is teaching Lwazi and Naledi to make ujeqe (steamed bread).*
+
+**Gogo Mabandla:** First, flour in the bowl. Then the yeast and the sugar. Then the warm water, bit by bit.
+
+*Panel 2. Lwazi tips the water straight into the empty bowl.*
+
+**Lwazi:** Done! Now the flour?
+
+**Gogo Mabandla:** Haibo, Lwazi! I said flour *first*.
+
+*Panel 3. Naledi copies Gogo's steps onto a card, numbering each one.*
+
+**Naledi:** Gogo, how long does the dough rest?
+
+**Gogo Mabandla:** Until it's ready.
+
+**Naledi:** But how will we know? A robot would need a number.
+
+*Panel 4. Gogo laughs and taps her nose.*
+
+**Gogo Mabandla:** About one hour, or until it is twice as big. But me, I just *know*.
+
+**Lwazi:** That's the problem with robots, Gogo. They don't just know.
+
+---
+
+### 5. Let's try it: Program your friend to make a sandwich
+
+### What you need
+- A loaf of bread (or 2 slices), a tub of jam or margarine, a plate
+- A **blunt** butter knife or a plastic spreader
+- Paper and pencil
+- Partners: one **Programmer** and one **Robot**
+
+> **Allergy and hygiene check:** Ask about food allergies first, and wash hands before you start. No food? Use cardboard "bread" and a paper "jam jar" instead. It works just as well.
+
+### Steps
+1. **Write the program.** The Programmer writes step-by-step instructions to make a jam sandwich. Number every step.
+2. **Robot rules.** The Robot must follow every instruction **exactly as written**, even if it's silly. If an instruction is unclear, the Robot says "Instruction unclear" and does nothing.
+   *Example: "Put jam on the bread" might mean putting the whole jar on top of the bread!*
+3. **Run the program.** The Programmer reads the steps out one at a time. The Robot follows them.
+4. **Debug.** When something goes wrong, stop. Fix that step, or add a missing one. Run it again from the start.
+5. **Swap jobs** and try again.
+6. **Count** how many steps your final program needed. Compare with other pairs.
+
+> **Starter (Tumi's version)**
+> Play *Robot, Get Dressed!* using a jersey or hat.
+> A grown-up gives instructions one at a time. The robot does exactly what they say, no more. Can the grown-up get the robot to put on the hat the right way?
+
+---
+
+### 6. Think about it
+
+1. How many steps did your first program have? How many did you end up with after debugging? Why did it grow?
+2. Which instruction caused the funniest mistake? What was unclear about it?
+3. Gogo "just knows" when the dough is ready. Why can't a robot just know?
+4. Think back to Chommie in Chapter 8, rolling off the line. What instruction was missing?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi's sandwich program said:
+
+1. Spread the jam on the bread.
+2. Open the jam.
+3. Pick up the knife.
+
+His Robot (Naledi) rubbed the closed jam tub across the bread. Then she opened it. Then she picked up the knife and stood there, holding it in the air.
+
+"Finished," she said, in her best robot voice.
+
+**What went wrong?** The steps were in the wrong order. Some steps were missing (take the lid off, put the knife in the jam, scoop the jam). And there was no instruction for the end (put the knife down).
+
+**How to fix it:** Act out your program in your head, step by step, before you run it. Ask: **"What does the robot have in its hands right now?"** and **"What does it need before it can do the next step?"**
+
+**Another common mistake:** "Robots understand normal talk, like 'over there' or 'a bit more'."
+Most robots need exact amounts: how many steps, how many seconds, how far. "A bit" means nothing to a robot.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Back-to-back drawing.**
+1. Sit back to back with a partner. You have a simple drawing made of shapes (for example a house: a square, a triangle on top, a rectangle door). Your partner has a blank page.
+2. Give instructions so they can draw it **without seeing it**. You may not name the final picture ("draw a house" is not allowed).
+3. Compare the drawings. What went wrong? Which words were unclear?
+4. Write a better program on paper, using exact words like *"draw a straight line 5 cm long, from left to right, near the bottom of the page"*. Try again with a new partner.
+
+---
+
+### 9. Quick recap
+
+- Robots do **exactly** what instructions say. They can't guess what you mean.
+- Good instructions are **clear, complete and in the right order**.
+- A list of instructions in order is a **sequence**.
+- A **program** is a set of instructions for a computer or robot. The person who writes it is a **programmer**.
+- Test your program in your head first, then run it, then **debug** it.
+
+---
+
+### 10. Check your understanding
+
+**A. Put the sequence in order.**
+1. Brush your teeth: *rinse your mouth · put toothpaste on the brush · brush for two minutes · wet the brush*
+
+**B. Clear or unclear? Rewrite the unclear ones.**
+2. "Go over there."
+3. "Move forward 4 steps, then stop."
+4. "Put a bit of sugar in."
+
+**C. True or false?**
+5. The order of instructions doesn't matter, as long as they're all there.
+6. A robot can tell what you meant, even if you said it wrong.
+
+**D. Think and explain.**
+7. Why do robot instructions need numbers, like "3 steps" or "10 seconds"?
+
+> **Teach it back**
+> At home, ask someone to follow your sandwich program (or a cup of tea program) exactly. Show them how you debug it when something goes wrong. Then colour in your Chapter 9 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **instruction** | A clear step that tells someone or something what to do. |
+| **sequence** | Steps done one after another in a set order. |
+| **program** | A set of instructions written for a computer or robot. |
+| **programmer** | A person who writes programs. |
+| **bug** | A mistake in a program. |
+| **debug** | To find and fix mistakes in a program. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+By the end of the session, the crew had written a new program for getting Chommie from the door to the box. Naledi read it out:
+
+> 1. Move forward 12 steps.
+> 2. Turn right.
+> 3. Move forward 4 steps.
+> 4. Stop.
+
+Mam' Zola followed it exactly. She stopped right in front of the box.
+
+"Yes!" said Lwazi, high-fiving everyone, including Chommie, who fell over.
+
+Ayanda was still looking at the floor. "But what's a step? Mam' Zola's step and Tumi's step aren't the same size. And Chommie doesn't have feet."
+
+Everyone looked at Tumi's tiny shoes, then at Mam' Zola's long legs.
+
+"Hmm," said Naledi. "We need something that's the same for everyone."
+
+Mam' Zola picked up a roll of masking tape. "Then next week, we make a grid."
+
+---
+
+## Chapter 10 · Grid Games: Writing Your First Algorithm
+
+> **Part 4 · Think Like a Robot**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - learn what an algorithm is
+> - use a grid to give robot instructions that are the same for everyone
+> - write and test your first algorithm with arrow cards
+> - find more than one way to solve the same problem
+
+---
+
+### 1. The masking-tape map
+
+By the time the others arrived, Mam' Zola and Ayanda had covered part of the hall floor in masking tape. It made a big grid of squares, five squares across and five squares down, each one big enough to stand in.
+
+"It's like a giant morabaraba board," said Naledi.
+
+"Or a chessboard," said Lwazi. "I'm the king."
+
+"Today, nobody is the king," said Mam' Zola. "Today, everyone is a robot. Every square is one **move**. Big legs, small legs, wheels, it doesn't matter. One square is one square."
+
+Tumi stood in a square and looked at his feet, then at Mam' Zola's. "So now we're the same size?"
+
+"On the grid, yes," said Ayanda. "That's the whole point."
+
+---
+
+### 2. Meet the big idea: algorithms
+
+An **algorithm** (say: AL-guh-rith-um) is a set of clear steps to solve a problem or finish a task. A recipe is an algorithm. The steps for tying your shoes are an algorithm. A robot's program is made of algorithms.
+
+On our grid, a robot only understands three commands:
+
+| Card | Command | What the robot does |
+|---|---|---|
+| ⬆ | **Forward** | Moves one square forward, in the direction it's facing |
+| ↰ | **Turn left** | Turns left on the spot (a quarter turn). It doesn't move to a new square. |
+| ↱ | **Turn right** | Turns right on the spot (a quarter turn). It doesn't move to a new square. |
+
+That's all. With just these three commands, a robot can reach any square on the grid.
+
+**Important:** "left" and "right" are always from the **robot's** point of view, not yours. If the robot is facing you, its left is your right!
+
+> **An algorithm needs:** a clear **start** (where the robot is and which way it faces), clear **steps**, and a clear **end** (where it should stop).
+
+---
+
+### 3. Real life: algorithms that find the way
+
+- **Map apps** on phones use algorithms to find a route from one place to another, and to choose the quickest one when there's traffic.
+- **Warehouse robots** in some big warehouses drive along grid lines or marked paths on the floor to bring shelves to the workers.
+- **Robot vacuums** use algorithms to decide how to cover a whole room without missing a spot.
+- **Taxi drivers** have their own algorithms in their heads: which roads to take at which time of day.
+
+There is often **more than one** algorithm that works. Programmers try to find one that is short, quick and safe.
+
+> **Hawu! Fun Fact**
+> The word *algorithm* comes from the name of a mathematician called al-Khwarizmi, who lived and worked in Baghdad about 1,200 years ago. His books about solving number problems step by step were later translated, and his name turned into a new word.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. The crew sits on the wall outside Mr Dube's shop. A visitor with a backpack walks up, looking at her phone.*
+
+**Visitor:** Excuse me, how do I get to the clinic?
+
+**Lwazi:** Easy. Go down there, turn by the big tree, then go a bit, and it's by the place with the blue gate.
+
+*Panel 2. The visitor looks more confused than before.*
+
+**Naledi:** Eish. Let me try. Walk straight down this road to the second corner. Turn left. Walk past three houses. The clinic is the fourth building, on your right.
+
+*Panel 3. Ayanda adds something, pointing the other way.*
+
+**Ayanda:** Or you can go up this road and turn right at the school. It's a bit longer, but it has a pavement the whole way.
+
+*Panel 4. The visitor smiles and waves thanks as she leaves.*
+
+**Mr Dube** *(from the doorway)*: Two good algorithms. And one disaster.
+
+**Lwazi:** Hawu, Mr Dube! Since when do you know algorithms?
+
+**Mr Dube:** I've been giving directions to this clinic for thirty years.
+
+---
+
+### 5. Let's try it: the floor-grid robot game
+
+### What you need
+- Masking tape or chalk to make a 5 × 5 grid on the floor (or draw a small grid on paper and use a bottle cap as the robot)
+- Arrow cards: lots of ⬆ (forward), ↰ (turn left) and ↱ (turn right)
+- A "treasure" (a ball, a bag or a picture)
+- A few "obstacles" (cushions or boxes)
+- Groups of three: **Programmer**, **Robot** and **Checker**
+
+### Steps
+1. **Set up.** Put the Robot in a corner square, facing along one side of the grid. Place the treasure in another square.
+2. **Write the algorithm.** The Programmer lays out arrow cards in a line, in order, from the start to the treasure. The Robot doesn't move yet.
+3. **Check it.** The Checker follows the cards with a finger on the grid (or in their head) before the Robot moves. Spot any bugs?
+4. **Run it.** The Robot follows the cards one by one. Turns happen on the spot. The Checker watches carefully.
+5. **Debug.** Did the Robot reach the treasure? If not, find the card that went wrong and fix it.
+6. **Add obstacles.** Put two or three obstacles on the grid. The Robot may not step on them. Write a new algorithm.
+7. **Find another way.** Can you write a different algorithm that also works? Which one uses fewer cards?
+8. Swap jobs.
+
+> **Starter (Tumi's version)**
+> Use a small paper grid and a toy or bottle cap. Use only **forward** cards to start, then add turns.
+> First, the grown-up lays the cards and you move the toy. Then you lay the cards for them!
+
+### Grid template (paper version)
+
+|   | A | B | C | D | E |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+
+---
+
+### 6. Think about it
+
+1. Why does a grid make instructions fairer and clearer than "steps"?
+2. Did your group find more than one algorithm that worked? Which was best, and why?
+3. Why does "turn left" not move the robot to a new square?
+4. In the kasi conversation, what made Lwazi's directions a "disaster"? Use the word *clear* or *exact* in your answer.
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi was the Programmer. His Robot, Tumi, was facing **towards** Lwazi. Lwazi laid a ↰ **turn left** card, pointing to *his own* left.
+
+Tumi turned to *his* left, which was the opposite way. He walked straight into a cushion.
+
+"Tumi! I said LEFT!"
+
+"I did go left!" said Tumi, sitting in the cushion. "My left!"
+
+**What went wrong?** Left and right depend on which way you're facing. Lwazi was thinking from his own point of view, not the robot's.
+
+**How to fix your thinking:**
+- Always imagine you're **standing inside the robot**, facing where it faces.
+- Turn your own body the same way as the robot before you choose a card.
+- Some programmers draw a small arrow on the robot (or stick a "nose" on its front) so they always know which way it's facing.
+
+**Another common mistake:** forgetting the starting direction. An algorithm that works when the robot faces north won't work if it starts facing east. Always say where the robot starts **and** which way it faces.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Cattle crossing.**
+Draw a 6 × 6 grid on paper. The robot starts in the bottom-left corner, facing up. The kraal is in the top-right corner.
+1. Mark 5 squares as "cattle" (obstacles) anywhere you like, but leave at least one path open.
+2. Write an algorithm using ⬆, ↰ and ↱ to reach the kraal without touching any cattle.
+3. Count your cards. Now find the **shortest** algorithm you can. How many cards did you save?
+4. Swap papers with a partner and test each other's algorithms with a bottle cap.
+5. **Think deeper:** is the shortest algorithm always the best? What if one route goes past a muddy patch? What else might matter, apart from the number of steps?
+
+---
+
+### 9. Quick recap
+
+- An **algorithm** is a set of clear steps to solve a problem.
+- A **grid** makes moves exact: one square is one square, for everyone.
+- Our grid robot knows three commands: **forward**, **turn left** and **turn right**. Turns happen on the spot.
+- Left and right are always from the **robot's** point of view.
+- An algorithm needs a clear **start** (place and direction), clear **steps** and a clear **end**.
+- There's often more than one algorithm that works. Look for one that's short, quick and safe.
+
+---
+
+### 10. Check your understanding
+
+**A. Follow the algorithm.** The robot starts in square A5 (bottom-left), facing up (towards row 1).
+⬆ ⬆ ↱ ⬆ ⬆
+1. Which square does the robot finish in?
+2. Which way is it facing at the end?
+
+**B. True or false?**
+3. "Turn right" moves the robot into the square on its right.
+4. There can be more than one algorithm that solves the same problem.
+5. If the robot is facing you, its left is the same as your left.
+
+**C. Think and explain.**
+6. Why must an algorithm say which way the robot is facing at the start?
+
+> **Teach it back**
+> Draw a small grid at home and use a bottle cap as a robot. Ask someone to give it a destination, then write the algorithm to get there. Explain why left and right depend on the robot. Then colour in your Chapter 10 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **algorithm** | A set of clear steps to solve a problem or finish a task. |
+| **grid** | A pattern of squares in rows and columns, like a chessboard. |
+| **command** | One instruction a robot understands, like "forward". |
+| **direction** | The way something is facing or moving. |
+| **obstacle** | Something in the way. |
+| **route** | The way you choose to get from one place to another. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+At the end of the session, Lwazi wanted to beat everyone. He made a huge grid on paper, 10 squares by 10, and wrote an algorithm to get Chommie from one corner to the other, all the way around the edge.
+
+It took two whole pages of arrow cards.
+
+⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ↱ ⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ⬆ ↱ ⬆ ⬆ ⬆ …
+
+"Yoh," said Naledi, reading it. "That's a lot of the same card."
+
+Ayanda looked at it for a long time. "It's the same thing again and again. Nine forwards, turn right. Nine forwards, turn right."
+
+"It's a pattern," said Tumi, who had been colouring in the arrows.
+
+Mam' Zola smiled. "Tumi's right. And next week, we'll find out how patterns can save you a lot of cards."
+
+---
+
+## Chapter 11 · Spot the Pattern, Save the Steps
+
+> **Part 4 · Think Like a Robot**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - learn to spot patterns in moves, pictures and instructions
+> - find the repeating part of a pattern
+> - use patterns to write shorter instructions
+> - explore patterns in dance and beadwork
+
+---
+
+### 1. Naledi's dance
+
+The school was practising for heritage day, and Naledi had been chosen to teach the Grade 5s a short dance.
+
+At club, she showed the crew the steps on a card she'd written:
+
+> Step left, step right, clap, stamp. Step left, step right, clap, stamp. Step left, step right, clap, stamp. Step left, step right, clap, stamp. Turn around. Bow.
+
+"That's a long card," said Lwazi.
+
+"It's a long dance," said Naledi.
+
+Ayanda tilted her head. "Is it, though? Look. It's the same four moves, four times. Then turn and bow."
+
+Naledi looked at her card again. Then she crossed everything out and wrote:
+
+> Do this 4 times: step left, step right, clap, stamp. Then turn around and bow.
+
+"Hawu," she said. "Same dance. Much shorter card."
+
+Mam' Zola nodded. "And that, crew, is exactly how programmers think."
+
+---
+
+### 2. Meet the big idea: patterns
+
+A **pattern** is something that repeats in a way you can predict. You can find patterns in:
+- **pictures and designs:** red, white, red, white…
+- **sounds and music:** a drumbeat, a chorus that comes back
+- **movements:** dance steps, a robot's moves on a grid
+- **numbers:** 2, 4, 6, 8…
+- **nature:** stripes on a zebra, the rings of a tree, the seasons
+
+Every repeating pattern has a **repeating unit**: the smallest part that repeats. In *red, white, white, red, white, white*, the repeating unit is *red, white, white*.
+
+When you spot the repeating unit, you can describe a long pattern in a short way:
+
+> **Long:** red, white, white, red, white, white, red, white, white
+> **Short:** repeat 3 times: red, white, white
+
+Programmers look for patterns all the time. It makes programs **shorter**, **easier to read** and **easier to fix**. If there's a mistake in the repeating unit, you only fix it once.
+
+---
+
+### 3. Real life: patterns all around
+
+- **Beadwork.** Many South African beadwork traditions use bold repeating patterns of colours and shapes. A beader often counts a repeating unit, then repeats it around a necklace or a belt.
+- **Ndebele wall painting.** Ndebele painters decorate homes with bright geometric shapes and lines that repeat and mirror each other.
+- **Music.** A song often repeats its chorus. A drummer plays a repeating rhythm while others join in.
+- **Brickwork and paving.** Builders lay bricks in repeating patterns so walls are strong and paths look neat.
+- **Machines.** A sewing machine repeats the same stitch. A printer prints line after line. A factory robot repeats the same set of moves.
+
+> **Hawu! Fun Fact**
+> Esther Mahlangu, an Ndebele artist from Mpumalanga, became famous around the world for her bold patterns. In 1991 she painted a full-size car in Ndebele designs, and her work has been shown in galleries in many countries.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Gogo Mabandla sits on her stoep threading beads. A bowl of red, white and blue beads is on her lap. Ayanda watches closely.*
+
+**Ayanda:** Gogo, how do you remember the order?
+
+**Gogo Mabandla:** I don't remember the whole necklace. I remember one little piece. Then I do it again.
+
+*Panel 2. Gogo holds up a short strand: three white, one red, three white, one blue.*
+
+**Gogo Mabandla:** This is the piece. Then again. And again. Until it's long enough.
+
+*Panel 3. Lwazi tries his own strand. It goes: white, red, blue, white, blue, blue, red.*
+
+**Lwazi:** Mine is… freestyle.
+
+**Naledi:** Mine is a mess, you mean.
+
+*Panel 4. Gogo laughs and hands Lwazi a fresh string.*
+
+**Gogo Mabandla:** Freestyle is fine for one bead. For a hundred beads, you need a pattern.
+
+**Ayanda** *(writing)*: Repeat until long enough: three white, one red, three white, one blue.
+
+**Gogo Mabandla:** Yoh. You've turned my necklace into a program.
+
+---
+
+### 5. Let's try it: pattern hunters
+
+### Part A: Find the repeating unit
+For each pattern, circle the repeating unit, then write the short version.
+1. clap, clap, stamp, clap, clap, stamp, clap, clap, stamp
+2. ⬆ ⬆ ↱ ⬆ ⬆ ↱ ⬆ ⬆ ↱ ⬆ ⬆ ↱
+3. 🔴 ⚪ ⚪ 🔵 🔴 ⚪ ⚪ 🔵 🔴 ⚪ ⚪ 🔵
+
+### Part B: Dance programmers
+1. In groups of three or four, make up a short dance move of 3–4 steps (step, clap, turn, jump, stamp, wave…).
+2. Write it as a **long** program: every move, written out, repeated 4 times.
+3. Now write the **short** program using "repeat".
+4. Swap programs with another group. Can they perform your dance just from the short program?
+
+### Part C: Bead or paper patterns
+**What you need:** beads and string, **or** strips of coloured paper and glue, **or** coloured pencils and squared paper.
+1. Design a repeating unit of 3–5 beads or colours.
+2. Write it as a short program: *"Repeat 6 times: …"*
+3. Give your program to a partner. They make the pattern by following it exactly.
+4. Compare. Does their pattern match yours?
+
+> **Starter (Tumi's version)**
+> Play *What Comes Next?*
+> A grown-up starts a pattern with claps and stamps, or with coloured blocks or bottle caps (red, blue, red, blue…). Shout out what comes next! Then make your own pattern for the grown-up to finish.
+
+---
+
+### 6. Think about it
+
+1. Why is the short version of a pattern easier to read than the long version?
+2. If there's a mistake in the repeating unit, how many places do you need to fix it in the short version? And in the long version?
+3. Where else in your day do you see patterns? List three.
+4. Look back at Lwazi's two-page algorithm from Chapter 10. What's the repeating unit? How would you write it shorter?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Naledi wrote a short program for a necklace pattern:
+
+> Repeat 5 times: red, white.
+
+But the necklace she wanted looked like this:
+
+> red, white, white, red, white, white, red, white, white…
+
+When Lwazi followed her program, he made: red, white, red, white, red, white…
+
+"That's not it," said Naledi.
+
+"It's what you wrote," said Lwazi, pleased with himself for once.
+
+**What went wrong?** Naledi picked the wrong repeating unit. She left out one white bead. The program repeated her mistake 5 times.
+
+**How to fix it:**
+- Check the repeating unit carefully: start at the beginning, and find the point where the pattern starts again.
+- **Test** it: write the long version from your short program and compare it with the real pattern.
+- Remember: a mistake in a repeated part gets repeated too. That's why it's so important to check it.
+
+**Another common mistake:** "Everything is a pattern."
+Not everything repeats. Lwazi's freestyle necklace had no repeating unit, so it can't be made shorter with "repeat". That's okay. Some instructions just need to be written out.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Squash the program.**
+Here's a long grid algorithm for a robot drawing a square path around a field:
+
+> ⬆ ⬆ ⬆ ↱ ⬆ ⬆ ⬆ ↱ ⬆ ⬆ ⬆ ↱ ⬆ ⬆ ⬆ ↱
+
+1. Find the repeating unit.
+2. Write the short version.
+3. Count the cards in the long version and the short version (count "repeat 4 times" as one card). How many did you save?
+4. Now change the program so the robot goes around a **bigger** square, 6 squares on each side. Which version is easier to change, long or short? Why?
+5. **Pattern within a pattern:** look at ⬆ ⬆ ⬆ inside the unit. Can you squash that too?
+
+---
+
+### 9. Quick recap
+
+- A **pattern** is something that repeats in a way you can predict.
+- The **repeating unit** is the smallest part that repeats.
+- Writing "repeat ___ times" makes instructions **shorter**, **easier to read** and **easier to fix**.
+- A mistake in the repeating unit gets repeated too, so **check and test** it.
+- Not everything is a pattern. Some instructions just need to be written out.
+
+---
+
+### 10. Check your understanding
+
+**A. What's the repeating unit?**
+1. jump, clap, jump, clap, jump, clap
+2. A, B, B, C, A, B, B, C, A, B, B, C
+
+**B. Write the short version.**
+3. stamp, stamp, clap, stamp, stamp, clap, stamp, stamp, clap, stamp, stamp, clap
+
+**C. True or false?**
+4. If the repeating unit has a mistake, the mistake is repeated every time.
+5. Every list of instructions has a pattern.
+
+**D. Think and explain.**
+6. Why do programmers like to use patterns?
+
+> **Teach it back**
+> Find a pattern at home: in a blanket, a tiled floor, a song or a fence. Show someone its repeating unit and write it as a short "repeat" program. Then colour in your Chapter 11 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **pattern** | Something that repeats in a way you can predict. |
+| **repeating unit** | The smallest part of a pattern that repeats. |
+| **repeat** | To do the same thing again. |
+| **predict** | To say what you think will happen next. |
+| **geometric** | Made of shapes like lines, triangles, squares and circles. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+On heritage day, Naledi's Grade 5s did the dance perfectly: four times step left, step right, clap, stamp, then turn and bow. Gogo Mabandla clapped so hard her hat slipped.
+
+Back at the hall that afternoon, Lwazi pulled out his two-page algorithm from last week. He took a pencil and crossed out nearly all of it. Underneath, he wrote:
+
+> Repeat 4 times: 9 forwards, turn right.
+
+"One line," he said, amazed. "Two pages became one line."
+
+"Can Chommie understand 'repeat'?" asked Tumi.
+
+"Not yet," said Mam' Zola. "Right now, Chommie only knows single steps. But robots *can* learn to repeat. In programming, we call it a **loop**."
+
+"A loop," said Lwazi, grinning. "Sounds like something I'd be good at."
+
+"You're good at repeating mistakes," said Naledi.
+
+"Exactly. Doctor Debug in training."
+
+---
+
+### Sharp sharp! Part 4 complete
+
+You've finished **Part 4: Think Like a Robot**. You can now:
+- write clear, complete instructions in the right order (a sequence)
+- write and test an algorithm on a grid, using the robot's point of view
+- spot the repeating unit in a pattern and write it the short way
+- debug your instructions when something goes wrong
+
+Colour in your **Part 4 badge** in your Inventor Passport. You're officially thinking like a programmer.
+
+---
+
 ## Answer key
 
 ### Chapter 1 · Yoh! What Even Is a Robot?
@@ -2116,3 +2832,39 @@ Only "moving + dark" switches the light on. For the extra challenge, the control
 8. Any two from the checklist, in a sensible order, for example: check the LED is the right way round (long leg to +), then check for gaps or tape over the contacts, then check the batteries.
 
 **Paper circuit (for facilitators):** check every circuit before batteries go in. Look for foil touching across gaps and for the battery wires touching the same strip (a short circuit). If anything feels warm, remove the batteries straight away. Use only red, yellow or green LEDs with a resistor of about 100 Ω on 2 × AA (3 V).
+
+### Chapter 9 · Step by Step: Instructions and Sequences
+
+1. Wet the brush → put toothpaste on the brush → brush for two minutes → rinse your mouth.
+2. Unclear. For example: "Walk forward 5 steps to the door."
+3. Clear.
+4. Unclear. For example: "Put in one teaspoon of sugar."
+5. False. The order matters.
+6. False. A robot does exactly what it's told.
+7. Robots can't judge "a bit" or "over there". Numbers make the instruction exact, so the robot always does the same thing. (Any similar answer.)
+
+**Sandwich program (for facilitators):** a good final program usually has 10–20 steps and includes opening the jar, putting the knife in, scooping, spreading, closing, and putting the knife down. The learning is in the debugging, not in getting it right the first time. Keep the "Robot" acting safely: blunt knives or spreaders only.
+
+### Chapter 10 · Grid Games: Writing Your First Algorithm
+
+1. C3. (From A5 facing up: forward to A4, forward to A3, turn right to face along row 3, forward to B3, forward to C3.)
+2. Facing right (towards column E).
+3. False. It turns on the spot.
+4. True.
+5. False. Its left is your right.
+6. The same cards send the robot in a different direction if it starts facing a different way, so the algorithm wouldn't work. (Any similar answer.)
+
+**Grid game (for facilitators):** check that Robots turn on the spot and that every group states the start square and direction. Encourage groups to find two different working algorithms and compare them. On the Level Up, accept any working algorithm; praise those who think about safety (mud, cattle) as well as length.
+
+### Chapter 11 · Spot the Pattern, Save the Steps
+
+**Pattern hunters, Part A:** (1) unit: clap, clap, stamp → repeat 3 times: clap, clap, stamp. (2) unit: ⬆ ⬆ ↱ → repeat 4 times: ⬆ ⬆ ↱. (3) unit: red, white, white, blue → repeat 3 times: red, white, white, blue.
+
+1. jump, clap
+2. A, B, B, C
+3. Repeat 4 times: stamp, stamp, clap.
+4. True.
+5. False. Some instructions have no pattern.
+6. Patterns make programs shorter, easier to read and easier to fix (you only fix a mistake once). (Any similar answer.)
+
+**Level Up (for facilitators):** unit is ⬆ ⬆ ⬆ ↱; short version "repeat 4 times: ⬆ ⬆ ⬆ ↱" (5 cards against 16, saving 11). For a 6-square side, only one number changes in a nested version ("repeat 4 times: [repeat 6 times: ⬆], ↱"), which shows why patterns make programs easier to change. Nesting is a stretch idea; Chapter 12 covers loops properly.
