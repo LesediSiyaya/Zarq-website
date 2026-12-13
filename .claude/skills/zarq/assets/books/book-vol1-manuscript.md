@@ -4,7 +4,7 @@
 
 ZARQ Young Inventors · Volume 1
 
-Review draft · 19 of 28 chapters compiled
+Review draft · 22 of 28 chapters compiled
 
 ---
 
@@ -29,6 +29,9 @@ Review draft · 19 of 28 chapters compiled
 17. Cardboard Champion
 18. Bzzz! Your First Moving Robot
 19. Plug In the Brain: Program a Real Robot
+20. Granny's Grocery Helper
+21. Keep It Clean, Kasi!
+22. Beep Beep! Alarms and Detectors
 
 ---
 
@@ -4628,7 +4631,7 @@ No kit **and** no computer? Use the paper version at the end of this section.
 1. Connect the robot and open the coding tool.
 2. Write: **move forward for 1 second, then stop.**
 3. Send the program to the robot and run it.
-4. 🎉 Your first real program! Now change the time to 2 seconds. Predict how far it will go. Test.
+4. Your first real program! Now change the time to 2 seconds. Predict how far it will go. Test.
 
 ### Mission 2: Draw a square
 1. Use a **repeat 4 times** loop with **move forward** and **turn right** inside.
@@ -4794,7 +4797,795 @@ You've finished **Part 6: Build Your First Robot**. You can now:
 - build a brushbot that moves with real power, safely
 - write, send, test and debug a real robot program (or a simulated one)
 
-Colour in your **Part 6 badge** in your Inventor Passport. You've officially built and programmed a robot. Sharp sharp, inventor!
+Colour in your **Part 6 badge** in your Inventor Passport. You've officially built and programmed a robot.
+
+---
+
+## Chapter 20 · Granny's Grocery Helper
+
+> **Part 7 · Become a Robot Problem-Solver**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - design for one real person, by listening first
+> - find out what your user really needs (not just what's cool)
+> - build and test a carrier model with real loads
+> - learn that the best solution isn't always a robot
+
+---
+
+### 1. The hill
+
+Every month, Gogo Mabandla collected her pension in town, did her shopping and took a taxi home. The taxi stopped at the bottom of the hill. Gogo's house was at the top.
+
+The crew watched her come up the gravel road, a heavy bag in each hand. She stopped three times to rest. At the gate, she put the bags down and rubbed her back.
+
+Lwazi ran to take the bags. "Gogo, why didn't you call me?"
+
+"You were at robot club," said Gogo. "Busy building robots."
+
+The crew looked at each other.
+
+Back in Chapter 2, Lwazi had drawn a plan for a robot wheelbarrow that followed Gogo to the shop. It had lasers, a screen, a voice that said "Hello, Gogo!" and rocket boosters.
+
+"Maybe," said Ayanda carefully, "we should build something for Gogo. For real this time."
+
+"With rocket boosters?" said Tumi hopefully.
+
+"First," said Naledi, "we ask Gogo what *she* wants."
+
+---
+
+### 2. Meet the big idea: design with your user
+
+In Chapter 16 you learnt to talk to your user. Now we go deeper. Engineers who design for people often follow steps like these:
+
+1. **Listen.** Ask your user about their problem. Watch them do the task if you can. Don't suggest your solution yet.
+2. **Define the need.** Write one clear sentence: *"Gogo needs a way to ___ because ___."*
+3. **Imagine.** Come up with lots of ideas, including simple ones and non-robot ones.
+4. **Build a prototype.** Make a quick model to test.
+5. **Test with your user.** Let them try it. Watch what happens. Ask what they think.
+6. **Improve.** Change it, and test again.
+
+This is sometimes called **human-centred design**: the human comes first, the technology comes second.
+
+### Needs and wants
+- A **need** is something the user must have for the solution to work. *It must carry 10 kg up a gravel hill.*
+- A **want** is something nice to have. *It would be nice if it were blue.*
+- A **constraint** is a limit you must work within. *It must cost very little. It must fit through the gate.*
+
+> **The hardest lesson:** sometimes, when you really listen, you find out your user doesn't need a robot at all. That's not a failure. That's good engineering.
+
+---
+
+### 3. Real life: helping people carry things
+
+- **Delivery robots:** in some cities, small six-wheeled robots drive slowly on pavements, carrying food and groceries to people's homes.
+- **Follow-me carts:** some airports, hospitals and golf courses use carts that follow a person or drive along a set route.
+- **Hospital robots** in some hospitals carry medicine, meals and laundry along corridors and even ride the lifts.
+- **Simple solutions:** trolleys, wheelbarrows, shopping carts with big wheels, and carrying frames have helped people move heavy loads for hundreds of years. They need no batteries and almost never break.
+- **Community solutions:** in many neighbourhoods, people help older neighbours with shopping, or shops deliver. Sometimes the best "technology" is people working together.
+
+> **Hawu! Fun Fact**
+> The wheelbarrow is a very old invention. Historians have found records of wheelbarrows being used in China nearly 2,000 years ago. Some early designs put the wheel in the middle, so the wheel carried most of the weight and the person mostly balanced and pushed.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Gogo Mabandla's stoep. The crew sits around Gogo with notebooks. Naledi has a list of questions.*
+
+**Naledi:** Gogo, what's the hardest part of shopping day?
+
+**Gogo Mabandla:** The hill. My knees don't like the hill. And the bags cut my fingers.
+
+*Panel 2. Lwazi leans forward excitedly.*
+
+**Lwazi:** So a robot that follows you! With sensors! And a screen!
+
+**Gogo Mabandla:** A screen? My child, I can't even see my phone without my glasses.
+
+*Panel 3. Ayanda writes carefully.*
+
+**Ayanda:** What would make it *easy* for you?
+
+**Gogo Mabandla:** Something I can push without bending. Light, so I can lift it onto the taxi. And it must not run away down the hill. Hawu, imagine my groceries rolling all the way to Matatiele.
+
+*Panel 4. The crew laughs. Tumi raises his hand.*
+
+**Tumi:** Gogo, what colour?
+
+**Gogo Mabandla:** Any colour. But make it pretty. I'm still a lady.
+
+---
+
+### 5. Let's try it: design and test a carrier
+
+### Step 1: Define the need
+From the conversation, the crew wrote:
+> **Gogo needs a way to carry about 10 kg of shopping from the taxi stop up a gravel hill to her house, because the hill hurts her knees and the bags hurt her hands.**
+
+Then they sorted Gogo's words into a table:
+
+| Needs (must have) | Wants (nice to have) | Constraints (limits) |
+|---|---|---|
+| Carries about 10 kg | Pretty | Light enough to lift onto a taxi |
+| Rolls on gravel | | Must not roll away on a hill |
+| Easy to push without bending | | Cheap and easy to fix |
+| Simple to use, no small screens | | Fits through the gate |
+
+### Step 2: Imagine
+In your group, come up with at least **five** ideas. At least **one** must be a non-robot idea. Draw each one quickly.
+
+### Step 3: Build a model
+Build a small model of your best idea (about the size of a shoebox).
+
+**What you need:** cardboard, bottle caps or plastic lids for wheels, skewers and straws for axles, tape, glue, string, a small plastic tub or box for the "shopping", and **weights**: small bags of sand or rice, or stones.
+
+> [Adult needed] An adult cuts thick card and skewer tips, as in Chapter 17.
+
+### Step 4: Test
+Make a **test track** with:
+- a flat section
+- a **gravel or rough** section (a tray of small stones, or crumpled paper under a cloth)
+- a **slope** (a board propped up on books)
+- a **step** (a book lying flat)
+
+Load your model with weights and test it on each part of the track. Record what happens.
+
+### Step 5: Test with your user
+If you can, show your model to a gogo, a grandfather or an older neighbour. Let them push it. Ask: *Would you use this? What would you change?*
+
+### Step 6: Improve
+Change **one thing** and test again. Repeat.
+
+> **Starter (Tumi's version)**
+> Load a toy truck (or a shoebox on string) with stones. Pull it across a carpet, then across a tray of small stones, then up a book-ramp. Which was hardest? Then try putting bigger wheels (bottle lids) on your box. Is it easier now?
+
+### Test log
+| Test | Load | Track section | What happened | What I'll change |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+
+---
+
+### 6. Think about it
+
+1. What did Gogo need that the crew didn't think of before they asked?
+2. Which part of the test track was hardest for your model? Why?
+3. Why might a non-robot solution be better for Gogo than a robot? Can you think of a time when a robot *would* be better?
+4. How did it feel to design for someone you know and care about?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** the crew's first model had tiny bottle-cap wheels. On the flat table, it rolled beautifully. On the gravel tray, it stopped dead. The tiny wheels dropped between the stones and got stuck.
+
+Then they tested it on the slope. With the weights inside, it rolled straight back down and off the end of the board.
+
+"Gogo's groceries are going to Matatiele," said Naledi.
+
+**What went wrong?**
+1. **Small wheels** get stuck on rough ground. Bigger wheels roll over bumps more easily.
+2. **No brake.** Nothing stopped the cart from rolling backwards on the slope.
+
+**How the crew fixed it (one thing at a time):**
+1. They swapped the bottle caps for big plastic lids from Mr Dube's shop. Test on gravel: much better!
+2. They added a simple brake: a cardboard flap at the back that drops down and drags on the ground when you let go of the handle. Test on the slope: it stopped!
+3. They raised the handle so Gogo wouldn't have to bend. Test with Gogo: she pushed it across the stoep, smiling.
+
+**Another common mistake:** adding features because they're cool, not because the user needs them. Lwazi wanted a screen. Gogo can't read small screens. A feature the user can't use is just extra weight.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The rubber-band force meter.**
+How hard do you have to pull your cart? Find out with a homemade force meter.
+1. Tie a rubber band to the front of your cart. Tape a ruler beside it on the table.
+2. Pull the rubber band gently until the cart *just* starts to move. Measure how long the rubber band stretched (in cm).
+3. Measure the stretch on: the flat surface, the gravel, the slope.
+4. Change one thing: bigger wheels, a lighter load or a different body. Measure again.
+5. Make a table and a simple bar chart of your results.
+6. **Conclusion:** which design needs the smallest pull on gravel? Use your numbers to explain.
+7. **Robot thinking:** if you wanted to make a *robot* version that follows Gogo, which sensors would it need? What could go wrong on a busy road? Would you trust it? Explain.
+
+---
+
+### 9. Quick recap
+
+- **Human-centred design:** listen, define the need, imagine, build, test with your user, improve.
+- Separate **needs** (must have), **wants** (nice to have) and **constraints** (limits).
+- **Test with real loads** on real surfaces, not just on a flat table.
+- **Bigger wheels** roll over rough ground more easily. Carts on slopes need **brakes**.
+- Features must help the user. **Cool isn't the same as useful.**
+- Sometimes the best solution **isn't a robot**, and that's good engineering.
+
+---
+
+### 10. Check your understanding
+
+**A. Need, want or constraint?**
+1. The cart must carry 10 kg.
+2. The cart should be Gogo's favourite colour.
+3. The cart must fit through a 1-metre gate.
+4. The cart must not roll away on a hill.
+
+**B. True or false?**
+5. Small wheels are best on gravel.
+6. A good engineer always builds a robot, whatever the problem.
+7. Testing with your real user can show problems you didn't expect.
+
+**C. Think and explain.**
+8. Lwazi wanted a screen on Gogo's helper. Why was that not a good idea?
+
+> **Teach it back**
+> Interview someone at home about a task they find hard. Write their need in one sentence: "___ needs a way to ___ because ___." Colour in your Chapter 20 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **human-centred design** | Designing by putting the person who will use it first. |
+| **need** | Something a design must do for it to work for the user. |
+| **want** | Something nice to have, but not essential. |
+| **constraint** | A limit you must design within, like cost or size. |
+| **load** | The weight something has to carry. |
+| **brake** | A part that slows down or stops something moving. |
+| **force** | A push or a pull. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+The crew couldn't build a full-size robot. But they could do something else. With help from Bra Sipho, who had an old frame from a broken pram, and Mr Dube, who gave them two big wheels from a trolley, they built Gogo a real shopping cart. It had a high handle, big wheels for the gravel, and a simple brake that dropped down when she let go.
+
+Naledi painted it with a pattern from Gogo's own beadwork.
+
+On the next pension day, the crew waited at the bottom of the hill. Gogo climbed off the taxi, put her bags in the cart and pushed it all the way to her gate. She didn't stop once.
+
+At the top, she turned and looked at them.
+
+"So," she said. "Robot club."
+
+"It's not a robot, Gogo," said Lwazi. "It doesn't sense or decide."
+
+"I know," said Gogo. "*You* sensed. *You* decided." She pulled him into a hug. "Maybe robots are not so bad, if they make children like you."
+
+Tumi tugged her sleeve. "Gogo, can we still add rocket boosters?"
+
+"Aowa!"
+
+---
+
+## Chapter 21 · Keep It Clean, Kasi!
+
+> **Part 7 · Become a Robot Problem-Solver**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - look at litter and recycling as a community problem
+> - learn how machines sort materials by their properties
+> - design and build a litter-sorting machine model
+> - think about who does this work today, and how technology can help them
+
+---
+
+### 1. After the soccer match
+
+On Saturday, there was a big soccer match on the field behind the hall. On Sunday morning, the field was covered in litter: cans, bottles, chip packets, paper plates and bottle caps everywhere.
+
+Lwazi stood at the edge with his Kasi Sweeper from Chapter 17 under his arm.
+
+"Yoh," he said. "My sweeper is going to need a holiday after this."
+
+"Your sweeper can scoop about three bottle caps," said Naledi. "That's a whole field."
+
+A man with a big wire trolley was already working his way across the field, collecting cans and plastic bottles into large bags. He nodded at the crew.
+
+"That's Bra Jabu," said Ayanda. "He collects recycling all over Maluti View."
+
+The crew watched him work. He picked up a can, squeezed it, and dropped it in one bag. He picked up a bottle and put it in another. Paper went in a third.
+
+"He's sorting," said Ayanda slowly. "That's the hard part. Not picking up. *Sorting.*"
+
+---
+
+### 2. Meet the big idea: sorting by properties
+
+Recycling only works if materials are **sorted**: metals with metals, plastics with plastics, paper with paper. Mixed-up rubbish is much harder to recycle.
+
+People sort by looking and feeling. Machines sort by testing **properties**. A **property** is something about a material you can measure or test:
+
+| Property | How a machine can test it | What it sorts |
+|---|---|---|
+| **Magnetic or not** | A strong magnet pulls some metals out | Steel cans (magnetic) from everything else |
+| **Size** | Holes or bars that small things fall through | Bottle caps from bottles; small pieces from big ones |
+| **Weight** | Light things blow away in a stream of air; heavy things drop | Paper and plastic film from cans and bottles |
+| **Colour** | A camera or colour sensor sees the colour | Clear plastic from coloured plastic |
+| **Shape** | Flat things slide differently from round things on a slope | Paper and cardboard from bottles |
+
+### Important: not all metal is magnetic
+- **Steel** (food tins, many lids and bottle caps) **is** pulled by a magnet.
+- **Aluminium** (most cool drink cans) **is not** pulled by a magnet.
+
+Recycling plants use other tricks to pull out aluminium, like special spinning magnets that push it away instead.
+
+> **The robot connection:** a sorting machine **senses** a property, **decides** which group an item belongs to, and **acts** by moving it to the right place. Sense, decide, act!
+
+---
+
+### 3. Real life: sorting in South Africa and the world
+
+- **Reclaimers** (also called waste pickers) like Bra Jabu collect and sort a large share of the cans, bottles and paper that get recycled in South Africa. It's hard, important work that keeps our streets cleaner and earns them an income.
+- **Buy-back centres** buy sorted recyclables from collectors, weigh them and send them on to recycling factories.
+- **Recycling plants** use conveyor belts, magnets, screens with holes, air jets and cameras to sort huge amounts of mixed recycling quickly.
+- **Robot sorters:** some recycling plants now use robot arms with cameras that recognise items on a fast-moving belt and pick them off, like a very quick, tireless sorting hand.
+- **At home:** separating recycling at home (a bag for cans, a bag for paper, a bag for plastic) makes everyone else's sorting job easier.
+
+> **Hawu! Fun Fact**
+> Aluminium can be recycled again and again without losing its quality. A cool drink can you throw away today could be melted down and come back as a new can, or even part of a bicycle or a car.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Bra Jabu takes a break by his trolley. The crew comes over with their notebooks.*
+
+**Naledi:** Bra Jabu, how do you know what goes in which bag so fast?
+
+**Bra Jabu:** Years of practice. A can feels different from a bottle. You squeeze it, you hear it, you know.
+
+*Panel 2. Lwazi shows him a drawing of a giant sorting robot.*
+
+**Lwazi:** What if a robot did all the sorting?
+
+**Bra Jabu** *(serious)*: Then how do I feed my children?
+
+*Panel 3. Lwazi looks at his drawing. He goes quiet.*
+
+**Ayanda:** What if the robot helped you, instead? What's the hardest part of your job?
+
+**Bra Jabu:** Hmm. Carrying the bags to the buy-back centre. It's far, and my trolley wheel is broken. And when it rains, the paper gets wet and they won't buy it.
+
+*Panel 4. The crew looks at each other.*
+
+**Naledi:** Bigger wheels. A cover for the rain.
+
+**Lwazi** *(tearing his drawing in half)*: A helper, not a replacement.
+
+**Bra Jabu** *(smiling)*: Now you're thinking like engineers.
+
+---
+
+### 5. Let's try it: build a litter-sorting machine
+
+> **Safety and hygiene:** use **clean** items only, collected and washed by an adult. **No glass, no sharp or torn cans, no food or nappies.** Wash your hands after the activity. If you collect litter outdoors as a class, wear gloves and let an adult handle anything sharp.
+
+### What you need
+- A mixed tub of clean "litter": steel food tins with smooth edges or steel bottle caps, aluminium cans, plastic bottle caps, small paper balls, plastic bottles, squares of chip packet
+- A **strong magnet** (wrapped in a plastic bag, so you can slide items off it easily)
+- Cardboard boxes, a sheet of cardboard for a slope, a shoebox lid
+- Scissors (adult for thick card), tape
+- A hand fan or a folded card fan (for blowing)
+- 4 containers for the sorted groups
+
+### Steps
+1. **Test properties first.** Take one of each item. Test: Is it magnetic? Is it small or big? Is it light or heavy? Record in a table.
+2. **Design your machine** as a series of **stations** that each sort out one group. For example:
+   - **Station 1, Magnet:** slide the magnet over the pile to lift out steel items.
+   - **Station 2, Size sieve:** a cardboard lid with holes just big enough for bottle caps to fall through.
+   - **Station 3, Air:** fan the items on a gentle slope; light paper and plastic film blow off into a box.
+   - **Station 4, What's left:** heavier items like aluminium cans and bottles. Sort these by hand, or by shape on a slope.
+3. **Draw your machine** as a flowchart: each station is a question (*Is it magnetic? Is it small? Is it light?*) with a "yes" path and a "no" path.
+4. **Build it** from cardboard.
+5. **Test it** with the mixed tub. Count how many items end up in the right container.
+6. **Improve** one station and test again.
+
+> **Starter (Tumi's version)**
+> Play *Magnet Detective.* With a grown-up, hold a magnet (in a plastic bag) near different clean items. Put the ones that stick in one pile and the ones that don't in another. Surprise: does the cool drink can stick?
+
+### Sorting results
+| Test | Items sorted correctly | Items in the wrong place | What I changed |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+
+---
+
+### 6. Think about it
+
+1. Which property was most useful for sorting? Which was least useful?
+2. Why couldn't the magnet pick up the cool drink can?
+3. Bra Jabu said, "Then how do I feed my children?" How should engineers think about people whose jobs might change because of robots?
+4. What could your community do to make sorting easier, without any robot at all?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Naledi's machine started with the air station. She fanned hard. Paper flew into the paper box, but so did two chip packets, three bottle caps and, somehow, Tumi's sweet wrapper from his pocket.
+
+Then the magnet station: the magnet picked up the steel tins and bottle caps, but **not** the cool drink cans.
+
+"Eish! My magnet's broken," said Naledi.
+
+**What went wrong?**
+1. The **order** of the stations mattered. Fanning first blew small, light items (like plastic bottle caps) into the wrong box. Sorting by size **before** air would have caught them.
+2. The magnet wasn't broken. Most cool drink cans are **aluminium**, which isn't magnetic. Naledi's machine needed a different way to sort them.
+
+**How to fix it:**
+- Think about the **order** of your stations, just like the order of conditions in Chapter 14. Which test should come first?
+- Test the **properties** of every item before you design. Don't assume.
+- Don't blame the sensor (or the magnet!) before you check how it really works.
+
+**Another common mistake:** "Our machine is perfect because it sorted 10 items right." Test with **lots** of items, mixed in different ways, to see how well it really works.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The litter audit.**
+1. With an adult and wearing gloves, choose a small area: one corner of the school yard, a stretch of pavement or the edge of a field.
+2. **Don't pick up anything sharp, glass, or dirty.** Just count and record.
+3. Make a **tally chart** of what you see: cans, plastic bottles, chip packets, paper, bottle caps, other.
+4. Draw a **bar chart** of your results.
+5. **Analyse:** what was the most common item? Is it recyclable? Where does it probably come from?
+6. **Design:** suggest **one** solution for your area. It could be a machine, a better bin, a sign, a school campaign or a partnership with a local reclaimer. Explain how it would help, and who it would help.
+
+---
+
+### 9. Quick recap
+
+- Recycling works best when materials are **sorted**.
+- Machines sort by **properties**: magnetic, size, weight, colour and shape.
+- **Steel** is magnetic. **Aluminium** isn't.
+- The **order** of sorting stations matters.
+- **Reclaimers** do important work. Good technology **helps people**, it doesn't just replace them.
+- Sometimes the best solution is simple: separate recycling at home, use better bins, work together.
+
+---
+
+### 10. Check your understanding
+
+**A. Which property would you use to sort…**
+1. steel tins from plastic bottles?
+2. bottle caps from big bottles?
+3. paper from cans?
+
+**B. True or false?**
+4. All metals are pulled by a magnet.
+5. A sorting machine senses, decides and acts.
+6. The order of sorting stations doesn't matter.
+
+**C. Think and explain.**
+7. Why is it important to think about reclaimers like Bra Jabu when designing a recycling robot?
+
+> **Teach it back**
+> Show someone at home how to sort recycling into at least three groups. Explain why a magnet picks up some cans and not others. Colour in your Chapter 21 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **recycle** | To turn used materials into new things. |
+| **sort** | To put things into groups that are the same in some way. |
+| **property** | Something about a material you can test, like whether it's magnetic. |
+| **magnetic** | Pulled by a magnet. |
+| **reclaimer** | A person who collects and sorts recyclable materials, often called a waste picker. |
+| **tally chart** | A table where you make a mark for each thing you count. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+A few weeks later, Bra Jabu's trolley had new wheels: two big ones that Mr Dube found in his storeroom. Naledi had designed a fold-down plastic cover to keep the paper dry, sewn from an old shower curtain by her mother. And Ayanda had painted three bright labels on the side of the trolley: **CANS · PLASTIC · PAPER**.
+
+Lwazi had been working on something too. He took the Kasi Sweeper apart and rebuilt it as a **can crusher**: a hinged cardboard model showing how a lever could squash cans flat, so more fit in each bag.
+
+"It's only a model," he said, a bit embarrassed.
+
+Bra Jabu turned it over in his hands. "If you build a real one," he said, "I'll be your first customer."
+
+On the way home, the crew passed the soccer field. Somebody had put out three new boxes by the gate, with labels just like Ayanda's.
+
+"Who did that?" asked Tumi.
+
+Naledi smiled. "Somebody who was paying attention."
+
+---
+
+## Chapter 22 · Beep Beep! Alarms and Detectors
+
+> **Part 7 · Become a Robot Problem-Solver**
+> Build level: [Cardboard Model] → [Simulation] → [Real Robot] [Adult needed]
+> In this chapter you will:
+> - find out how alarms sense, decide and warn
+> - learn about false alarms and missed alarms
+> - design an alarm that everyone can notice, including people who can't hear it
+> - build a door alarm three ways: a model, a simulation and a real circuit
+
+---
+
+### 1. Mr Dube's back room
+
+Mr Dube had a problem.
+
+"When I go to the back room to fetch stock," he told the crew, "customers come in and I don't hear them. Some wait and wait. Some leave. And some…" He looked at the sweet jar, which was a little emptier than it should have been.
+
+"You need an alarm," said Lwazi. "A big one. WAAA-WAAA-WAAA!"
+
+"Hawu, no!" said Mr Dube. "Then my customers will run away."
+
+"A doorbell, then," said Naledi. "Something that tells you someone came in, but nicely."
+
+Ayanda was thinking. "What if you're in the back room with the radio on? Or what if one day you can't hear so well?" She looked at Mr Dube's hearing aid, which she'd noticed weeks ago but never mentioned.
+
+Mr Dube smiled. "You notice everything, Ayanda."
+
+"Then it needs a sound *and* a light," said Ayanda.
+
+---
+
+### 2. Meet the big idea: alarms sense, decide and warn
+
+An **alarm** is a machine that **senses** when something happens, **decides** whether it matters, and **warns** people.
+
+> **Repeat forever:**
+> **If** the sensor detects *(something)*, **then** warn: sound, light or vibration.
+> **Else** stay quiet.
+
+A **detector** is the sensing part. Different alarms use different detectors:
+- **Door alarms** use a switch that notices when a door opens.
+- **Smoke alarms** detect smoke in the air.
+- **Motion alarms** detect warm moving bodies (the motion sensor from Chapter 5).
+- **Water alarms** detect water where it shouldn't be, like a leaking geyser.
+- **Pressure mats** detect when someone steps on them.
+
+### Two kinds of mistakes
+Every alarm can make two kinds of mistakes:
+- A **false alarm**: it warns when nothing is wrong. *The alarm beeps because a cat walked past.* Too many false alarms, and people start to ignore the alarm, or switch it off.
+- A **missed alarm**: it stays quiet when something *is* wrong. *Someone walks in, but the alarm doesn't notice.* This can be dangerous.
+
+Engineers adjust an alarm's **sensitivity** to balance these two mistakes.
+
+### Warnings for everyone
+A good alarm warns in a way that the people who need it can notice:
+- **Sound** for people who can hear it.
+- **Flashing light** for people who are Deaf or hard of hearing, or in noisy places.
+- **Vibration** (like a phone) for people who are asleep or can't see a light.
+
+Many alarms use **two or more** of these together.
+
+---
+
+### 3. Real life: alarms that keep us safe
+
+- **Smoke alarms** in homes save lives by waking people up if there's a fire. They should be tested regularly by pressing the test button.
+- **Reversing beepers** on trucks and TLBs warn people behind them.
+- **Fridge door alarms** beep if the door is left open too long.
+- **Car seatbelt reminders** beep until you buckle up.
+- **Flood and early-warning systems** use sensors in rivers to warn communities if water levels rise fast.
+- **Accessible doorbells and alarms** flash lights or vibrate a wristband or pillow pad for people who are Deaf or hard of hearing.
+
+> **Hawu! Fun Fact**
+> Many smoke alarms "see" smoke with a tiny beam of light hidden inside a dark chamber. Normally the light shines straight past a sensor. When smoke gets in, the tiny smoke particles bounce some of the light onto the sensor, and the alarm goes off.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. A week later. Mr Dube's shop. Ayanda and Naledi are fitting a small cardboard model to the door frame. Mr Dube watches.*
+
+**Mr Dube:** So what happens when the door opens?
+
+**Naledi:** The switch notices. The controller decides. A soft beep, and a light flashes in your back room.
+
+*Panel 2. Lwazi bursts through the door at full speed.*
+
+**Lwazi:** TESTING! TESTING!
+
+**Mr Dube:** Haibo, Lwazi, the door has hinges, not wings!
+
+*Panel 3. In the back room, a small red light blinks on a shelf.*
+
+**Mr Dube** *(peeking in)*: Yoh. I can see that even with my radio on.
+
+*Panel 4. A real customer, Mam' Nomsa, walks in. The light blinks. Mr Dube comes straight out.*
+
+**Mam' Nomsa:** Dube! You came so fast today.
+
+**Mr Dube** *(winking at the crew)*: I have a new team. Very modern.
+
+---
+
+### 5. Let's try it: build a door alarm three ways
+
+### Way 1: Cardboard model [Cardboard Model]
+**What you need:** a shoebox (the "shop"), with a door cut in one side by an adult and folded so it opens and closes; card; foil; tape; a paper "light" and "speaker".
+
+1. Make the door of your shoebox shop open and close on a fold.
+2. Design a **switch** that notices when the door opens. Draw it on card and label it: where is the sensor? What touches what?
+3. Add a cardboard **controller** box and two **outputs**: a paper "speaker" and a paper "light".
+4. Write the program on the side of the box:
+> **Repeat forever: If the door is open, then beep and flash. Else, stay quiet.**
+5. Act it out with a partner: one opens the door, the other is the controller and holds up the BEEP and FLASH cards.
+
+### Way 2: Simulation [Simulation]
+In your club's block-coding tool, or with your robot kit's buttons:
+1. Use a **button** (or a key on the keyboard) as the "door switch".
+2. Write: **forever: if the button is pressed, then play a sound and show a picture (or flash a light); else, clear the screen.**
+3. Test it. Then change the program so it only beeps **once** each time the door opens, not again and again. (Hint: you may need a **wait** block.)
+
+### Way 3: Real circuit with a pressure mat [Real Robot] [Adult needed]
+
+> [Adult needed] Adult present for the whole activity. AA batteries only. Check the circuit before the batteries go in.
+
+**What you need:**
+- A **2 × AA battery holder** with wires and 2 AA batteries
+- A **3 V buzzer** (a small "active" buzzer that beeps by itself when powered)
+- **1 LED** (red, yellow or green) and **1 resistor** of about 100 Ω
+- Two pieces of thick card about 15 cm × 15 cm
+- A piece of sponge or folded card about 1 cm thick, with a big hole cut in the middle
+- Kitchen foil, tape
+
+**Build the pressure mat (a switch):**
+1. Cover the middle of each piece of card with a square of foil. Leave a strip of foil running to one edge as a "tail" to connect wires.
+2. Put the sponge "spacer" on one card, with the hole over the foil. Put the other card on top, foil side down. The two foil squares should face each other through the hole, **without touching**.
+3. Tape the edges together. Now when someone steps on the mat, the foil squares touch through the hole and close the circuit. When they step off, the spacer pushes them apart.
+
+**Connect the circuit:**
+4. With the batteries **out**, connect: battery **+** → buzzer **+** (the buzzer's longer leg or red wire) → buzzer **–** → one foil tail of the mat → other foil tail → battery **–**.
+5. **Add the light:** connect the LED and resistor in a second path beside the buzzer, from battery + to the first foil tail. (Long leg of the LED towards +.) Ask your adult to check.
+6. **Adult check:** make sure no bare wires or foil touch where they shouldn't.
+7. Put the batteries in. Step on the mat. **Beep and flash!** Step off: quiet.
+8. Put the mat inside a doorway (on the floor, flat, where nobody can trip on wires).
+
+> **Starter (Tumi's version)**
+> Play *Alarm Guard.* One person is the alarm, sitting with eyes closed beside a "door" (two chairs). Others try to tiptoe through. If the alarm hears someone, they shout "BEEP!" and point. Then try again with the alarm using a hand on the floor to feel footsteps instead of listening. Which works better?
+
+---
+
+### 6. Think about it
+
+1. What's the difference between a false alarm and a missed alarm? Which is more dangerous for a smoke alarm? For a shop doorbell?
+2. Why did Ayanda want a light as well as a sound?
+3. In the simulation, why might you want the alarm to beep only once, instead of beeping the whole time the door is open?
+4. Who in your community might need an alarm that flashes or vibrates?
+
+---
+
+### 7. Eish, something went wrong!
+
+**Mistake 1: the alarm that never stopped.**
+Lwazi's first pressure mat beeped all the time, even with nobody on it.
+
+"It's a very nervous alarm," said Tumi.
+
+**What went wrong?** The spacer was too thin. The foil squares were touching even when nobody stood on the mat. The switch was always closed.
+
+**How he fixed it:** a thicker spacer with a slightly smaller hole. Now the foil only touches when someone presses down.
+
+**Mistake 2: the alarm nobody noticed.**
+Naledi's mat worked perfectly. But she put it under a rug in the back of the hall, and the buzzer was so quiet that nobody heard it over the noise of the club.
+
+**What went wrong?** An alarm is only useful if the **right people notice it**, in the **right place**.
+
+**How to fix it:** put the warning (buzzer and light) where the person who needs it will be, not next to the sensor. That's why Mr Dube's light was in the back room, not at the door.
+
+**Another common mistake:** making the alarm so loud and so sensitive that it goes off for everything. People get annoyed and switch it off, and then it can't help at all.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**An alarm for someone who can't hear it.**
+Choose one situation:
+- a doorbell for a Deaf family
+- a baby monitor for a parent who is hard of hearing
+- a smoke-alarm helper for someone who sleeps very deeply
+
+1. Find out (by asking, reading or asking an adult) how people in this situation know when something happens.
+2. Design an alarm that warns them **without sound**. Will you use a light? Vibration? Something else? Where will the warning be?
+3. Draw your design, with labels: sensor, controller, output.
+4. Write the program, using **if… then… else**.
+5. Think about **false alarms** and **missed alarms**: which would be worse in your situation? How would you balance them?
+
+---
+
+### 9. Quick recap
+
+- An **alarm** senses something, decides if it matters, and **warns** people.
+- A **detector** is the sensing part: switches, smoke sensors, motion sensors, pressure mats.
+- **False alarms** warn when nothing is wrong. **Missed alarms** stay quiet when something is wrong. Balance them with **sensitivity**.
+- Put the warning **where the right person will notice it**.
+- Use **sound, light and vibration** so everyone can be warned.
+
+---
+
+### 10. Check your understanding
+
+**A. False alarm or missed alarm?**
+1. A smoke alarm beeps because someone made toast.
+2. A door alarm doesn't beep when a customer walks in.
+3. A car alarm goes off because of a loud thunderstorm.
+
+**B. True or false?**
+4. A good alarm only uses sound.
+5. Too many false alarms can make people ignore an alarm.
+6. A pressure mat is a kind of switch.
+
+**C. Think and explain.**
+7. Why did the crew put Mr Dube's warning light in the back room instead of next to the door?
+
+> **Teach it back**
+> Find an alarm or detector at home (a smoke alarm, a car alarm, a phone alarm, a microwave beep). Explain what it senses, what it decides and how it warns. With an adult, check if your home has a smoke alarm and press its test button. Colour in your Chapter 22 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **alarm** | A machine that warns people when something happens. |
+| **detector** | The part of an alarm that senses something. |
+| **false alarm** | When an alarm warns but nothing is wrong. |
+| **missed alarm** | When something is wrong but the alarm doesn't warn. |
+| **sensitivity** | How easily a sensor or alarm reacts. |
+| **switch** | A part that opens or closes a circuit. |
+| **buzzer** | A small part that makes a beeping sound when electricity flows through it. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+At the end of the month, Mr Dube put a handwritten sign in his shop window:
+
+> **WE HEAR YOU. WE SEE YOU. COME IN.**
+
+Underneath, in smaller letters, someone had added:
+> *Alarm by Maluti View Robot Club.*
+
+The crew stood outside, looking at it.
+
+"Gogo's cart," said Naledi, counting on her fingers. "Bra Jabu's trolley. Mr Dube's door."
+
+"None of them were really robots," said Lwazi.
+
+"But all of them used what we learnt about robots," said Ayanda. "Sensing. Deciding. Acting. And listening to people first."
+
+Mam' Zola came to stand beside them. "That's engineering. And next, we're going to talk about the biggest question of all."
+
+"Bigger than robots?" asked Tumi.
+
+"About robots," said Mam' Zola. "And something people keep calling AI."
+
+Tumi frowned. "Hawu. Aren't they the same thing?"
+
+Mam' Zola smiled. "Hold that question."
+
+---
+
+### Sharp sharp! Part 7 complete
+
+You've finished **Part 7: Become a Robot Problem-Solver**. You can now:
+- design for a real person by listening first, and separate needs, wants and constraints
+- sort materials by their properties, and design technology that helps people instead of replacing them
+- build alarms that sense, decide and warn, and balance false alarms and missed alarms
+- make designs that work for everyone
+
+Colour in your **Part 7 badge** in your Inventor Passport. You're officially a problem-solver for your community.
 
 ---
 
@@ -5063,3 +5854,42 @@ Only "moving + dark" switches the light on. For the extra challenge, the control
 8. Any two, for example: are both motors wired the right way round? Are the batteries fresh? Is the sensor clean and pointing at the floor? Did I send the new program?
 
 **Missions (for facilitators):** kits differ, so let learners find the matching blocks in your tool. Mission 2 almost never makes a perfect square on the first try; that's the calibration lesson. For Mission 3, slower speeds and smaller turns usually help. If no kit is available, the simulator or paper version meets the same learning goals.
+
+### Chapter 20 · Granny's Grocery Helper
+
+1. Need.
+2. Want.
+3. Constraint.
+4. Need. (Also accept constraint with a good explanation, since it's about safety on a hill.)
+5. False. Bigger wheels roll over rough ground more easily.
+6. False. Sometimes a simpler, non-robot solution is better.
+7. True.
+8. Gogo said she can't see small screens without her glasses, so a screen wouldn't help her and would only add cost and weight. (Any similar answer.)
+
+**Testing (for facilitators):** the key learning points are: listen before designing; test on realistic surfaces with realistic loads; bigger wheels on rough ground; brakes on slopes; and choosing the simplest solution that meets the need. Celebrate groups that chose a non-robot solution for good reasons.
+
+### Chapter 21 · Keep It Clean, Kasi!
+
+1. Magnetic or not (a magnet).
+2. Size (a sieve with holes).
+3. Weight (air: light paper blows away) or shape.
+4. False. Aluminium, for example, isn't magnetic.
+5. True.
+6. False. The order changes what ends up where.
+7. Robots can change people's jobs and income. Engineers should ask how technology can help people like Bra Jabu, not just replace them. (Any similar answer.)
+
+**Sorting machine (for facilitators):** a good order is usually magnet → size → air → what's left. Some steel bottle caps and lids are magnetic; plastic caps aren't. Check items before the session: some "steel" items have plastic linings, and some cans are steel (food tins). Let learners discover the aluminium surprise themselves.
+
+### Chapter 22 · Beep Beep! Alarms and Detectors
+
+1. False alarm.
+2. Missed alarm.
+3. False alarm.
+4. False. Good alarms often use light and vibration too.
+5. True.
+6. True.
+7. Mr Dube is in the back room when he needs the warning. A light by the door wouldn't help him there. (Any similar answer.)
+
+**Pressure mat (for facilitators):** check that the spacer is thick enough that the foil doesn't touch when nobody stands on it. Use an *active* 3 V buzzer (it beeps by itself with DC power). Keep wires flat and taped down so no one trips. Use the LED with a resistor as in Chapter 8. Remove batteries after the activity.
+
+**Simulation:** to beep once per door opening, learners can add "wait until the button is released" (or a short wait) after the beep.

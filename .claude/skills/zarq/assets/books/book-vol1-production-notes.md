@@ -478,3 +478,83 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Part 7 (Chapters 20–22, robots for real people), Chapter 25 (careers).
 - Build level: Simulation or Real Robot with Adult needed; paper version for no-kit clubs.
 - Estimated class time: two 90-minute sessions.
+
+---
+
+## Chapter 20 · Granny's Grocery Helper
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 20.1 · Chapter opener.** A long gravel road up a hill to Gogo Mabandla's house. Gogo, with a heavy shopping bag in each hand, resting halfway; a minibus taxi driving away at the bottom; the crew watching from the gate.
+- **IMG 20.2 · Human-centred design (diagram art).** Six steps in a loop: an ear (listen), a target (define), a lightbulb (imagine), a cardboard box (build), a person pushing a model (test with user), a spanner (improve). The human figure is in the centre.
+- **IMG 20.3 · Carrying helpers.** Spot drawings: a small six-wheeled delivery robot on a pavement; a hospital robot cart in a corridor; a traditional wheelbarrow; a neighbour carrying shopping for an older woman.
+- **IMG 20.4 · Hawu! ancient wheelbarrow.** A historical-style drawing of a wheelbarrow with a large central wheel loaded with baskets, pushed along a country path.
+- **IMG 20.5 · Kasi conversation strip.** Four panels on Gogo's stoep as described in section 4: the crew with notebooks; Gogo holding up her phone and squinting; Gogo laughing about the groceries rolling to Matatiele.
+- **IMG 20.6 · Test track.** A table with a flat section, a tray of small stones, a board ramp on books, and a book "step"; a cardboard cart loaded with sand bags.
+- **IMG 20.7 · Eish! runaway cart.** The small cardboard cart rolling backwards off the ramp; then a close-up of the improved model with big lids as wheels and a cardboard brake flap.
+- **IMG 20.8 · Ending.** Gogo pushing a real cart up the hill: high handle, big trolley wheels, a brake flap, painted with a beadwork pattern. The crew cheering at the top; Gogo hugging Lwazi.
+
+## Notes for review
+- Fact checks before print: wheelbarrows recorded in China in the Han dynasty (about the 1st–2nd century CE), with central-wheel designs; small six-wheeled pavement delivery robots operate in some cities; hospital delivery robots that use lifts.
+- Gogo's line about Matatiele refers to the real nearby town; Maluti View stays fictional.
+- Pension day is shown as a normal, dignified routine.
+- This chapter pays off Gogo's arc from the bible ("sceptical of robots until the crew helps with her groceries") and the Chapter 2 wheelbarrow challenge.
+- The real cart in the ending is built with adult help (Bra Sipho, Mr Dube). The book doesn't suggest learners build full-size carts on their own.
+- Forward references: Chapter 21 (community), Chapter 24 (fairness and kindness), Part 9.
+- Build level: Cardboard Model with Adult needed for cutting.
+- Estimated class time: two 90-minute sessions.
+
+---
+
+## Chapter 21 · Keep It Clean, Kasi!
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 21.1 · Chapter opener.** A soccer field the morning after a match, with litter scattered (no real brand names on packaging). Lwazi holding his Kasi Sweeper, looking overwhelmed. In the background, Bra Jabu with a large wire trolley and three big bags, sorting.
+- **IMG 21.2 · Sorting by properties (diagram art).** Five small labelled stations: magnet lifting a tin; a sieve with caps falling through; a fan blowing paper off a slope; a camera looking at coloured bottles; flat and round items sliding differently on a ramp.
+- **IMG 21.3 · Steel vs aluminium (diagram art).** A magnet holding a food tin; next to it, the same magnet near a cool drink can with a small "no pull" sign.
+- **IMG 21.4 · Hawu! can cycle.** A circular arrow: a can → crushed bale → melting → new can, bicycle frame and car part.
+- **IMG 21.5 · Kasi conversation strip.** Four panels at the field as described in section 4. Bra Jabu: adult man, sturdy, cap, practical work clothes, dignified and warm. Panel 3: Lwazi quiet and thoughtful. Panel 4: Lwazi tearing his drawing.
+- **IMG 21.6 · Sorting machine build.** Children at a table with a cardboard machine of four stations, a magnet in a plastic bag, a lid with holes, a card fan, labelled boxes.
+- **IMG 21.7 · Eish! wrong order.** Paper, chip packets and caps flying into the same box as Naledi fans; Tumi's sweet wrapper floating past; a magnet ignoring a can.
+- **IMG 21.8 · Ending.** Bra Jabu's improved trolley with big wheels, a fold-down cover and painted labels CANS · PLASTIC · PAPER; Lwazi's cardboard can-crusher model in Bra Jabu's hands; three labelled boxes at the field gate.
+
+## Notes for review
+- Fact checks before print: most beverage cans in South Africa are aluminium, but some are steel (a cautious wording, "most cool drink cans", is used); eddy-current separators for aluminium; optical sorters and AI robot arms in recycling plants; aluminium can be recycled repeatedly without loss of quality; reclaimers collect a large share of South Africa's post-consumer recyclables (figures often quoted as most of it; the text says "a large share" to avoid a specific number).
+- Sensitivity: Bra Jabu and reclaimers are shown with dignity and expertise; the chapter models "helper, not replacement". Ask a reviewer who works with reclaimer organisations to check the tone.
+- New supporting character: **Bra Jabu**, reclaimer. Add to the bible if approved.
+- Safety and hygiene: clean items only, no glass or sharp edges, gloves outdoors, adult supervision.
+- Forward references: Chapter 22 (alarms), Chapter 24 (fairness and jobs), Chapter 25 (jobs of the future).
+- Build level: Cardboard Model.
+- Estimated class time: one or two 90-minute sessions (plus the audit outside).
+
+---
+
+## Chapter 22 · Beep Beep! Alarms and Detectors
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 22.1 · Chapter opener.** Mr Dube in his spaza shop doorway explaining, with the back room door ajar behind him; Lwazi miming a loud siren; Ayanda thoughtful. Mr Dube wears a small hearing aid (shown naturally, not highlighted).
+- **IMG 22.2 · Sense, decide, warn (diagram art).** Door switch → controller → three outputs: speaker (sound), lightbulb (light), phone with vibration lines.
+- **IMG 22.3 · False vs missed alarm (diagram art).** Two panels: an alarm beeping at a cat (false alarm); a silent alarm while a person walks in (missed alarm).
+- **IMG 22.4 · Hawu! smoke alarm inside.** A cut-away of a smoke alarm showing a dark chamber, a light beam passing a sensor; second view with smoke particles scattering light onto the sensor.
+- **IMG 22.5 · Kasi conversation strip.** Four panels at Mr Dube's shop as described in section 4. Mam' Nomsa: older woman, shopping basket, cheerful. Small red light blinking in the back room.
+- **IMG 22.6 · Pressure mat (diagram art).** Exploded view: bottom card with foil, sponge spacer with a hole, top card with foil; then the assembled mat with a foot pressing down and the foil touching; circuit to a buzzer and an LED with resistor and a 2 × AA holder.
+- **IMG 22.7 · Eish! nervous alarm.** Lwazi's mat beeping with nobody on it; Tumi covering his ears and laughing. Inset: Naledi's quiet mat under a rug while the club is noisy.
+- **IMG 22.8 · Ending.** Mr Dube's shop window with the handwritten sign; the crew outside looking proud; Mam' Zola walking up.
+- **IMG 22.9 · Part 7 badge.** Round passport badge: a heart, a shopping cart wheel and a small alarm bell, with "PROBLEM-SOLVER" and "PART 7" lettering, Glacier Teal accent.
+
+## Notes for review
+- Fact checks before print: photoelectric smoke alarms use light scattering in a dark chamber (ionisation alarms work differently, hence "many smoke alarms"); flashing and vibrating alerting devices for Deaf and hard-of-hearing people (doorbells, pillow shakers); river-level early-warning sensors.
+- Safety: pressure-mat circuit uses 2 × AA, an active 3 V buzzer, an LED with a resistor, flat taped wires; adult present. Smoke-alarm testing at home with an adult.
+- Inclusion: Mr Dube's hearing aid is shown naturally; Deaf and hard-of-hearing users are designed for, not pitied. Use "Deaf" (capital D) for the Deaf community.
+- New minor character: **Mam' Nomsa**, customer (one scene).
+- Forward references: Part 8 (Chapter 23: robots and AI).
+- Build level: all three (Cardboard Model, Simulation, Real Robot with Adult needed).
+- Estimated class time: two 90-minute sessions.

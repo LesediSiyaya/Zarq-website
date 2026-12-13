@@ -121,7 +121,7 @@ No kit **and** no computer? Use the paper version at the end of this section.
 1. Connect the robot and open the coding tool.
 2. Write: **move forward for 1 second, then stop.**
 3. Send the program to the robot and run it.
-4. 🎉 Your first real program! Now change the time to 2 seconds. Predict how far it will go. Test.
+4. Your first real program! Now change the time to 2 seconds. Predict how far it will go. Test.
 
 ### Mission 2: Draw a square
 1. Use a **repeat 4 times** loop with **move forward** and **turn right** inside.
@@ -287,7 +287,7 @@ You've finished **Part 6: Build Your First Robot**. You can now:
 - build a brushbot that moves with real power, safely
 - write, send, test and debug a real robot program (or a simulated one)
 
-Colour in your **Part 6 badge** in your Inventor Passport. You've officially built and programmed a robot. Sharp sharp, inventor!
+Colour in your **Part 6 badge** in your Inventor Passport. You've officially built and programmed a robot.
 
 ---
 
