@@ -212,8 +212,8 @@ A teddy bear has a face, but it can't sense, decide or act. And many real robots
 **C. Fix Lwazi's sentence.**
 6. "A robot is anything that moves by itself." Rewrite it so it's correct.
 
-> **Sharp Sharp! checkpoint**
-> Explain to someone at home, in your own words, what makes a robot a robot. When you've done it, colour in your Chapter 1 badge in your Inventor Passport.
+> **Teach it back**
+> Explain to someone at home, in your own words, what makes a robot a robot. When you've done it, colour in your Chapter 1 stamp in your Inventor Passport.
 
 ---
 

@@ -9,7 +9,10 @@ Status: Stage 2 draft for Lesedi's review (Dec 2026). Kit-neutral. Glossary in E
 | 2 | Sharp Sharp, Robot! | Cardboard, code and curiosity: your crew's guide to building smart machines | Builder | 10–14 | Heather Lavender |
 | 3 | Hawu! I Built That? | A step-by-step journey into robots, sensors and smart machines | Inventor | 12–16 | Quartz Rose |
 
-Volume 1 features carried from the other titles: "Hawu! Fun Fact" boxes, "Sharp Sharp!" checkpoint badge after each chapter, closing teaser for Volume 2. Chapter 19 in Volume 1 is a short programming taster; full programming is Volume 2.
+Volume 1 features carried from the other titles (placed only where the meaning fits):
+- "Sharp sharp" means "all good, we're set, see you". It is used only at real milestones: the "Sharp sharp! Part complete" page at the end of each of the 9 Parts (the Part badge in the Inventor Passport), the final page teaser for Volume 2, and in dialogue when a character genuinely means agreement or goodbye (rarely, never as filler). Chapters end with "Teach it back" and a chapter stamp instead.
+- "Hawu! Fun Fact" boxes appear only when a fact is genuinely surprising (Hawu = disbelief), not as a fixed slot in every chapter.
+- "Eish, something went wrong!" stays in every chapter because every chapter has a mistake to fix. Chapter 19 in Volume 1 is a short programming taster; full programming is Volume 2.
 
 ## Setting
 Maluti View: a fictional neighbourhood inspired by the Matatiele area (mountains, rondavels and RDP houses side by side, a spaza shop, a taxi rank, a primary school, a community hall where the crew's after-school tech club meets). Fictional so no real school or person is implied.
@@ -60,6 +63,7 @@ Maluti View: a fictional neighbourhood inspired by the Matatiele area (mountains
 - Write to "you", like a patient, funny older mentor.
 - Explanations: plain English, average sentence under 15 words, paragraphs of 2–4 sentences, one idea at a time.
 - Kasi talk lives in dialogue, reactions, jokes and activity titles, never inside a technical definition. At most one or two expressions per short exchange.
+- Expression placement: each expression has one meaning and appears only where that meaning fits. Eish = frustration or a problem; Yoh = amazement; Hawu = disbelief at something surprising; Sharp sharp = all good, agreed, goodbye. Never use one as a label for something that doesn't match its meaning.
 - Approved expressions: Eish (frustration, surprise), Yoh (amazement), Hawu (disbelief), Sharp sharp (all good, see you, agreed), Haibo (no way), Shame (sympathy), Now now (soon), Lekker (nice), Howzit (hello), Chommie (friend), Aowa (Sesotho: no!), Ewe (isiXhosa: yes), Ee (Sesotho: yes), "Let's make a plan".
 - Avoid: insults, swearing, glamorising crime, mocking accents, regional stereotypes, slang a 7-year-old could not decode from context.
 - Mistakes: say "not yet", "that's data", "good find". Never "wrong", "stupid", "easy" (easy makes a struggling child feel bad).
