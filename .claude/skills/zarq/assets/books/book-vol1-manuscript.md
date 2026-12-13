@@ -10,34 +10,283 @@ Review draft · 28 of 28 chapters · December 2026
 
 ## Contents
 
-1. Yoh! What Even Is a Robot?
-2. Machine, Computer, Robot: Eish, What's the Difference?
-3. Robots in the Kitchen, Clinic and Kraal
-4. Robots Do the 3 Ds: Dull, Dirty, Dangerous
-5. Robot Senses: Sensors
-6. The Robot Brain: Controllers
-7. Making Things Move: Actuators and Motors
-8. No Power, No Party: Energy and Batteries
-9. Step by Step: Instructions and Sequences
-10. Grid Games: Writing Your First Algorithm
-11. Spot the Pattern, Save the Steps
-12. Again and Again: Loops
-13. If This, Then That: Conditions
-14. Watch Out! Obstacles and Sensors Together
-15. Eish, It's Broken! Becoming a Debugger
-16. Design Before You Build
-17. Cardboard Champion
-18. Bzzz! Your First Moving Robot
-19. Plug In the Brain: Program a Real Robot
-20. Granny's Grocery Helper
-21. Keep It Clean, Kasi!
-22. Beep Beep! Alarms and Detectors
-23. Robot or AI? Hawu, Aren't They the Same?
-24. Build It Fair, Build It Kind
-25. Jobs of the Future and Your Place in Them
-26. Plan Your Big Invention
-27. Build, Test, Eish, Repeat
-28. Show and Tell Like a Pro
+- Hello, inventor!
+- Meet the crew
+- The Builder's Promise
+- My Inventor Passport
+- Chapter 1 · Yoh! What Even Is a Robot?
+- Chapter 2 · Machine, Computer, Robot: Eish, What's the Difference?
+- Chapter 3 · Robots in the Kitchen, Clinic and Kraal
+- Chapter 4 · Robots Do the 3 Ds: Dull, Dirty, Dangerous
+- Chapter 5 · Robot Senses: Sensors
+- Chapter 6 · The Robot Brain: Controllers
+- Chapter 7 · Making Things Move: Actuators and Motors
+- Chapter 8 · No Power, No Party: Energy and Batteries
+- Chapter 9 · Step by Step: Instructions and Sequences
+- Chapter 10 · Grid Games: Writing Your First Algorithm
+- Chapter 11 · Spot the Pattern, Save the Steps
+- Chapter 12 · Again and Again: Loops
+- Chapter 13 · If This, Then That: Conditions
+- Chapter 14 · Watch Out! Obstacles and Sensors Together
+- Chapter 15 · Eish, It's Broken! Becoming a Debugger
+- Chapter 16 · Design Before You Build
+- Chapter 17 · Cardboard Champion
+- Chapter 18 · Bzzz! Your First Moving Robot
+- Chapter 19 · Plug In the Brain: Program a Real Robot
+- Chapter 20 · Granny's Grocery Helper
+- Chapter 21 · Keep It Clean, Kasi!
+- Chapter 22 · Beep Beep! Alarms and Detectors
+- Chapter 23 · Robot or AI? Hawu, Aren't They the Same?
+- Chapter 24 · Build It Fair, Build It Kind
+- Chapter 25 · Jobs of the Future and Your Place in Them
+- Chapter 26 · Plan Your Big Invention
+- Chapter 27 · Build, Test, Eish, Repeat
+- Chapter 28 · Show and Tell Like a Pro
+- New words, no stress: the full glossary
+- Materials checklist
+- Builder safety summary for adults
+- My Inventor Passport record
+- Certificate
+- Answer key
+
+---
+
+## Hello, inventor!
+
+Welcome to the club. This book is your guide to robots: what they are, how they work and how to build your own. You don't need to know anything about robots yet. You just need curiosity and a pencil.
+
+You'll meet a crew of friends from Maluti View who find a half-built robot in their club's storeroom. Chapter by chapter, they finish it, upgrade it and use what they learn to solve real problems in their community. You'll learn alongside them.
+
+### How this book works
+
+The book has 28 chapters in 9 Parts. Every chapter follows the same pattern, so you always know what's coming:
+
+1. **A story** about the crew and their robot, Chommie.
+2. **Meet the big idea:** the main thing you'll learn, explained step by step.
+3. **Real life:** where you can find this idea in the real world.
+4. **Kasi conversation:** a short comic about the crew.
+5. **Let's try it:** an activity to do with your hands.
+6. **Think about it:** questions to talk about.
+7. **Eish, something went wrong!** A mistake to find and fix.
+8. **Challenge accepted!** A harder task for when you're ready.
+9. **Quick recap:** the big ideas in a few lines.
+10. **Check your understanding:** questions to test yourself, and a "Teach it back" task.
+11. **New words, no stress:** the new words from the chapter, explained simply.
+
+You'll find the answers at the back of the book. Try the questions first. Checking your answers afterwards is part of learning, not cheating.
+
+### Build levels
+
+Every activity has a build level, so you know what you need before you start.
+
+| Icon | Build level | What it means |
+|---|---|---|
+| Box | **Cardboard Model** | You build or act it out with paper, cardboard and everyday things. No electronics. |
+| Screen | **Simulation** | You test your idea on a computer or tablet, in a pretend world on screen. |
+| Lightning bolt | **Real Robot** | You use real electronics: batteries, motors, lights or a robot kit. |
+
+Most activities in this book are Cardboard Models. You can learn almost everything with cardboard, string and bottle caps. If your school or club has a robot kit or a computer, you'll find ways to use it too.
+
+### Other icons
+
+| Icon | Name | What it means |
+|---|---|---|
+| Seedling | **Starter** | An easier version of the activity, for younger builders or anyone who wants a gentler start. |
+| Up arrow | **Level Up** | A harder challenge for older builders or anyone who wants more. |
+| Two hands | **Adult needed** | An adult must be with you for this activity. Don't start without one. |
+| Six-step circle | **Eish Loop** | Time to predict, build, test and fix. |
+| Exclamation burst | **Hawu! Fun Fact** | A fact so surprising you might not believe it at first. |
+| Badge | **Sharp sharp! Part complete** | You've finished a Part. Colour in your Part badge. |
+
+### The Eish Loop
+
+Every build in this book follows the same six steps:
+
+1. **Predict:** What do I think will happen?
+2. **Build:** Make it or write it.
+3. **Test:** Try it. Watch carefully.
+4. **Eish!** Something went wrong. That's normal!
+5. **Fix:** Find the problem and change *one thing*.
+6. **Explain:** What was wrong? How did I fix it? What did I learn?
+
+Then go round again. Real inventors and engineers do this every day. When something goes wrong, it doesn't mean you're bad at this. It means you've found something to learn.
+
+### Your Inventor Passport
+
+At the end of every chapter there's a **Teach it back** task: you explain what you learned to someone at home. When you've done it, colour in that chapter's stamp in your **Inventor Passport** (a few pages on). Finish all the chapters in a Part and you earn that Part's badge. Finish all nine Parts and you can fill in your certificate at the back of the book.
+
+### For parents, teachers and facilitators
+
+- The book is written for ages 7 to 12. **Starter** boxes suit ages 7 to 9. **Level Up** boxes stretch learners up to about 14.
+- Chapters can be done in order at home, in class or in an after-school club. Each chapter fits one or two sessions of about an hour.
+- No robot kit is needed for most of the book. Where a kit helps (Chapter 19), any kit that can be programmed with blocks will work, and there is always a paper or simulation option.
+- Please read the **Builder safety summary for adults** at the back of the book before Chapter 7. Activities marked [Adult needed] must be supervised.
+- The answers and notes for facilitators are at the back of the book.
+
+---
+
+## Meet the crew
+
+**Naledi Mokoena, 11 · the Designer**
+Naledi always has a pencil behind her ear and a sketchbook full of inventions. She speaks Sesotho at home and asks "but why?" about everything. She wants to jump straight from an idea to a finished robot, so testing is the thing she has to learn.
+*"Wait, wait, what if it could…?"*
+
+**Lwazi Mabandla, 12 · the Joker**
+Lwazi lives with his Gogo and speaks isiXhosa at home. He's funny and brave about trying new things. He also rushes, skips instructions and makes more mistakes than anyone. His shoelace is always untied, and his pocket is full of bottle tops "for emergencies".
+*"Eish! Okay… okay. Let's make a plan."*
+
+**Ayanda Nkosi, 10 · the Thinker**
+Ayanda is careful, patient and notices every detail. She loves finding out how things work and is brilliant at spotting patterns. Her bright wheelchair is covered in reflective stickers the crew put on together. She has good ideas, but she likes to be sure before she shares them.
+*"Let's check step three again."*
+
+**Tumi Mokoena, 7 · the Little One**
+Tumi is Naledi's little brother. He tags along to club and asks the questions everyone else is too shy to ask. He's fearless, honest and always hungry.
+*"Is it alive?" "Can it eat pap?"*
+
+**Chommie · the robot**
+Chommie is a small robot the crew finds half-built in the club's storeroom. Its body is a lunchbox-sized box, with a round screen face and an antenna with a bottle-cap tip. Chommie is polite, eager and takes every instruction *exactly* as it's given, which causes a lot of trouble. It loves the word "sharp".
+*"Instruction received!" "Instruction unclear. Should I…?"*
+
+**The grown-ups**
+- **Mam' Zola** runs the after-school tech club. Safety always comes first, and she never just gives you the answer.
+- **Gogo Mabandla** is Lwazi's grandmother. She's sharp, funny and doesn't trust robots… yet.
+- **Mr Dube** owns the spaza shop on the crew's walk home.
+- **Aunt Mpho** is Naledi's aunt, a nurse at the big hospital in the city.
+
+The crew lives in **Maluti View**, a neighbourhood with mountains, rondavels, a spaza shop, a taxi rank, a primary school and a community hall where the club meets. Maluti View is made up, but you might find it looks a lot like home.
+
+---
+
+## The Builder's Promise
+
+Real inventors keep themselves and other people safe. Read this promise with an adult. Then sign it before you start building.
+
+**I promise that:**
+
+1. I will ask an adult before I start any activity marked **[Adult needed]**, and I will wait until they are with me.
+2. I will let an adult do the cutting with craft knives, making holes and anything hot. I will only use child-safe scissors myself.
+3. I will **never** use button or coin batteries. I will only use AA batteries in a holder.
+4. I will **never** connect the + and – ends of a battery straight to each other.
+5. I will **never** cut, bite, crush or open a battery, or put one in a fire. I won't mix old and new batteries.
+6. If a battery, wire or motor feels hot, I will let go and tell an adult.
+7. I will **never** play with wall plugs, sockets, extension cords or mains electricity.
+8. I will only use syringes with **no needles**, new from a pharmacy.
+9. I will keep small parts, magnets and batteries away from babies and small children.
+10. I will move slowly in movement games and stop straight away when someone calls **"FREEZE!"**.
+11. I will ask before I take photos of people or share anything about them.
+12. I will tidy up, put tools away and recycle used batteries at a drop-off point.
+13. When something goes wrong, I will say "not yet" instead of giving up.
+
+| | |
+|---|---|
+| Builder's name | ______________________________ |
+| Builder's signature | ______________________________ |
+| Adult's name | ______________________________ |
+| Adult's signature | ______________________________ |
+| Date | ______________________________ |
+
+---
+
+## My Inventor Passport
+
+This Passport belongs to: ______________________________
+
+Club, school or home: ______________________________
+
+Date I started: ______________________________
+
+When you finish a chapter's **Teach it back** task, colour in its stamp. When you finish every chapter in a Part, colour in the Part badge.
+
+### Part 1 · Welcome to the World of Robots
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 1 · Yoh! What Even Is a Robot? | |
+| ○ | 2 · Machine, Computer, Robot: Eish, What's the Difference? | |
+
+**Part 1 badge: Robot Detective** ○
+
+### Part 2 · Robots Are Everywhere
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 3 · Robots in the Kitchen, Clinic and Kraal | |
+| ○ | 4 · Robots Do the 3 Ds: Dull, Dirty, Dangerous | |
+
+**Part 2 badge: Robot Spotter** ○
+
+### Part 3 · Meet the Parts of a Robot
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 5 · Robot Senses: Sensors | |
+| ○ | 6 · The Robot Brain: Controllers | |
+| ○ | 7 · Making Things Move: Actuators and Motors | |
+| ○ | 8 · No Power, No Party: Energy and Batteries | |
+
+**Part 3 badge: Robot Builder** ○
+
+### Part 4 · Think Like a Robot
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 9 · Step by Step: Instructions and Sequences | |
+| ○ | 10 · Grid Games: Writing Your First Algorithm | |
+| ○ | 11 · Spot the Pattern, Save the Steps | |
+
+**Part 4 badge: Programmer** ○
+
+### Part 5 · Teach Your Robot to Make Decisions
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 12 · Again and Again: Loops | |
+| ○ | 13 · If This, Then That: Conditions | |
+| ○ | 14 · Watch Out! Obstacles and Sensors Together | |
+| ○ | 15 · Eish, It's Broken! Becoming a Debugger | |
+
+**Part 5 badge: Debugger** ○
+
+### Part 6 · Build Your First Robot
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 16 · Design Before You Build | |
+| ○ | 17 · Cardboard Champion | |
+| ○ | 18 · Bzzz! Your First Moving Robot | |
+| ○ | 19 · Plug In the Brain: Program a Real Robot | |
+
+**Part 6 badge: Robot Maker** ○
+
+### Part 7 · Become a Robot Problem-Solver
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 20 · Granny's Grocery Helper | |
+| ○ | 21 · Keep It Clean, Kasi! | |
+| ○ | 22 · Beep Beep! Alarms and Detectors | |
+
+**Part 7 badge: Problem-Solver** ○
+
+### Part 8 · Robots, AI and Our Future
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 23 · Robot or AI? Hawu, Aren't They the Same? | |
+| ○ | 24 · Build It Fair, Build It Kind | |
+| ○ | 25 · Jobs of the Future and Your Place in Them | |
+
+**Part 8 badge: Future Thinker** ○
+
+### Part 9 · The Young Inventor's Showcase
+| Stamp | Chapter | Date |
+|---|---|---|
+| ○ | 26 · Plan Your Big Invention | |
+| ○ | 27 · Build, Test, Eish, Repeat | |
+| ○ | 28 · Show and Tell Like a Pro | |
+
+**Part 9 badge: Young Inventor** ○
+
+### My Robot Promises (from Chapter 24)
+Write the promises your crew made about building robots that are fair and kind.
+
+1. ______________________________
+2. ______________________________
+3. ______________________________
+
+When all nine badges are coloured in, turn to the certificate at the back of the book.
 
 ---
 
@@ -1916,7 +2165,7 @@ Ayanda came over with her checklist. "Let's check step by step."
 
 Lwazi turned his LED around. It glowed red.
 
-"Doctor Debug strikes again," said Naledi.
+"Bug found, bug fixed," said Naledi. "Who knew?"
 
 "Not yet," said Ayanda. "First he has to stop talking to it."
 
@@ -5118,7 +5367,7 @@ People sort by looking and feeling. Machines sort by testing **properties**. A *
 
 ### Important: not all metal is magnetic
 - **Steel** (food tins, many lids and bottle caps) **is** pulled by a magnet.
-- **Aluminium** (most cool drink cans) **is not** pulled by a magnet.
+- **Aluminium** (many cool drink cans) **is not** pulled by a magnet. Some cans are steel, so test with a magnet.
 
 Recycling plants use other tricks to pull out aluminium, like special spinning magnets that push it away instead.
 
@@ -5223,7 +5472,7 @@ Then the magnet station: the magnet picked up the steel tins and bottle caps, bu
 
 **What went wrong?**
 1. The **order** of the stations mattered. Fanning first blew small, light items (like plastic bottle caps) into the wrong box. Sorting by size **before** air would have caught them.
-2. The magnet wasn't broken. Most cool drink cans are **aluminium**, which isn't magnetic. Naledi's machine needed a different way to sort them.
+2. The magnet wasn't broken. Naledi's cool drink cans were **aluminium**, which isn't magnetic. Naledi's machine needed a different way to sort them.
 
 **How to fix it:**
 - Think about the **order** of your stations, just like the order of conditions in Chapter 14. Which test should come first?
@@ -6473,7 +6722,7 @@ The idea with the highest total is often a good choice, but trust your heart too
 - **Software teams** often build the simplest working version first, test it with users, and then add features one by one.
 
 > **Hawu! Fun Fact**
-> Louis Braille went blind as a small child. When he was only about 15, he invented a system of raised dots that blind people could read with their fingertips. Today, Braille is used all over the world, including on many medicine boxes, lift buttons and bank notes.
+> Louis Braille went blind as a small child. When he was only about 15, he invented a system of raised dots that blind people could read with their fingertips. Today, Braille is used all over the world, including on many medicine boxes and lift buttons.
 
 ---
 
@@ -7273,6 +7522,317 @@ Then, from somewhere deep inside the box, a tiny voice crackled:
 
 > **Coming next: Volume 2 · *Sharp Sharp, Robot!***
 > *Cardboard, code and curiosity: your crew's guide to building smart machines.*
+
+---
+
+## New words, no stress: the full glossary
+
+All the new words from this book, in alphabetical order. The chapter numbers tell you where the word is taught, so you can go back and read more.
+
+The Sesotho and isiXhosa columns are for first-language speakers to fill in. If you speak Sesotho or isiXhosa at home, ask someone in your family how they would say each word, and write it in. Sometimes people simply use the English word, like "robot". That's fine too: write it in.
+
+| Word | What it means | Chapter | Sesotho | isiXhosa |
+|---|---|---|---|---|
+| **the 3 Ds** | Dull, dirty and dangerous: the kinds of jobs robots are most useful for. | 4 | | |
+| **accuracy** | How often something is right. | 23 | | |
+| **act** | To do something in the real world, like move or make a sound. | 1 | | |
+| **actuator** | A part that makes something move or happen, like a motor. | 7 | | |
+| **alarm** | A machine that warns people when something happens. | 22 | | |
+| **algorithm** | A set of clear steps to solve a problem or finish a task. | 10 | | |
+| **artificial intelligence (AI)** | Computer programs that learn patterns from examples to make guesses or decisions. | 23 | | |
+| **artisan** | A skilled trades worker, like an electrician, fitter or mechanic. | 25 | | |
+| **audience** | The people watching and listening. | 28 | | |
+| **automatic** | Works by itself without a person controlling every step. | 1 | | |
+| **autonomous** | Able to work by itself, without a person controlling each step. | 3 | | |
+| **average** | A middle value: add the results and divide by how many there are. | 27 | | |
+| **axle** | A rod that goes through the middle of a wheel so it can turn. | 17 | | |
+| **balance** | When weight is spread evenly, so something doesn't tip or turn. | 18 | | |
+| **battery** | A store of energy that gives out electricity. | 8 | | |
+| **bias** | When something is unfair because it favours some things or people over others. | 23 | | |
+| **block coding** | Programming by dragging and joining blocks, each one an instruction. | 19 | | |
+| **blueprint** | A detailed, labelled drawing that shows how to build something. | 16 | | |
+| **brake** | A part that slows down or stops something moving. | 20 | | |
+| **brushbot** | A small moving machine that buzzes along on brush bristles. | 18 | | |
+| **bug** | A mistake in a program or design. | 9, 15 | | |
+| **bursary** | Money given to help a student pay for their studies. | 25 | | |
+| **buzzer** | A small part that makes a beeping sound when electricity flows through it. | 22 | | |
+| **calibrate** | To adjust and test until a machine does exactly what you want. | 19, 27 | | |
+| **career** | The kind of work a person does over a long time. | 25 | | |
+| **circuit** | A complete path that electricity flows around. | 8 | | |
+| **code** | Instructions written in a language a computer or robot understands. | 19 | | |
+| **command** | One instruction a robot understands, like "forward". | 10 | | |
+| **communicate** | To share ideas and information clearly. | 28 | | |
+| **computer** | A machine that follows instructions to work with information. | 2 | | |
+| **condition** | A question with only two answers: yes or no (true or false). | 13 | | |
+| **conductor** | A material that lets electricity flow through it, like metal or foil. | 8 | | |
+| **confidence** | Believing in yourself, even when you feel nervous. | 28 | | |
+| **consent** | Agreeing to something, knowing what it means. | 24 | | |
+| **constraint** | A limit you must design within, like cost or size. | 20 | | |
+| **controller** | The robot's "brain": it follows instructions and makes choices. | 1, 2, 6 | | |
+| **corrugated** | Made with a wavy layer inside, like most delivery boxes. | 17 | | |
+| **counting loop** | A loop that repeats an exact number of times. | 12 | | |
+| **data** | Information, like numbers, words or pictures, that computers use. | 23 | | |
+| **debug** | To find and fix mistakes in a program or design. | 9, 15 | | |
+| **design** | A plan for something you want to make, often with a labelled drawing. | 4, 16 | | |
+| **detector** | The part of an alarm that senses something. | 22 | | |
+| **digital kindness** | Being kind, honest and respectful when using and building technology. | 24 | | |
+| **direction** | The way something is facing or moving. | 10 | | |
+| **distance sensor** | A sensor that measures how far away something is. | 5, 14 | | |
+| **dress rehearsal** | A full practice, set up exactly like the real event. | 27 | | |
+| **drone** | A flying machine with no pilot on board. Some are remote-controlled, some fly by themselves. | 3 | | |
+| **echo** | A sound that bounces back off something. | 5 | | |
+| **else** | "Otherwise": what to do when the condition is false. | 13 | | |
+| **energy** | What is needed to make things move, light up or work. | 8 | | |
+| **engineer** | A person who uses science and maths to design and build things that solve problems. | 19, 25 | | |
+| **ethics** | Thinking about what is right and wrong. | 24 | | |
+| **fair test** | A test where you change only one thing and keep everything else the same. | 27 | | |
+| **fairness** | Treating everyone in a way that is right and equal. | 24 | | |
+| **false alarm** | When an alarm warns but nothing is wrong. | 22 | | |
+| **feedback** | Comments that help you improve your work. | 16, 28 | | |
+| **flowchart** | A drawing of a program, with diamonds for questions and arrows for what happens next. | 13 | | |
+| **force** | A push or a pull. | 20 | | |
+| **forever loop** | A loop that keeps repeating until the robot is switched off. | 12 | | |
+| **geometric** | Made of shapes like lines, triangles, squares and circles. | 11 | | |
+| **grid** | A pattern of squares in rows and columns, like a chessboard. | 10 | | |
+| **gripper** | The "hand" at the end of a robot arm. | 7 | | |
+| **growth mindset** | Believing you can get better at things by practising and learning. | 25 | | |
+| **hardware** | The physical parts of a robot or computer, like wires, motors and sensors. | 15 | | |
+| **human-centred design** | Designing by putting the person who will use it first. | 20 | | |
+| **hydraulics** | Using liquid pushed through pipes to move things. | 7 | | |
+| **if… then** | A rule that says what to do when a condition is true. | 13 | | |
+| **inclusive design** | Designing so that as many different people as possible can use something. | 16 | | |
+| **infrared** | A kind of light our eyes can't see. Warm bodies give it off. | 5 | | |
+| **input** | Information that goes into a computer or robot, often from a sensor. | 2, 6 | | |
+| **inspect** | To look at something carefully to check it's safe and working. | 4 | | |
+| **instruction** | A clear step that tells someone or something what to do. | 9 | | |
+| **inventor** | A person who creates something new. | Intro | | |
+| **iterate** | To repeat a cycle of building, testing and improving. | 27 | | |
+| **iteration** | One time through a loop, or one round of building, testing and improving. | 12, 27 | | |
+| **joint** | A place where two parts are joined and can bend or turn. | 7 | | |
+| **judgement** | Making a good choice when something is new or unclear. Robots find this hard. | 4 | | |
+| **learnership** | A programme where you learn and work at the same time, leading to a qualification. | 25 | | |
+| **LED** | A tiny light that uses very little electricity. | 8 | | |
+| **lever** | A bar that turns on a point to help lift or move things, like a seesaw. | 2 | | |
+| **light sensor** | A sensor that measures how bright or dark it is. | 5 | | |
+| **load** | The weight something has to carry. | 20 | | |
+| **loop** | An instruction that makes a robot repeat some steps. | 12 | | |
+| **machine** | A tool with parts that helps us do work. | 1, 2 | | |
+| **machine learning** | When a computer learns patterns from data instead of being given every rule. | 23 | | |
+| **magnetic** | Pulled by a magnet. | 21 | | |
+| **maze** | A puzzle of paths and walls with a way out. | 14 | | |
+| **measure** | To find out how much of something there is: how bright, how far, how hot. | 5 | | |
+| **measurement** | A size or amount found by measuring, like 30 cm. | 16 | | |
+| **memory** | The part of a computer that stores the program and information. | 6 | | |
+| **microcontroller** | A tiny computer on one chip, made to control a machine. | 6 | | |
+| **missed alarm** | When something is wrong but the alarm doesn't warn. | 22 | | |
+| **model** | A copy of something, often smaller or made from simpler materials, used to test ideas. | 17 | | |
+| **motor** | A machine that spins when electricity flows through it. | 7 | | |
+| **must-have** | A feature your invention needs to solve the problem. | 26 | | |
+| **need** | Something a design must do for it to work for the user. | 20 | | |
+| **nice-to-have** | An extra feature to add only if there's time. | 26 | | |
+| **obstacle** | Something in the way. | 10, 14 | | |
+| **off-centre** | Not in the middle. | 18 | | |
+| **operator** | The person who controls a machine. | 3 | | |
+| **output** | What a computer or robot does or shows, like a message, a sound or a movement. | 2, 6 | | |
+| **pattern** | Something that repeats in a way you can predict. | 11 | | |
+| **personal information** | Information about a person, like their name, face, voice, address or phone number. | 24 | | |
+| **pitch** | A short talk that explains your idea or invention. | 28 | | |
+| **pneumatics** | Using air pushed through pipes to move things. | 7 | | |
+| **poster** | A large sheet with words and pictures that explains your work at a glance. | 28 | | |
+| **predict** | To say what you think will happen next, before you test. | 11, 15 | | |
+| **priority** | Which thing is most important and must come first. | 14 | | |
+| **privacy** | People's right to keep their personal information safe and private. | 24 | | |
+| **process** | Working out what to do with the information, by following instructions. | 2 | | |
+| **program** | A set of instructions a robot or computer can follow. | 1, 6, 9 | | |
+| **programmer** | A person who writes programs. | 9 | | |
+| **project** | A planned piece of work with a goal. | 26 | | |
+| **property** | Something about a material you can test, like whether it's magnetic. | 21 | | |
+| **prototype** | A first test version of an invention. | 16 | | |
+| **reclaimer** | A person who collects and sorts recyclable materials, often called a waste picker. | 21 | | |
+| **recycle** | To turn used materials into new things. | 21 | | |
+| **reinforce** | To make something stronger. | 17 | | |
+| **remote-controlled** | Controlled by a person from a distance, with buttons, a joystick or a screen. | 3 | | |
+| **repeat** | To do the same thing again. | 11 | | |
+| **repeating unit** | The smallest part of a pattern that repeats. | 11 | | |
+| **repetitive** | Done the same way again and again. | 4 | | |
+| **resistor** | A part that slows down the flow of electricity to protect other parts. | 8 | | |
+| **responsible** | Having to make good choices and answer for what happens because of them. | 24 | | |
+| **risk** | Something that might go wrong. | 26 | | |
+| **robot** | A machine that can sense, decide and act on its own. | 1 | | |
+| **route** | The way you choose to get from one place to another. | 10 | | |
+| **rover** | A robot vehicle that drives around and explores, like the ones on Mars. | 3 | | |
+| **rule** | An instruction that says what to do in a certain situation: "If this, then that." | 6 | | |
+| **scope creep** | When a project keeps growing until it's hard to finish. | 26 | | |
+| **score** | To press a line into card so it folds neatly. | 17 | | |
+| **sense–decide–act loop** | The loop a robot repeats: read the sensors, choose what to do, then do it. | 14 | | |
+| **sensitivity** | How easily a sensor or alarm reacts. | 22 | | |
+| **sensor** | A part that helps a robot notice things, like light, sound, touch or distance. | 1, 5 | | |
+| **sequence** | Steps done one after another in a set order. | 9 | | |
+| **servo motor** | A motor that turns to an exact position and stops there. | 7 | | |
+| **shaft** | The rod that sticks out of a motor and spins. | 18 | | |
+| **short circuit** | When electricity takes a shortcut straight from + to –. It can make things dangerously hot. | 8 | | |
+| **showcase** | An event where people show what they've made. | 28 | | |
+| **signal** | Information sent from one part to another. | 5 | | |
+| **simulation** | A pretend version on a screen that behaves like the real thing. | Intro | | |
+| **simulator** | A computer program that lets you test a robot or program on screen, without a real robot. | 12 | | |
+| **software** | The programs and instructions that tell hardware what to do. | 15 | | |
+| **solar panel** | A panel that turns sunlight into electricity. | 8 | | |
+| **sort** | To put things into groups that are the same in some way. | 21 | | |
+| **sprite** | A character or object you control in a block-coding program. | 12 | | |
+| **switch** | A part that opens or closes a circuit. | 22 | | |
+| **tally chart** | A table where you make a mark for each thing you count. | 21 | | |
+| **test** | To try something out to see if it works. | 15 | | |
+| **test log** | A record of each test: what you predicted, what happened and what you changed. | 17 | | |
+| **timeline** | A plan showing when each part of a project will be done. | 26 | | |
+| **training data** | The examples used to teach an AI. | 23 | | |
+| **true / false** | Programmers' words for yes and no. | 13 | | |
+| **TVET college** | A college that offers practical, job-focused courses. | 25 | | |
+| **update** | A new, improved version of a program. | 19 | | |
+| **upload** | To send a program from a computer to a robot (some tools say *download*). | 19 | | |
+| **user** | The person who will use your invention. | 16 | | |
+| **vibration** | Fast shaking backwards and forwards. | 18 | | |
+| **want** | Something nice to have, but not essential. | 20 | | |
+
+---
+
+## Materials checklist
+
+You can do most of this book with things you already have at home or school. Start collecting early: keep a "builder's box" for clean boxes, bottle caps and string.
+
+### Everyday things (free)
+| Item | Used in chapters | Free swap if you don't have it |
+|---|---|---|
+| Scrap paper and a pencil | All | The back of old posters, calendars or worksheets |
+| Coloured pencils or crayons | 4, 16, 26 | One pencil and shading |
+| Clean cardboard boxes (cereal boxes and delivery boxes) | 7, 16, 17, 20, 21, 22 | Shoeboxes, food boxes, the back of a notepad |
+| Bottle caps and plastic lids | 10, 17, 20 | Cardboard circles glued two thick |
+| String | 2, 17 | Wool, thin rope, strips of plastic bag |
+| Rubber bands | 7, 17, 18 | Strips cut from an old bicycle tube, or tape |
+| Cushions, bags or empty boxes for "obstacles" | 5, 10, 14 | Chairs, school bags, rolled-up jerseys |
+| A clean tub of "litter" (food tins, cans, bottle caps, paper, plastic bottles) | 21 | Collect at home for a week; wash and dry everything |
+| A stopwatch or timer | 27 | Count "one-Mississippi" out loud |
+| A ruler or tape measure | 7, 16, 17, 26, 27 | A piece of string marked every 10 cm |
+
+### Low-cost things (buy once, use many times)
+| Item | Used in chapters | Notes and swaps |
+|---|---|---|
+| Masking tape | 7, 10, 14, 17 | Chalk on concrete works for floor grids |
+| Clear tape and glue stick or white glue | 8, 17, 22 | Flour-and-water paste works for cardboard |
+| Child-safe scissors | 7, 17, 21 | Adults cut thick card with a craft knife |
+| Split pins (paper fasteners) | 7, 17 | Short pieces of skewer pushed through holes |
+| Wooden skewers and drinking straws | 17, 20 | An adult cuts the sharp tips off skewers |
+| Reusable putty | 7, 17, 18 | Tape, or a small piece of cork |
+| Kitchen foil | 8, 22 | Copper tape (costs more, works better) |
+| A strong magnet | 21 | A fridge magnet works for steel bottle caps, but is weaker |
+| 2 plastic syringes **without needles**, the same size (10 ml or 20 ml), and about 40 cm of tubing that fits them | 7, 17 | Buy new from a pharmacy. Fish-tank tubing usually fits. A straw sealed with tape can work but may leak |
+| A small scrubbing brush, nail brush or dish brush | 18 | Any small brush with stiff bristles that lean slightly one way |
+| Googly eyes, pipe cleaners (optional) | 18 | Draw eyes on paper and tape them on |
+
+### Electronics (adult needed)
+| Item | Used in chapters | Notes |
+|---|---|---|
+| 2 × AA battery holder with wires (ideally with an on/off switch) | 8, 18, 22 | Electronics shops and hobby stores sell these cheaply |
+| AA batteries | 8, 18, 19, 22 | **AA only. Never button or coin batteries.** Don't mix old and new |
+| LEDs (red, yellow or green) | 8, 22 | White and blue LEDs need more power, so avoid them |
+| Resistors of about 100 Ω | 8, 22 | Buy a small pack; they last for years |
+| Small DC hobby motor (1.5–3 V) or a small vibration motor | 18 | Sometimes found in old battery-powered toys. An adult removes it safely |
+| 3 V active buzzer | 22 | "Active" means it beeps by itself when powered |
+| A robot kit that can be programmed with blocks (optional) | 19 | Any kit works. No kit? Use a free online simulator or the paper version in Chapter 19 |
+| A computer, laptop or tablet (optional) | 12, 13, 14, 19, 22 | Every chapter has a paper or acting-out version |
+
+### Food (optional)
+| Item | Used in chapters | Notes |
+|---|---|---|
+| Bread, jam or margarine, a plate and a **blunt** butter knife | 9 | Check for allergies and wash hands first. No food? Use cardboard "bread" and a paper "jam jar" |
+
+---
+
+## Builder safety summary for adults
+
+This page is for parents, teachers and club facilitators. Please read it before Chapter 7. Activities marked **[Adult needed]** must be supervised the whole time.
+
+### The golden rules
+1. **AA batteries only.** No button or coin batteries anywhere in this book. They can cause serious internal injury within hours if swallowed. Keep all batteries away from babies and young children.
+2. **No mains electricity.** Nothing in this book plugs into a wall socket. Learners should never open, cut or experiment with plugs, extension cords or appliances.
+3. **Adults do the cutting.** Adults cut thick cardboard with a craft knife, cut skewer tips and make holes. Learners use child-safe scissors only. Low-temperature glue guns only, with an adult.
+4. **Syringes without needles only,** new from a pharmacy. Never use a syringe that has held medicine.
+5. **Movement games:** clear the space of sharp corners and steps first. Every group has a Safety Spotter, and everyone stops when someone calls "FREEZE!". Learners who use a wheelchair or mobility aid can take part in every role.
+
+### Chapter-by-chapter notes
+| Chapter | Activity | What to watch |
+|---|---|---|
+| 3 | Robot walk around the neighbourhood | Stay with a group or an adult. Keep safe near roads |
+| 5, 10, 14 | Movement and blindfold games | Clear space, Safety Spotter, move slowly. Blindfolds are optional; closing eyes is fine |
+| 7 | Syringe hydraulic arm | No needles. Water spills only; keep it away from electronics |
+| 8 | Paper circuit | AA only. Check there is no short circuit (+ touching – directly) before connecting. If anything feels warm, disconnect it |
+| 9 | Sandwich program | Allergies, hand-washing, blunt knife |
+| 17 | Cardboard Champion | Adults cut and make holes. Remove skewer tips |
+| 18 | Brushbot | Small parts and a spinning motor shaft. Keep hair and fingers clear. Fix the off-centre weight firmly so it can't fly off |
+| 19 | Programming a robot kit | Follow the kit maker's battery and charging instructions. Supervise use of online tools |
+| 21 | Litter sorting | Clean items only, no broken glass, smooth-edged tins only. Wrap the magnet in a plastic bag. Strong magnets must be kept away from small children: two swallowed magnets can cause serious injury |
+| 22 | Pressure-mat alarm | AA only. The circuit should not get warm. Use it to talk about smoke alarms at home; don't test a real smoke alarm with smoke or flame |
+| 23, 24 | AI and fairness | Don't upload photos of learners to apps or websites. Talk about privacy and consent |
+| 27, 28 | Testing with users and showcase | Get permission before photographing or recording anyone, especially children |
+
+### If something goes wrong
+- **A battery or wire gets hot:** disconnect it if it's safe to do so, let it cool, and check for a short circuit.
+- **A battery or magnet may have been swallowed:** this is an emergency. Get medical help immediately. Don't wait for symptoms.
+- **A cut:** clean it, cover it and tell a parent.
+
+### Recycling
+Collect used batteries in a jar with a lid, and take them to a battery drop-off point. Many supermarkets and hardware stores have one.
+
+---
+
+## My Inventor Passport record
+
+Copy your stamps and badges here when you finish, or ask your facilitator to check your Passport.
+
+| Part | Badge | Date earned | Checked by |
+|---|---|---|---|
+| 1 · Welcome to the World of Robots | Robot Detective | | |
+| 2 · Robots Are Everywhere | Robot Spotter | | |
+| 3 · Meet the Parts of a Robot | Robot Builder | | |
+| 4 · Think Like a Robot | Programmer | | |
+| 5 · Teach Your Robot to Make Decisions | Debugger | | |
+| 6 · Build Your First Robot | Robot Maker | | |
+| 7 · Become a Robot Problem-Solver | Problem-Solver | | |
+| 8 · Robots, AI and Our Future | Future Thinker | | |
+| 9 · The Young Inventor's Showcase | Young Inventor | | |
+
+My big invention (Chapter 26–28): ______________________________
+
+One thing I'm proud of: ______________________________
+
+One thing I want to learn next: ______________________________
+
+---
+
+## Certificate
+
+> **ZARQ Young Inventors**
+>
+> **Certificate of Completion**
+>
+> This is to certify that
+>
+> ______________________________
+>
+> has completed all 28 chapters and earned all nine badges in
+>
+> ***Eish, My First Robot!*** · Volume 1
+>
+> and is officially a **Young Inventor**.
+>
+> Signed: ______________________ (facilitator, teacher or parent)
+>
+> Date: ______________________
+>
+> Club, school or home: ______________________
+>
+> *This certificate celebrates learning. It is not a formal qualification.*
+
+Next stop: Volume 2, *Sharp Sharp, Robot!*
 
 ---
 

@@ -1,6 +1,25 @@
 # Eish, My First Robot! · Production notes
 
-Illustration briefs and review notes, by chapter.
+Illustration briefs and review notes: front matter, chapters, back matter.
+
+## Front matter
+
+### Illustration briefs
+
+- **IMG FM.1 · Welcome spread (story art).** The crew and Chommie at the door of the community hall in Maluti View, mountains behind, waving the reader in. Use the bible "Look" lines verbatim.
+- **IMG FM.2 · Icon key (diagram art).** The nine icons from the visual style guide in a clean grid with labels, matching the tables above.
+- **IMG FM.3 · The Eish Loop (diagram art).** A six-step circle: Predict, Build, Test, Eish!, Fix, Explain, with arrows going round. The same art as in Chapter 15.
+- **IMG FM.4 · Crew portraits (story art).** Five portraits in a row, one per character, with name and age labels. Grown-ups in a smaller strip below.
+- **IMG FM.5 · Passport (layout).** Designed like a travel passport: teal cover page, chapter stamps as circles the reader colours in (each with a small icon from that chapter), Part badges as larger rosettes.
+
+## Notes for review
+
+- Part badge names follow the wording on each "Sharp sharp! Part complete" page: Robot Detective, Robot Spotter, Robot Builder, Programmer, Debugger, Robot Maker, Problem-Solver, Future Thinker, Young Inventor.
+- The Builder's Promise rules match Chapter 8's battery safety rules, Chapter 7 (syringes without needles), the movement-game "FREEZE!" rule from Chapters 5 and 14, and Chapter 24 (privacy and consent).
+- The "My Robot Promises" page is there because Chapter 24's Extra task asks learners to add their promises to the Passport.
+- For layout: the Passport and certificate pages should be photocopiable, so clubs can give each learner their own copy.
+
+---
 
 ## Chapter 1 · Yoh! What Even Is a Robot?
 
@@ -88,7 +107,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 4.9 · Part 2 badge.** Round passport badge: a magnifying glass over a small robot, with "ROBOT SPOTTER" and "PART 2" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: "3 Ds" (dull, dirty, dangerous) is a widely used robotics phrase, so it's presented as "engineers have a saying" with no origin claim. Sewer-inspection crawler robots and remote-controlled bomb-disposal robots are well-established uses. Titanic: Jason Jr. explored the wreck in July 1986, tethered to the submersible Alvin and controlled by a pilot inside it; wreck depth about 3,800–4,000 m, written as "about 4 kilometres" (Woods Hole Oceanographic Institution).
+- Fact-checked December 2026 (all confirmed): "3 Ds" (dull, dirty, dangerous) is a widely used robotics phrase, so it's presented as "engineers have a saying" with no origin claim. Sewer-inspection crawler robots and remote-controlled bomb-disposal robots are well-established uses. Titanic: Jason Jr. explored the wreck in July 1986, tethered to the submersible Alvin and controlled by a pilot inside it; wreck depth about 3,800–4,000 m, written as "about 4 kilometres" (Woods Hole Oceanographic Institution).
+- Sources: https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1986-return-to-the-rms-titanic/
 - New supporting character: **Mr Dube**, spaza shop owner. Add to the bible if approved.
 - Forward references: Chapter 25 (jobs of the future), Chapter 5 (sensors).
 - Fairness and jobs are touched on lightly here; Chapter 24 covers them fully.
@@ -113,7 +133,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 5.8 · Ending.** Mam' Zola holds up a tiny light sensor between two fingers; the crew leans in; Chommie's screen face shows a hopeful expression.
 
 ## Notes for review
-- Fact checks before print: ultrasonic distance sensors commonly work at about 40 kHz; human hearing up to about 20 kHz (lower in adults); bat echolocation. Motion sensors on security lights are passive infrared (PIR) and detect body heat. Phone sensors (ambient light, proximity, accelerometer/gyroscope) vary by model, so the Level Up challenge says "most smartphones" and "if auto-brightness is on". Kettle switch-off and fridge thermostat as temperature sensing.
+- Fact-checked December 2026 (all confirmed): ultrasonic distance sensors commonly work at about 40 kHz; human hearing up to about 20 kHz (lower in adults); bat echolocation. Motion sensors on security lights are passive infrared (PIR) and detect body heat. Phone sensors (ambient light, proximity, accelerometer/gyroscope) vary by model, so the Level Up challenge says "most smartphones" and "if auto-brightness is on". Kettle switch-off and fridge thermostat as temperature sensing.
+- Sources: https://courses.physics.illinois.edu/ece110/fa2021/content/labs/Experiments/Sensor_US_tutorial.pdf ; https://en.wikipedia.org/wiki/Passive_infrared_sensor
 - Chommie's first sensor is a light sensor, matching the bible (Vol 1: light sensor "eye" and wheels). The component shown at the end is a light-dependent resistor (LDR) or similar; no brand or kit named.
 - The Human Sensor game is inclusive: Robots can walk, roll or move a toy car on a table. Blindfold optional.
 - Forward references: Chapter 6 (controllers), Chapter 14 (obstacles and sensors together), Chapter 22 (alarms and detectors).
@@ -139,7 +160,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 6.9 · Ending.** Dark hall lit only by a doorway. Chommie on the floor next to a dark tape line, wheels loose in a cardboard box beside it; the crew looking at the wheels.
 
 ## Notes for review
-- Fact checks before print: Apollo Guidance Computer memory (about 2,048 words of erasable memory and about 36,864 words of fixed "rope" memory, roughly 4 KB and 72 KB) compared with a basic modern phone (several gigabytes), so "many thousands of times more" is a safe understatement. Microwave door interlock switches stop heating when the door opens. Some traffic lights use vehicle sensors (for example loops in the road); others are timer-only, so the text says "at some crossings".
+- Fact-checked December 2026 (all confirmed): Apollo Guidance Computer memory (about 2,048 words of erasable memory and about 36,864 words of fixed "rope" memory, roughly 4 KB and 72 KB) compared with a basic modern phone (several gigabytes), so "many thousands of times more" is a safe understatement. Microwave door interlock switches stop heating when the door opens. Some traffic lights use vehicle sensors (for example loops in the road); others are timer-only, so the text says "at some crossings".
+- Sources: https://www.righto.com/2019/07/software-woven-into-wire-core-rope-and.html
 - No brand of microcontroller or kit named (kit-neutral).
 - The cut-out cards should go on a printable page at the back of the book.
 - Forward references: Chapter 7 (actuators and motors), Chapter 9 (instructions and sequences), Chapter 13 (conditions: "if this, then that").
@@ -164,7 +186,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 7.8 · Ending.** Dark hall; Chommie on the floor with wheels fitted and an empty battery space; Tumi peering into it with a torch.
 
 ## Notes for review
-- Fact checks before print: spider legs extended by hydraulic pressure (haemolymph) because some leg joints lack extensor muscles, and dead spiders curl their legs; TLB/excavator arms use hydraulic cylinders; car brakes are hydraulic. Syringe size and force (smaller piston = more force on the bigger one per Pascal's principle) matches the Level Up answer.
+- Fact-checked December 2026 (all confirmed): spider legs extended by hydraulic pressure (haemolymph) because some leg joints lack extensor muscles, and dead spiders curl their legs; TLB/excavator arms use hydraulic cylinders; car brakes are hydraulic. Syringe size and force (smaller piston = more force on the bigger one per Pascal's principle) matches the Level Up answer.
+- Sources: https://news.rice.edu/news/2022/rice-engineers-get-grip-necrobotic-spiders
 - New supporting character: **Bra Sipho**, TLB operator (one scene). Add to the bible if approved.
 - Safety: syringes without needles only, new from a pharmacy; adult cuts thick cardboard; water spills only. "Prestik" is a common South African name for reusable adhesive putty; swap for "reusable putty" if brand names are to be avoided.
 - The brief named a "syringe-and-straw" arm. Tubing is recommended because straws leak; the straw option is kept as a fallback.
@@ -191,7 +214,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 8.9 · Part 3 badge.** Round passport badge: a small robot outline with a sensor, a chip, a wheel and a battery labelled around it, with "ROBOT BUILDER" and "PART 3" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Opportunity rover (landed January 2004, planned 90-sol mission, last contact June 2018 after a planet-wide dust storm, mission declared over February 2019); button battery swallowing danger; red/yellow/green LED forward voltage of about 2 V, so 3 V with about 100 Ω gives roughly 10 mA, a safe current; kitchen foil conducts; short-circuiting AA batteries can cause heating.
+- Fact-checked December 2026 (all confirmed): Opportunity rover (landed January 2004, planned 90-sol mission, last contact June 2018 after a planet-wide dust storm, mission declared over February 2019); button battery swallowing danger; red/yellow/green LED forward voltage of about 2 V, so 3 V with about 100 Ω gives roughly 10 mA, a safe current; kitchen foil conducts; short-circuiting AA batteries can cause heating.
+- Sources: https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/
 - Safety: no button or coin cells anywhere in the book, AA only, adult present throughout, no mains. "Load shedding" is used as a familiar South African experience without blame or politics.
 - Chommie's battery holder takes 4 × AA in the story (motors need more than the LED circuit); no kit named.
 - Forward references: Part 4 (Chapter 9 onwards: instructions and sequences), Chapter 18 (brushbot, which also uses AA power), Chapter 22 (alarms).
@@ -215,7 +239,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 9.7 · Ending.** Close-up of feet: Tumi's small shoes beside Mam' Zola's long shoes; Ayanda pointing; Chommie lying on its side after a high five.
 
 ## Notes for review
-- Fact checks before print: Ada Lovelace's notes on the Analytical Engine were published in 1843 and included a method for calculating Bernoulli numbers; the Analytical Engine was designed by Charles Babbage but never completed. "Often called the first computer programmer" is the safe wording (some historians debate the title).
+- Fact-checked December 2026 (all confirmed): Ada Lovelace's notes on the Analytical Engine were published in 1843 and included a method for calculating Bernoulli numbers; the Analytical Engine was designed by Charles Babbage but never completed. "Often called the first computer programmer" is the safe wording (some historians debate the title).
+- Sources: https://en.wikipedia.org/wiki/Note_G
 - Food safety: peanut butter (from the original plan) replaced with jam or margarine because of nut allergies; cardboard props offered as an alternative. Blunt knives or spreaders only.
 - Ujeqe is steamed bread; quantities and times in Gogo's dialogue are approximate and only used to make the point about exact instructions.
 - Forward references: Chapter 10 (grid), Chapter 15 (debugging).
@@ -240,7 +265,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 10.8 · Ending.** Lwazi proudly holding two long pages covered in arrow cards; Tumi colouring in the arrows; Ayanda circling a repeating chunk with her finger.
 
 ## Notes for review
-- Fact checks before print: the word "algorithm" from the Latinised name of Muhammad ibn Musa al-Khwarizmi, who worked at the House of Wisdom in Baghdad in the 9th century (about 1,200 years ago). Warehouse robots that bring shelves to workers (goods-to-person systems) are in use in some large warehouses; wording kept general, no company named.
+- Fact-checked December 2026 (all confirmed): the word "algorithm" from the Latinised name of Muhammad ibn Musa al-Khwarizmi, who worked at the House of Wisdom in Baghdad in the 9th century (about 1,200 years ago). Warehouse robots that bring shelves to workers (goods-to-person systems) are in use in some large warehouses; wording kept general, no company named.
+- Sources: https://findanexpert.unimelb.edu.au/news/81898-why-are-algorithms-called-algorithms
 - Morabaraba is a traditional Southern African board game, used as a familiar comparison.
 - Directions in the kasi conversation are fictional (Maluti View); no real streets named.
 - Forward references: Chapter 11 (patterns), Chapter 12 (loops).
@@ -266,7 +292,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 11.9 · Part 4 badge.** Round passport badge: a numbered list, a grid arrow and a bead pattern, with "PROGRAMMER" and "PART 4" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Esther Mahlangu, Ndebele artist from Mpumalanga, painted an art car in 1991 (the car maker's name is left out on purpose); her work has been exhibited internationally.
+- Fact-checked December 2026 (all confirmed): Esther Mahlangu, Ndebele artist from Mpumalanga, painted an art car in 1991 (the car maker's name is left out on purpose); her work has been exhibited internationally.
+- Sources: https://en.wikipedia.org/wiki/Esther_Mahlangu
 - Cultural sensitivity: beadwork and Ndebele painting are described as living traditions with respect, not as "decoration". Ask a cultural reviewer to check the beadwork wording and the colours used in Gogo's necklace (colours carry meaning in some traditions).
 - The emoji beads in Part A are placeholders; replace them with drawn coloured circles in the designed book.
 - Heritage Day (24 September) is mentioned without a date.
@@ -292,7 +319,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 12.8 · Ending.** Chommie stopped at the curve of the black tape line, sensor over the bright floor; Tumi cheering; Ayanda and Naledi thinking.
 
 ## Notes for review
-- Fact checks before print: average resting heart rate 60–100 beats per minute gives roughly 86,000–144,000 beats a day, so "about 100,000" is a fair figure for children's text (children's resting rates are a little higher).
+- Fact-checked December 2026 (all confirmed): average resting heart rate 60–100 beats per minute gives roughly 86,000–144,000 beats a day, so "about 100,000" is a fair figure for children's text (children's resting rates are a little higher).
+- Sources: general reference (60–100 beats per minute × 1,440 minutes ≈ 86,000–144,000 a day)
 - Simulator kept generic and kit-neutral ("a free block-coding website or app your club uses"). Options for the facilitator's guide: Scratch, MakeCode simulators, Code.org.
 - Naledi's "repeat until" is flagged as Volume 2 content.
 - Forward references: Chapter 13 (conditions), Chapter 14 (sense-decide-act loop).
@@ -317,7 +345,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 13.8 · Ending.** Chommie at the end of the tape line pushing against Ayanda's toolbox; the crew groaning "Eish"; Gogo at the door.
 
 ## Notes for review
-- Fact checks before print: first traffic signal installed 10 December 1868 outside the Houses of Parliament in London, gas-lit, manually operated by a policeman; it exploded in January 1869 (about a month later), injuring the operator. Text says "a few weeks later" and avoids injury details.
+- Fact-checked December 2026: first traffic signal installed outside the Houses of Parliament, London, on 9 December 1868 (some sources say 10 December); gas-lit and worked by a policeman; it exploded on 2 January 1869. Text says "a few weeks later" and leaves out injury details. Confirmed.
+- Sources: https://en.wikipedia.org/wiki/History_of_traffic_lights
 - Road safety: the kasi scene models waiting for the green signal; the taxi stays in its lane.
 - "Else if" appears only in the traffic light game; keep it informal at this level.
 - Part B describes real single-sensor edge-following.
@@ -343,7 +372,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 14.8 · Ending.** Chommie wandering across the hall away from the line; Lwazi studying the program card closely, the others looking at him in surprise.
 
 ## Notes for review
-- Fact checks before print: robot vacuum cliff sensors (downward infrared sensors); lidar towers on some robot vacuums for mapping; robotic mowers stopping blades when lifted (lift sensors); warehouse robots stopping for people. The right-hand (wall-follower) rule works for simply connected mazes and can loop forever around a free-standing wall.
+- Fact-checked December 2026 (all confirmed): robot vacuum cliff sensors (downward infrared sensors); lidar towers on some robot vacuums for mapping; robotic mowers stopping blades when lifted (lift sensors); warehouse robots stopping for people. The right-hand (wall-follower) rule works for simply connected mazes and can loop forever around a free-standing wall.
+- Sources: https://www.dreametech.com/blogs/blog/lidar-navigation-robot-vacuum
 - The distance sensor in the story is described as ultrasonic (sound echo), matching Chapter 5; no kit or model named.
 - Forward references: Chapter 15 (debugging; Lwazi becomes Doctor Debug), Chapter 19 (programming a real robot).
 - Build level: Cardboard Model then Simulation.
@@ -367,7 +397,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 15.8 · Part 5 badge.** Round passport badge: a magnifying glass over a tiny bug next to a loop arrow and an if-diamond, with "DEBUGGER" and "PART 5" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: the 1947 moth found in the Harvard Mark II computer and taped into the logbook with the note "First actual case of bug being found" (the logbook is held by the Smithsonian); the word "bug" for technical faults is older (used in the 1800s, including by Edison). Text says this so it doesn't claim the moth invented the word.
+- Fact-checked December 2026 (all confirmed): the 1947 moth found in the Harvard Mark II computer and taped into the logbook with the note "First actual case of bug being found" (the logbook is held by the Smithsonian); the word "bug" for technical faults is older (used in the 1800s, including by Edison). Text says this so it doesn't claim the moth invented the word.
+- Sources: https://www.si.edu/object/log-book-computer-bug:nmah_334663
 - Character arcs: Lwazi becomes "Doctor Debug" (bible: by Chapter 15) and Ayanda learns to share ideas before they're perfect (bible: her growth). Both happen here; later chapters can build on them.
 - Bug card 7 links to the hardware/software words.
 - Forward references: Part 6 (Chapters 16–19), Chapter 27 (Build, Test, Eish, Repeat).
@@ -392,7 +423,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 16.8 · Ending.** The WANTED wall with four labelled blueprints: Goat Guard 2.0, Reach Helper, Kasi Sweeper, Snack Delivery Bot.
 
 ## Notes for review
-- Fact checks before print: Douglas Engelbart's first mouse prototype (1964, built by Bill English) had a wooden shell, two perpendicular metal wheels and one button. Names left out of the reader text.
+- Fact-checked December 2026 (all confirmed): Douglas Engelbart's first mouse prototype (1964, built by Bill English) had a wooden shell, two perpendicular metal wheels and one button. Names left out of the reader text.
+- Sources: https://www.computerhistory.org/revolution/input-output/14/350
 - The kasi conversation shows inclusive design (ramp and wide doors) without making Ayanda's wheelchair the topic, in line with the bible.
 - The four crew projects set up Chapter 17 (building), Chapter 21 (Lwazi's sweeper links to the litter challenge) and Part 9 (showcase).
 - Forward references: Chapter 17 (Cardboard Champion), Chapter 20 (Granny's Grocery Helper), Chapter 26 (Plan your big invention).
@@ -417,7 +449,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 17.8 · Ending.** Four finished Cardboard Champions on the stage: Goat Guard 2.0, Reach Helper lifting a matchbox, Kasi Sweeper with bottle caps in its scoop, Snack Delivery Bot with chips. Mam' Zola holding up a motor, a battery holder and a scrubbing brush.
 
 ## Notes for review
-- Fact checks before print: corrugated board's fluting acting like arches/columns; cardboard furniture strong enough to sit on exists; clay models used in car design.
+- Fact-checked December 2026 (all confirmed): corrugated board's fluting acting like arches/columns; cardboard furniture strong enough to sit on exists; clay models used in car design.
+- Sources: general engineering knowledge (corrugated fluting, cardboard furniture, clay modelling in car design are widely documented). No dated or numeric claims in the text.
 - Safety: adults cut thick card with craft knives, cut skewer tips and make holes; child-safe scissors only for learners; glue guns only low-temperature and with an adult.
 - "Prestik" is a South African brand name for reusable putty; consider "reusable putty" if brand names are to be avoided.
 - The cool drink boxes and chips boxes in the illustrations must not show real brands.
@@ -443,7 +476,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 18.8 · Ending.** Gogo's stoep: a brushbot buzzing across a tray towards a sugar bowl; Gogo laughing and wiping her eyes. Inset: Mam' Zola opening a laptop with coloured coding blocks on screen (generic, no real product).
 
 ## Notes for review
-- Fact checks before print: eccentric rotating mass (ERM) vibration motors in phones and game controllers (many newer phones use linear resonant actuators instead, hence "many"); plate compactors; vibratory bowl feeders; concrete vibrators; research on bristlebot swarms (for example studies of collective motion with vibrating robots).
+- Fact-checked December 2026 (all confirmed): eccentric rotating mass (ERM) vibration motors in phones and game controllers (many newer phones use linear resonant actuators instead, hence "many"); plate compactors; vibratory bowl feeders; concrete vibrators; research on bristlebot swarms (for example studies of collective motion with vibrating robots).
+- Sources: https://arxiv.org/abs/1302.5952
 - **Change from the original plan:** the brief described a toothbrush-head brushbot. Toothbrush-head brushbots normally use coin cells, which this book does not allow. This version uses a hand-sized scrubbing brush that can carry a 2 × AA holder. A toothbrush-head version could appear in a facilitator's guide only if a safe AA-powered design is tested first.
 - Safety: adult present throughout; secure weights; covered vibration motors preferred for younger groups; AA only; hair tied back.
 - Prestik: consider "reusable putty" if brand names are to be avoided.
@@ -470,7 +504,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 19.9 · Part 6 badge.** Round passport badge: a small robot with a laptop and a cardboard box, with "ROBOT MAKER" and "PART 6" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Ingenuity Mars helicopter (first flight 19 April 2021; planned up to five test flights; completed 72 flights before its mission ended in January 2024; flew autonomously because of the signal delay).
+- Fact-checked December 2026 (all confirmed): Ingenuity Mars helicopter (first flight 19 April 2021; planned up to five test flights; completed 72 flights before its mission ended in January 2024; flew autonomously because of the signal delay).
+- Sources: https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/
 - Kit-neutral: no kit or coding tool named. The facilitator's guide can map the missions to the club's chosen kit and to free simulators.
 - "Upload" and "download" are both used by different tools; both are explained.
 - New supporting character: **Sis Thando**, Lwazi's cousin, electrical engineering student. Sets up Chapter 25 (jobs of the future). Add to the bible if approved. No real college named.
@@ -497,7 +532,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 20.8 · Ending.** Gogo pushing a real cart up the hill: high handle, big trolley wheels, a brake flap, painted with a beadwork pattern. The crew cheering at the top; Gogo hugging Lwazi.
 
 ## Notes for review
-- Fact checks before print: wheelbarrows recorded in China in the Han dynasty (about the 1st–2nd century CE), with central-wheel designs; small six-wheeled pavement delivery robots operate in some cities; hospital delivery robots that use lifts.
+- Fact-checked December 2026 (all confirmed): wheelbarrows recorded in China in the Han dynasty (about the 1st–2nd century CE), with central-wheel designs; small six-wheeled pavement delivery robots operate in some cities; hospital delivery robots that use lifts.
+- Sources: https://en.wikipedia.org/wiki/Wheelbarrow
 - Gogo's line about Matatiele refers to the real nearby town; Maluti View stays fictional.
 - Pension day is shown as a normal, dignified routine.
 - This chapter pays off Gogo's arc from the bible ("sceptical of robots until the crew helps with her groceries") and the Chapter 2 wheelbarrow challenge.
@@ -524,7 +560,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 21.8 · Ending.** Bra Jabu's improved trolley with big wheels, a fold-down cover and painted labels CANS · PLASTIC · PAPER; Lwazi's cardboard can-crusher model in Bra Jabu's hands; three labelled boxes at the field gate.
 
 ## Notes for review
-- Fact checks before print: most beverage cans in South Africa are aluminium, but some are steel (a cautious wording, "most cool drink cans", is used); eddy-current separators for aluminium; optical sorters and AI robot arms in recycling plants; aluminium can be recycled repeatedly without loss of quality; reclaimers collect a large share of South Africa's post-consumer recyclables (figures often quoted as most of it; the text says "a large share" to avoid a specific number).
+- Fact-checked December 2026: steel is magnetic and aluminium is not; eddy-current separators push aluminium out; aluminium recycles repeatedly with no loss of quality (about 1% lost in melting). Reclaimers collected about 51% of South Africa's post-consumer paper and packaging in 2017 (SA Journal of Science), so "a large share" holds. CORRECTED: "most cool drink cans are aluminium" changed to "many… some are steel, test with a magnet", because the South African steel/aluminium can mix is not clearly documented. Still needs a tone check with a reclaimer organisation.
+- Sources: https://sajs.co.za/article/view/8921/17428 ; https://international-aluminium.org/landing/aluminium-is-infinitely-recyclable/
 - Sensitivity: Bra Jabu and reclaimers are shown with dignity and expertise; the chapter models "helper, not replacement". Ask a reviewer who works with reclaimer organisations to check the tone.
 - New supporting character: **Bra Jabu**, reclaimer. Add to the bible if approved.
 - Safety and hygiene: clean items only, no glass or sharp edges, gloves outdoors, adult supervision.
@@ -551,7 +588,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 22.9 · Part 7 badge.** Round passport badge: a heart, a shopping cart wheel and a small alarm bell, with "PROBLEM-SOLVER" and "PART 7" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: photoelectric smoke alarms use light scattering in a dark chamber (ionisation alarms work differently, hence "many smoke alarms"); flashing and vibrating alerting devices for Deaf and hard-of-hearing people (doorbells, pillow shakers); river-level early-warning sensors.
+- Fact-checked December 2026 (all confirmed): photoelectric smoke alarms use light scattering in a dark chamber (ionisation alarms work differently, hence "many smoke alarms"); flashing and vibrating alerting devices for Deaf and hard-of-hearing people (doorbells, pillow shakers); river-level early-warning sensors.
+- Sources: https://webarchive.library.unt.edu/eot2008/20090508081916/http:/epa.gov/radiation/sources/smoke_photo.html
 - Safety: pressure-mat circuit uses 2 × AA, an active 3 V buzzer, an LED with a resistor, flat taped wires; adult present. Smoke-alarm testing at home with an adult.
 - Inclusion: Mr Dube's hearing aid is shown naturally; Deaf and hard-of-hearing users are designed for, not pitied. Use "Deaf" (capital D) for the Deaf community.
 - New minor character: **Mam' Nomsa**, customer (one scene).
@@ -577,7 +615,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 23.8 · Ending.** Tumi's poster on the WANTED wall: Chommie (ROBOT), phone (AI), robot holding phone (BOTH!), "NO RED EYES" in big letters.
 
 ## Notes for review
-- Fact checks before print: AlphaGo defeated Lee Sedol 4–1 in March 2016 (names left out of reader text); Go has more legal positions than atoms in the observable universe; AlphaGo trained on human games and self-play. Translation apps support isiXhosa and Sesotho. Face-recognition accuracy gaps by skin tone documented in research (for example the 2018 "Gender Shades" study); wording kept general.
+- Fact-checked December 2026 (all confirmed): AlphaGo defeated Lee Sedol 4–1 in March 2016 (names left out of reader text); Go has about 10^170 legal positions against about 10^80 atoms in the observable universe (widely cited); AlphaGo trained on human games and self-play. Face-recognition accuracy gaps by skin tone documented in research (for example the 2018 "Gender Shades" study); wording kept general.
+- Sources: https://blog.google/topics/machine-learning/alphagos-ultimate-challenge/
 - **isiXhosa check needed:** Gogo's saying "Akukho mntu ugqitha umntu" and its meaning must be checked by a first-language isiXhosa speaker, as must the literal "machine" translation. Replace it with a better-known proverb if the reviewer prefers.
 - Chatbot wording is cautious: helpful but can be wrong; check with trusted people.
 - Forward references: Chapter 24 (Robot court), Volume 3 (Chommie learns patterns).
@@ -602,7 +641,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 24.8 · Ending.** Mr Dube's counter with the sweet jar behind it and a sign "SMILE, CAMERA WORKING. NO FACES KEPT."
 
 ## Notes for review
-- Fact checks before print: Asimov's Three Laws first appeared in the 1942 story "Runaround"; some cities have banned or paused police face recognition (for example San Francisco in 2019) and some countries limit it; POPIA (Protection of Personal Information Act) is South Africa's personal information law (named in notes only; reader text says "a law").
+- Fact-checked December 2026 (all confirmed): Asimov's Three Laws first appeared in the 1942 story "Runaround"; some cities have banned or paused police face recognition (for example San Francisco in 2019) and some countries limit it; POPIA (Protection of Personal Information Act) is South Africa's personal information law (named in notes only; reader text says "a law").
+- Sources: https://en.wikipedia.org/wiki/Runaround_(story)
 - **isiXhosa check needed:** "hamba phambili" for "go forward".
 - Digital kindness is described as a general idea; no claims about any ZARQ programme are made in the reader text.
 - The Robot Court cases are fictional and age-appropriate; facilitators may swap in local issues.
@@ -628,7 +668,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 25.8 · Part 8 badge.** Round passport badge: a small rocket, a lightbulb and a robot head, with "FUTURE THINKER" and "PART 8" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Apple's App Store opened in July 2008 and Google's Android Market later in 2008. South African pathways: TVET colleges (NC(V) and NATED programmes), universities and universities of technology, learnerships and apprenticeships (SETA-linked), Mathematics vs Mathematical Literacy for engineering entry. Subjects named (IT, CAT, EGD, Technology) are CAPS subjects, offered where schools have them.
+- Fact-checked December 2026 (all confirmed): Apple's App Store opened in July 2008 and Google's Android Market later in 2008. South African pathways: TVET colleges (NC(V) and NATED programmes), universities and universities of technology, learnerships and apprenticeships (SETA-linked), Mathematics vs Mathematical Literacy for engineering entry. Subjects named (IT, CAT, EGD, Technology) are CAPS subjects, offered where schools have them.
+- Sources: https://www.macrumors.com/2018/07/10/happy-10th-anniversary-app-store
 - No specific bursary, college or company is named, to avoid out-of-date information. The facilitator's guide can list current local options.
 - New supporting character: **Sis Lerato**, solar installer. Add to the bible if approved.
 - Gender and background stereotypes are challenged gently.
@@ -654,7 +695,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 26.7 · Ending.** The wall with a painted banner "MALUTI VIEW YOUNG INVENTORS' SHOWCASE" and five project plans pinned beneath it.
 
 ## Notes for review
-- Fact checks before print: Louis Braille lost his sight after an accident at age 3 and developed his system by about age 15 (1824); Braille appears on many medicine boxes and lift buttons; South African banknotes include tactile features for blind and partially sighted people (check the exact feature: some series use raised marks rather than standard Braille). If unsure, remove "bank notes".
+- Fact-checked December 2026: Louis Braille lost his sight after an accident at age 3 and had his system working by about age 15 (1824); Braille is on many medicine boxes and lift buttons. CORRECTED: "bank notes" removed. South African banknotes carry tactile (raised) marks for blind and partially sighted people, not Braille (SARB).
+- Sources: https://www.resbank.co.za/en/home/what-we-do/banknotes-and-coin/Banknotes
 - Four-week timeline is a suggestion; facilitators can stretch it.
 - Showcase projects set up Chapters 27 and 28.
 - Build level: Any (planning chapter; builds use earlier chapters' methods).
@@ -678,7 +720,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 27.8 · Ending.** Evening, the hall set up in a circle of tables; Ayanda at her table with a blank page; Naledi sitting down beside her.
 
 ## Notes for review
-- Fact checks before print: James Dyson's 5,127 prototypes (1979–1984) for the cyclonic bagless vacuum; name and brand left out of reader text.
+- Fact-checked December 2026 (all confirmed): James Dyson's 5,127 prototypes (1979–1984) for the cyclonic bagless vacuum; name and brand left out of reader text.
+- Sources: https://www.gizmodo.com/praising-failure-james-dyson-talks-vacuums-5-127-proto-5790556
 - The sunlight bug is a callback to Chapter 5 (test sensors in real conditions) and Chapter 19 (calibration).
 - Lever principle (longer handle needs less force) shown informally; full explanation can come in Volume 2.
 - "Broom handle (cardboard model version)" keeps the build within cardboard.
@@ -713,3 +756,22 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Volume 2 teaser follows the bible: Chommie gains a proper controller, an obstacle sensor and a speaker in Volume 2.
 - Build level: Any.
 - Estimated class time: one session to prepare, plus the showcase event.
+
+---
+
+## Back matter
+
+### Illustration briefs
+
+- **IMG BM.1 · Glossary header (story art).** Tumi reading a giant dictionary, upside down, while Chommie helpfully points at a word.
+- **IMG BM.2 · Builder's box (story art).** Lwazi emptying a box of bottle caps, cardboard and string onto a table, with Ayanda sorting it into piles.
+- **IMG BM.3 · Certificate (layout).** Landscape page with a teal border, the ZARQ Q seal at the bottom, Chommie and the crew in a corner, nine small badges along the top. Photocopiable.
+
+## Notes for review
+
+- The glossary is generated from every chapter's "New words, no stress" table (157 words), plus "inventor" and "simulation" from the bible glossary because the front matter uses them (marked "Intro"), 159 in all. Where a word was defined in more than one chapter, one definition was chosen or merged: input, output, debug, predict and iteration were merged; bug uses the Chapter 15 version; controller, program and calibrate use their first definition.
+- Bible glossary words not in any chapter table: "power source" and "hydraulic" (Chapter 7 teaches "hydraulics"). Left out; add them if wanted.
+- Sesotho and isiXhosa columns are blank on purpose, for first-language speakers to fill in and a second reviewer to check.
+- Materials list "Reusable putty" is used instead of a brand name. Chapters 7, 17 and 18 still say "Prestik"; see the editorial review.
+- Safety: swallowed button battery and magnet warnings are standard child-safety guidance. A safety reviewer should check the final wording before print.
+- The certificate says "not a formal qualification" and does not claim accreditation. If ZARQ later issues certificates through an accredited programme, change the wording then.

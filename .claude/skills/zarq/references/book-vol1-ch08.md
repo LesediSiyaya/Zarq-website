@@ -162,7 +162,7 @@ Ayanda came over with her checklist. "Let's check step by step."
 
 Lwazi turned his LED around. It glowed red.
 
-"Doctor Debug strikes again," said Naledi.
+"Bug found, bug fixed," said Naledi. "Who knew?"
 
 "Not yet," said Ayanda. "First he has to stop talking to it."
 
