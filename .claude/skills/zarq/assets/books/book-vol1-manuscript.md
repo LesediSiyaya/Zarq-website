@@ -4,7 +4,7 @@
 
 ZARQ Young Inventors · Volume 1
 
-Review draft · 15 of 28 chapters compiled
+Review draft · 17 of 28 chapters compiled
 
 ---
 
@@ -25,6 +25,8 @@ Review draft · 15 of 28 chapters compiled
 13. If This, Then That: Conditions
 14. Watch Out! Obstacles and Sensors Together
 15. Eish, It's Broken! Becoming a Debugger
+16. Design Before You Build
+17. Cardboard Champion
 
 ---
 
@@ -3747,6 +3749,516 @@ Colour in your **Part 5 badge** in your Inventor Passport. You're officially a d
 
 ---
 
+## Chapter 16 · Design Before You Build
+
+> **Part 6 · Build Your First Robot**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - learn why engineers design before they build
+> - choose a problem and the person you're designing for
+> - sketch, label and measure your robot idea
+> - make a robot blueprint
+
+---
+
+### 1. Four ideas, one table
+
+Mam' Zola put four big sheets of paper on the table.
+
+"For the next few weeks, each of you will build your own robot model," she said. "But not today. Today, you only draw."
+
+Lwazi groaned. "Draw? I want to *build*."
+
+"Last time you built without drawing," said Naledi, "your hydraulic arm sprayed my sketchbook."
+
+"That was the air bubbles!"
+
+"That," said Mam' Zola, "was not planning for the air bubbles."
+
+Naledi was already sketching. For the first time all year, she looked completely at home. "This is my favourite part," she said. "This is where the robot is still perfect."
+
+Ayanda smiled. "Until we test it."
+
+"Until we test it," Naledi agreed.
+
+---
+
+### 2. Meet the big idea: design first
+
+Engineers almost never start by building. They start by **designing**: planning what to make, who it's for and how it will work. A plan saves time, materials and a lot of "Eish!".
+
+A good robot design answers six questions:
+
+1. **Problem:** What problem does it solve?
+2. **User:** Who is it for? What do *they* need?
+3. **Job:** What exactly must it do? (Use sense, decide, act.)
+4. **Parts:** Which sensors, controller and actuators would a real version need?
+5. **Materials:** What will I use to build my model?
+6. **Size:** How big must it be? (Measure!)
+
+Then you draw a **blueprint**: a clear, labelled drawing that someone else could follow.
+
+### Good sketches have:
+- a **front view** and a **side view** (or a top view)
+- **labels** with arrows pointing to each part
+- **measurements** in centimetres
+- **notes** that explain how moving parts move
+
+> **Design for real people.** Before you decide what your robot should do, talk to the person who will use it. What do they find hard? What do they want? Sometimes their answer surprises you.
+
+---
+
+### 3. Real life: everything was designed first
+
+- **Buildings** start as plans drawn by architects and checked by engineers before a single brick is laid.
+- **Cars** are designed for years, with drawings, computer models and small test models, before one is built.
+- **Clothes** start as sketches and paper patterns. A dressmaker measures twice before cutting the fabric once.
+- **Robots** start as sketches, then computer models, then **prototypes**: first test versions that are allowed to be imperfect.
+- **Good design includes everyone.** Ramps, lifts, big buttons and clear signs help people who use wheelchairs, older people, parents with prams and people carrying heavy shopping. When you design for people with different needs, you often make things better for everyone.
+
+> **Hawu! Fun Fact**
+> The very first "computer mouse" was made of wood. It was built in the 1960s as a test model, with two metal wheels underneath and one button on top. Many great inventions start as rough prototypes that look nothing like the final product.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Bra Sipho, the TLB operator from Chapter 7, sits on the back of his bakkie at a building site, looking at a big sheet of plans. The crew walks past.*
+
+**Naledi:** Bra Sipho! Are those plans for a house?
+
+**Bra Sipho:** For the new community hall extension. Come look. But don't touch with jam fingers, Lwazi.
+
+*Panel 2. The crew leans in. The plan shows the building from the top and the side, with numbers everywhere.*
+
+**Ayanda:** There's a ramp at the front door. And the doors are wide.
+
+**Bra Sipho:** The architect designed it so everyone can get in. Wheelchairs, gogos with walking sticks, mothers with prams.
+
+*Panel 3. Lwazi points at all the numbers.*
+
+**Lwazi:** Why so many numbers?
+
+**Bra Sipho:** So nobody has to guess. If I dig this trench in the wrong place, Eish, it's very expensive to fill it again.
+
+*Panel 4. Bra Sipho rolls up the plans.*
+
+**Bra Sipho:** My old boss always said: measure twice, dig once.
+
+**Naledi** *(writing it down)*: Measure twice, build once.
+
+---
+
+### 5. Let's try it: make a robot blueprint
+
+### What you need
+- The blueprint page (below), or a large sheet of paper
+- A pencil, an eraser, a ruler, coloured pencils
+- A tape measure (optional)
+- Ideas from earlier chapters: your 3 Ds robot (Chapter 4), sensors (Chapter 5), actuators (Chapter 7)
+
+### Steps
+1. **Choose a problem.** Pick a real problem at home, school or in your community. It can be your robot idea from Chapter 4, or a new one.
+2. **Talk to your user.** Ask the person you're designing for two or three questions. *What's hard about this? What would help? What would you not want a robot to do?* Write down their answers.
+3. **Fill in the design questions** on the blueprint page.
+4. **Sketch three quick ideas.** Don't stop to make them neat. Different shapes, different ways of moving.
+5. **Choose one** and say why. Which is easiest to build? Which does the job best?
+6. **Draw the blueprint.** Draw a neat front view and side view. Label every part. Add measurements.
+7. **Get feedback.** Show a partner. They must ask one question and suggest one improvement. Make one change to your design.
+
+### Blueprint page
+
+| Design question | My answer |
+|---|---|
+| **Name of my robot** | |
+| **Problem it solves** | |
+| **User (who it's for)** | |
+| **What my user said** | |
+| **It senses…** | |
+| **It decides…** | |
+| **It acts by…** | |
+| **Materials for my model** | |
+| **Size (length × width × height, in cm)** | |
+| **One thing it can't do** | |
+
+**Front view** | **Side view**
+*(draw here)* | *(draw here)*
+
+> **Starter (Tumi's version)**
+> Design a robot friend for your bedroom. Draw it, then put a sticker or a star on:
+> - its **eyes** (sensors)
+> - its **brain** (controller)
+> - its **wheels or arms** (actuators)
+> Tell a grown-up what job it does.
+
+---
+
+### 6. Think about it
+
+1. Why is it cheaper and quicker to fix a mistake on paper than in a finished robot?
+2. What did your user say that you didn't expect? Did it change your design?
+3. Why do engineers draw more than one view of the same object?
+4. Bra Sipho's hall has a ramp and wide doors. Who does that help? Who else might it help, that you didn't think of at first?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Tumi designed a "Snack Delivery Bot" to carry snacks from the kitchen to the lounge. His drawing was beautiful: a robot with a big round belly full of chips.
+
+He drew it 3 metres tall.
+
+"Tumi," said Naledi gently, "how will it get through the kitchen door?"
+
+Tumi looked at the door. It was about 2 metres tall. He looked at his drawing.
+
+"It could duck," he said.
+
+**What went wrong?** Tumi didn't **measure**. He guessed the size, and he guessed wrong. Many designs fail because they don't fit the space they need to work in.
+
+**How to fix it:**
+- **Measure** the space your robot must work in: doors, tables, shelves, paths.
+- Write the measurements on your blueprint.
+- Check: does every part of the robot fit? Can it reach what it needs to reach?
+
+Tumi measured the door and redesigned his robot to be 50 cm tall. "Now it's the same size as me," he said. "We can be friends."
+
+**Another common mistake:** "My design must be perfect before I show anyone."
+No. Ayanda used to think this. Show your ideas early, while they're still easy to change. Feedback makes designs better.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Design for someone different from you.**
+1. Choose a user whose life is different from yours: a gogo, a small child, someone who uses a wheelchair, someone who can't see well, a farmer, a nurse on a night shift.
+2. Interview them (or, if you can't, think carefully and ask an adult who knows someone like that).
+3. Design a robot helper for one task they find hard.
+4. Check your design against these **inclusive design questions**:
+   - Can they reach the buttons or controls?
+   - Can they understand what the robot is doing? (Lights? Sounds? Words? Pictures?)
+   - Is it safe if they make a mistake?
+   - Would it also help other people?
+5. Write two sentences explaining how your design makes life easier, not just cooler.
+
+---
+
+### 9. Quick recap
+
+- Engineers **design before they build.** It saves time, materials and mistakes.
+- A good design answers: **problem, user, job, parts, materials, size.**
+- **Talk to your user.** Design for real people.
+- A **blueprint** has views, labels and measurements.
+- **Measure** the space your robot must work in.
+- Show ideas **early** and use **feedback** to improve them.
+- Designs that include everyone often help everyone.
+
+---
+
+### 10. Check your understanding
+
+**A. Finish the sentence.**
+1. A clear, labelled drawing that someone else could follow is called a ______.
+2. A first test version of an invention is called a ______.
+3. The person who will use your design is the ______.
+
+**B. True or false?**
+4. It's better to start building straight away and design later.
+5. A ramp can help more people than just wheelchair users.
+6. You should only show your design when it's perfect.
+
+**C. Think and explain.**
+7. Why should you talk to your user before you design?
+
+> **Teach it back**
+> Show someone at home your blueprint. Explain who it's for, what it senses, decides and does, and one thing you changed after feedback. Colour in your Chapter 16 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **design** | A plan for something you want to make, often with a labelled drawing. |
+| **blueprint** | A detailed, labelled drawing that shows how to build something. |
+| **user** | The person who will use your invention. |
+| **prototype** | A first test version of an invention. |
+| **measurement** | A size or amount found by measuring, like 30 cm. |
+| **feedback** | Comments that help you improve your work. |
+| **inclusive design** | Designing so that as many different people as possible can use something. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+By the end of the session, four blueprints were pinned on the WANTED wall.
+
+- **Naledi's Goat Guard 2.0**, a rolling robot with a motion sensor that patrols the vegetable garden and beeps to scare goats away. Gogo Mabandla had told her: "Not too loud, please. My chickens are nervous."
+- **Ayanda's Reach Helper**, a hydraulic arm with a gripper that can lift light things from high shelves. She had asked her mother, her teacher and Mr Dube what was hard to reach. All three had different answers. Her design worked for all of them.
+- **Lwazi's Kasi Sweeper**, a rolling robot that pushes litter into a scoop.
+- **Tumi's Snack Delivery Bot**, now exactly 50 cm tall.
+
+"They're beautiful," said Mam' Zola. "Now comes the hard part."
+
+"Building them?" asked Lwazi, rubbing his hands.
+
+"Building them," said Mam' Zola, "out of nothing but boxes."
+
+---
+
+## Chapter 17 · Cardboard Champion
+
+> **Part 6 · Build Your First Robot**
+> Build level: [Cardboard Model] [Adult needed]
+> In this chapter you will:
+> - learn how to cut, fold, join and strengthen cardboard safely
+> - build a rolling base with wheels and axles
+> - add a moving part: a hydraulic arm, a scoop or a flap
+> - test your model and improve it
+
+---
+
+### 1. Box day
+
+Mr Dube arrived at the hall in his bakkie. The back was piled high with flattened boxes: cool drink boxes, chips boxes, a huge fridge box and a long thin box that had once held a mop.
+
+"For the inventors," he said. "Better than throwing them away."
+
+Tumi climbed straight into the fridge box. "This is my office now."
+
+"Your robot will be in that box soon," said Naledi.
+
+Lwazi was already holding a pair of scissors in one hand and a mop box in the other. "Can we start?"
+
+"Not with those," said Mam' Zola. She held up a crate of bottle caps, a bag of straws, rubber bands, split pins, skewers, masking tape and glue sticks. "First, you learn the tricks. Then you build."
+
+---
+
+### 2. Meet the big idea: building with cardboard
+
+Cardboard is one of the best materials for a first robot model. It's free or cheap, light, strong when folded the right way, and easy to change when you find a bug.
+
+### Cardboard tricks
+- **Score before you fold.** Run a blunt pencil or the back of a teaspoon along a ruler to press a line into the card. It will fold neatly along that line.
+- **Fold with the grain.** Corrugated cardboard has tiny tubes inside. It folds easily along the tubes and resists folding across them. Use that to make strong parts.
+- **Triangles are strong.** A square frame can squash into a diamond. Add a diagonal strip to make triangles, and it stays firm.
+- **Tabs and slots.** Cut a tab on one piece and a slot in the other, then push them together. Add tape or glue to hold.
+- **Layer for strength.** Two or three layers glued together, with the tubes going in different directions, make a very strong base.
+
+### Making things move
+- **Wheels:** bottle caps, plastic lids or circles of thick card.
+- **Axles:** a wooden skewer (with the sharp tip cut off by an adult) or a stiff straw.
+- **Bearings:** a slightly wider straw for the axle to spin inside. Tape the wide straw to the base, slide the axle through, and the wheels can turn freely.
+- **Joints:** split pins (paper fasteners) make bending joints, like elbows.
+- **Movement:** your hydraulic syringes from Chapter 7, rubber bands that pull a part back, or strings that you pull like a puppet.
+
+> **Remember:** in this chapter, *you* are the motor and the controller. Your model shows how a real robot would look and move. In Chapters 18 and 19, we add real power and programs.
+
+---
+
+### 3. Real life: models before machines
+
+- **Engineers and designers** make rough cardboard, foam and paper models to test size, shape and movement before they build in metal or plastic. It's quick, cheap and easy to change.
+- **Architects** make small models of buildings so people can see what they'll look like.
+- **Car makers** have built full-size models of new cars from clay so designers can see and feel the shape.
+- **Packaging engineers** design the cardboard boxes you see every day to be as strong as possible while using as little card as possible. That's why boxes have folds and flaps in exactly the right places.
+
+> **Hawu! Fun Fact**
+> Corrugated cardboard is stronger than it looks. The wavy layer inside works like a row of tiny arches, the same shape that holds up bridges. A well-made cardboard box can carry many times its own weight, and people have even built chairs and furniture strong enough to sit on from folded cardboard.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. In the hall, Tumi's head pops out of the fridge box. Mr Dube is still unloading boxes.*
+
+**Tumi:** Mr Dube, why do you have so many boxes?
+
+**Mr Dube:** Everything comes in a box. Chips, cool drinks, airtime, sugar. Every week, a mountain of boxes.
+
+*Panel 2. Ayanda turns a cool drink box over in her hands, looking at the folds.*
+
+**Ayanda:** This one is made from one flat piece. No glue. Just folds and tabs.
+
+**Mr Dube:** Somebody clever designed that.
+
+*Panel 3. Lwazi tries to fold a thick box the wrong way. It bends and crumples.*
+
+**Lwazi:** Eish! It's fighting me.
+
+**Naledi:** You're folding against the tubes. Turn it around.
+
+*Panel 4. Lwazi turns it. It folds perfectly. Mr Dube nods.*
+
+**Mr Dube:** You see? Work *with* the box, not against it. Same with customers.
+
+**Lwazi:** And with Naledi.
+
+**Naledi:** Especially with Naledi.
+
+---
+
+### 5. Let's try it: build your Cardboard Champion
+
+> [Adult needed] An adult does any cutting with a craft knife, cuts the sharp tips off skewers and makes holes with a sharp point. Learners use child-safe scissors. Glue guns only with an adult, and only low-temperature ones.
+
+### What you need
+- Clean cardboard boxes (cereal boxes for thin parts, delivery boxes for strong parts)
+- Bottle caps or plastic lids (4 for wheels)
+- Wooden skewers with tips cut off, and straws (some thin, some a little wider)
+- Split pins, rubber bands, string, masking tape, glue stick or white glue
+- Your syringes and tubing from Chapter 7 (optional)
+- Ruler, pencil, child-safe scissors
+- Your blueprint from Chapter 16
+
+### Steps
+
+**Build the base (everyone):**
+1. Measure and draw your base on strong card, following your blueprint. A good starter size is about 20 cm × 12 cm.
+2. Make it strong: glue two layers together with the tubes running in different directions.
+3. **Make the axles:** tape two wider straws across the underside, one near the front and one near the back. Slide a skewer through each.
+4. **Make the wheels:** an adult makes a small hole in the centre of each bottle cap. Push the caps onto the ends of the skewers. A blob of Prestik or a tight wrap of tape on the skewer stops them sliding off.
+5. **Test:** put it on the floor and give it a gentle push. Does it roll straight? If not, check that the axles are straight across.
+
+**Add the body and a moving part (choose one):**
+- **Hydraulic arm:** fix your Chapter 7 arm onto the base. Add a gripper or scoop.
+- **Scoop or pusher:** fix a cardboard scoop to the front on a split-pin joint. Pull a string to lift it; a rubber band pulls it back down.
+- **Flap or door:** add a lid or door on a folded hinge that opens when you pull a tab.
+- **Spinning part:** a cardboard "radar" or brush on a skewer that turns when you twist it.
+
+**Finish:**
+6. Add the sensors and controller as **labelled cardboard parts** in the right places, matching your blueprint.
+7. Give your robot a face, colours and a name.
+8. **Test it** for the job it was designed for. Use the Eish Loop: predict, build, test, Eish!, fix, explain.
+
+> **Starter (Tumi's version)**
+> Build a **box buddy**: a small box robot with bottle-cap eyes, a straw antenna and a paper arm on a split pin that waves. With a grown-up, add 4 bottle-cap wheels on straws if you can. Push it along and give it a name!
+
+### Test log
+| Test | What I predicted | What happened | What I changed |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+
+---
+
+### 6. Think about it
+
+1. Which cardboard trick made the biggest difference to your build?
+2. Did your robot roll straight the first time? What did you change?
+3. Which part of your blueprint changed while you were building? Why?
+4. If you built your robot again from scratch, what would you do differently?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi's Kasi Sweeper looked amazing. Then he pushed it. It rolled forward, swerved left, and the front wheels fell off.
+
+He fixed the wheels. He pushed it again. It rolled forward, swerved left, and the scoop fell off.
+
+"Doctor Debug," said Naledi, "your patient is falling apart."
+
+Lwazi didn't get angry. He picked up the sweeper, turned it over and checked it slowly, one part at a time.
+
+**What he found:**
+1. **The axles weren't straight across.** The front straw was taped on at an angle, so the robot always turned left.
+2. **The wheels had no stoppers.** Nothing held them on the axle.
+3. **The scoop joint was in thin card.** The split pin tore through.
+
+**How he fixed it (one thing at a time):**
+1. He used a ruler to line up both straws exactly across the base. Test: it rolled straight!
+2. He wrapped tape around the skewer just outside each wheel as a stopper. Test: wheels stayed on!
+3. He glued an extra layer of card where the split pin went through. Test: the scoop stayed on!
+
+"Three bugs," said Lwazi. "Three fixes. Three tests."
+
+**Another common mistake:** "Glue more and more until it works."
+Lots of glue makes models heavy, messy and slow to dry. Find the *reason* a part fails, then fix that.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The strength test.**
+1. Build two small cardboard bridges, 20 cm long and 5 cm wide, to span the gap between two books.
+   - **Bridge A:** one flat layer of card.
+   - **Bridge B:** the same card, but folded into a shape: a "U", a triangle tube or a zigzag.
+2. **Predict:** which will hold more?
+3. **Test:** add coins or small stones one at a time to the middle until each bridge bends or collapses. Count them.
+4. **Explain:** why did the folded bridge hold more?
+5. **Use it:** where on your Cardboard Champion could you use a folded shape to make it stronger without making it heavier?
+
+---
+
+### 9. Quick recap
+
+- Cardboard is cheap, light, strong if folded well, and easy to change.
+- **Score** before folding; fold **with** the tubes; **triangles** and **layers** add strength.
+- Rolling bases need **straight axles**, **free-turning wheels** and **stoppers**.
+- Moving parts can use **split-pin joints**, **hydraulics**, **rubber bands** or **strings**.
+- **Test, find the reason, fix one thing, test again.**
+
+---
+
+### 10. Check your understanding
+
+**A. Match the problem to the fix.**
+1. The robot always swerves to one side.
+2. The wheels slide off the axle.
+3. A split pin tears through the card.
+4. A flat strip of card bends too easily.
+
+*Fixes: add a stopper · fold it into a triangle tube · line up the axles straight across · add an extra layer where the pin goes*
+
+**B. True or false?**
+5. Corrugated cardboard is strongest when you fold it against its tubes.
+6. Scoring a line makes cardboard fold neatly.
+
+**C. Think and explain.**
+7. Why do engineers make models from cardboard before building in metal or plastic?
+
+> **Teach it back**
+> Show someone at home your Cardboard Champion. Explain one cardboard trick and one bug you fixed. Colour in your Chapter 17 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **score** | To press a line into card so it folds neatly. |
+| **corrugated** | Made with a wavy layer inside, like most delivery boxes. |
+| **axle** | A rod that goes through the middle of a wheel so it can turn. |
+| **model** | A copy of something, often smaller or made from simpler materials, used to test ideas. |
+| **reinforce** | To make something stronger. |
+| **test log** | A record of each test: what you predicted, what happened and what you changed. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+By the end of two sessions, four Cardboard Champions lined the stage.
+
+Naledi's Goat Guard 2.0 rolled smoothly, with a cardboard motion sensor on a little tower and a paper "speaker" painted with sound waves. Ayanda's Reach Helper lifted a matchbox from the top of a pile of books with one push of a syringe. Lwazi's Kasi Sweeper rolled perfectly straight and scooped up three bottle caps in one go. Tumi's Snack Delivery Bot carried a packet of chips across the hall, mostly without dropping it.
+
+"They're amazing," said Mam' Zola. "But tell me. What makes them move?"
+
+"Us," said Naledi. "We push them."
+
+"Exactly. So next week," said Mam' Zola, holding up a small motor, a battery holder and a scrubbing brush, "let's make something that moves all by itself."
+
+Tumi looked at the scrubbing brush. "Are we cleaning?"
+
+"Bzzz," said Mam' Zola, and smiled.
+
+---
+
 ## Answer key
 
 ### Chapter 1 · Yoh! What Even Is a Robot?
@@ -3962,3 +4474,27 @@ Only "moving + dark" switches the light on. For the extra challenge, the control
 5. Wrong direction: from A5 facing up, turn **right** (↱) to face E, then ⬆ ⬆ ⬆ ⬆.
 6. Never-ending loop: use "repeat 3 times: clap", then bow.
 7. Hardware: for example, one motor not connected or wired backwards, a loose wheel, flat or wrongly inserted batteries, a dirty or loose sensor.
+
+### Chapter 16 · Design Before You Build
+
+1. blueprint
+2. prototype
+3. user
+4. False. Design first; it saves time and materials.
+5. True. It also helps people with prams, trolleys or walking sticks, older people and people carrying heavy things.
+6. False. Show ideas early so feedback can improve them.
+7. So that your design solves *their* real problem, not just what you guess they need. (Any similar answer.)
+
+**Blueprint (for facilitators):** look for a real user, honest answers to "what it can't do", labels and at least one measurement. Encourage learners to use their user's words in the design.
+
+### Chapter 17 · Cardboard Champion
+
+1. Line up the axles straight across.
+2. Add a stopper.
+3. Add an extra layer where the pin goes.
+4. Fold it into a triangle tube.
+5. False. It's strongest along the tubes; it folds easily along them and resists folding across them. (Accept a clear explanation either way.)
+6. True.
+7. Cardboard is cheap, quick and easy to change, so they can test size, shape and movement before spending money on metal or plastic. (Any similar answer.)
+
+**Level Up (for facilitators):** the folded bridge should hold much more. Folding makes the card deeper, so it resists bending. Triangles and "U" shapes work well.

@@ -373,3 +373,54 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Part 6 (Chapters 16–19), Chapter 27 (Build, Test, Eish, Repeat).
 - Build level: Cardboard Model (unplugged).
 - Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 16 · Design Before You Build
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 16.1 · Chapter opener.** Four big sheets of paper on the hall table. Naledi already sketching happily; Lwazi groaning with his head on the table; Ayanda smiling; Mam' Zola handing out rulers.
+- **IMG 16.2 · Six design questions (diagram art).** Six small icons around a robot sketch: problem (puzzle piece), user (person), job (sense–decide–act arrows), parts (chip and wheel), materials (cardboard box), size (ruler).
+- **IMG 16.3 · Two views (diagram art).** A simple cardboard robot drawn from the front and from the side, with labels, arrows and centimetre measurements.
+- **IMG 16.4 · Hawu! wooden mouse.** A small wooden block with one button on top and two metal wheels visible underneath, on an old desk. No real names.
+- **IMG 16.5 · Kasi conversation strip.** Four panels at a building site as described in section 4. Bra Sipho (young adult, hard hat, reflective vest) sitting on the back of a bakkie with large building plans showing a ramp and wide doors.
+- **IMG 16.6 · Blueprint page (design element).** A neat blank blueprint template with the table and two drawing boxes, on light graph-paper texture.
+- **IMG 16.7 · Eish! Tumi's giant bot.** Tumi holding up a drawing of a 3-metre snack robot next to a kitchen door; the robot drawing comically taller than the door frame. Inset: the redesigned 50 cm version standing beside Tumi.
+- **IMG 16.8 · Ending.** The WANTED wall with four labelled blueprints: Goat Guard 2.0, Reach Helper, Kasi Sweeper, Snack Delivery Bot.
+
+## Notes for review
+- Fact checks before print: Douglas Engelbart's first mouse prototype (1964, built by Bill English) had a wooden shell, two perpendicular metal wheels and one button. Names left out of the reader text.
+- The kasi conversation shows inclusive design (ramp and wide doors) without making Ayanda's wheelchair the topic, in line with the bible.
+- The four crew projects set up Chapter 17 (building), Chapter 21 (Lwazi's sweeper links to the litter challenge) and Part 9 (showcase).
+- Forward references: Chapter 17 (Cardboard Champion), Chapter 20 (Granny's Grocery Helper), Chapter 26 (Plan your big invention).
+- Build level: Cardboard Model (design only; no building).
+- Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 17 · Cardboard Champion
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 17.1 · Chapter opener.** Mr Dube's bakkie at the hall door piled with flattened boxes (no real brand logos, just plain or invented labels). Tumi's head popping out of a fridge box; Lwazi holding a mop box and scissors; Mam' Zola holding a crate of bottle caps and straws.
+- **IMG 17.2 · Cardboard tricks (diagram art).** Five small labelled drawings: scoring a line with a spoon and ruler; corrugated card cut-away showing tubes; a square frame squashing vs a frame with a diagonal; tab and slot; layered card with tubes crossing.
+- **IMG 17.3 · Rolling base (diagram art).** Underside view: base, two wide straws taped across, skewers through them, bottle-cap wheels, tape stoppers. Arrows show the wheels turning.
+- **IMG 17.4 · Hawu! cardboard strength.** A child sitting on a sturdy folded cardboard stool, with a cut-away showing the wavy arches inside the card.
+- **IMG 17.5 · Kasi conversation strip.** Four panels in the hall as described in section 4: Tumi in the fridge box; Ayanda studying a box's folds; Lwazi crumpling card; Mr Dube nodding wisely.
+- **IMG 17.6 · Build steps (diagram art).** Step-by-step drawings of building the base, adding wheels, adding a moving part (show the four options as small thumbnails).
+- **IMG 17.7 · Eish! Kasi Sweeper.** Lwazi's sweeper swerving left with a wheel rolling away and the scoop falling off; then Lwazi calmly checking the underside with a ruler.
+- **IMG 17.8 · Ending.** Four finished Cardboard Champions on the stage: Goat Guard 2.0, Reach Helper lifting a matchbox, Kasi Sweeper with bottle caps in its scoop, Snack Delivery Bot with chips. Mam' Zola holding up a motor, a battery holder and a scrubbing brush.
+
+## Notes for review
+- Fact checks before print: corrugated board's fluting acting like arches/columns; cardboard furniture strong enough to sit on exists; clay models used in car design.
+- Safety: adults cut thick card with craft knives, cut skewer tips and make holes; child-safe scissors only for learners; glue guns only low-temperature and with an adult.
+- "Prestik" is a South African brand name for reusable putty; consider "reusable putty" if brand names are to be avoided.
+- The cool drink boxes and chips boxes in the illustrations must not show real brands.
+- Forward references: Chapter 18 (brushbot), Chapter 21 (Kasi Sweeper and litter), Part 9 (showcase).
+- Build level: Cardboard Model with Adult needed for cutting.
+- Estimated class time: two 90-minute sessions.
