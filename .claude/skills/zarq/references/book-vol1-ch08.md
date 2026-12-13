@@ -153,7 +153,7 @@ These rules are in your Builder's Promise. Learn them by heart.
 
 Ayanda came over with her checklist. "Let's check step by step."
 
-**The Eish Loop: circuit checklist**
+**Circuit checklist: check one thing at a time**
 1. **Is the LED the right way round?** Long leg to +. *Lwazi's was backwards.*
 2. **Is there a gap where there shouldn't be?** Check every join.
 3. **Is the tape covering the contact?** Tape doesn't conduct electricity. Foil must touch foil, or the LED leg.

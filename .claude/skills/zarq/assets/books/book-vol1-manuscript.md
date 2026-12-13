@@ -4,7 +4,7 @@
 
 ZARQ Young Inventors · Volume 1
 
-Review draft · 11 of 28 chapters compiled
+Review draft · 13 of 28 chapters compiled
 
 ---
 
@@ -21,6 +21,8 @@ Review draft · 11 of 28 chapters compiled
 9. Step by Step: Instructions and Sequences
 10. Grid Games: Writing Your First Algorithm
 11. Spot the Pattern, Save the Steps
+12. Again and Again: Loops
+13. If This, Then That: Conditions
 
 ---
 
@@ -1890,7 +1892,7 @@ These rules are in your Builder's Promise. Learn them by heart.
 
 Ayanda came over with her checklist. "Let's check step by step."
 
-**The Eish Loop: circuit checklist**
+**Circuit checklist: check one thing at a time**
 1. **Is the LED the right way round?** Long leg to +. *Lwazi's was backwards.*
 2. **Is there a gap where there shouldn't be?** Check every join.
 3. **Is the tape covering the contact?** Tape doesn't conduct electricity. Foil must touch foil, or the LED leg.
@@ -2716,6 +2718,510 @@ Colour in your **Part 4 badge** in your Inventor Passport. You're officially thi
 
 ---
 
+## Chapter 12 · Again and Again: Loops
+
+> **Part 5 · Teach Your Robot to Make Decisions**
+> Build level: [Cardboard Model] → [Simulation]
+> In this chapter you will:
+> - learn what a loop is and why robots use them
+> - use "repeat" cards to shorten your grid programs
+> - meet loops that count and loops that go on forever
+> - try loops in a block-coding simulator
+
+---
+
+### 1. One line instead of two pages
+
+Lwazi had stuck his famous one-line program on the WANTED wall:
+
+> Repeat 4 times: 9 forwards, turn right.
+
+Underneath, someone had drawn a small crown.
+
+"Today," said Mam' Zola, "we teach Chommie to understand that word: *repeat*."
+
+She held up a new card. It was bigger than the arrow cards and shaped like a curved arrow that came back to where it started.
+
+"This is a **loop** card. Anything you put inside it, the robot does again and again."
+
+Tumi took it and spun around in a circle. "Like this?"
+
+"Exactly like that," said Mam' Zola. "Until you get dizzy. Which is why every loop needs to know when to stop."
+
+---
+
+### 2. Meet the big idea: loops
+
+A **loop** tells a robot to repeat some instructions. Instead of writing the same steps over and over, you write them once and put them inside a loop.
+
+There are two main kinds of loop in this book:
+
+**1. Counting loop: "Repeat ___ times."**
+The robot repeats the instructions an exact number of times, then carries on with the next instruction.
+> Repeat 4 times: ⬆ ⬆ ↱
+> *(The robot goes forward, forward, turns right, and does that 4 times.)*
+
+**2. Forever loop: "Repeat forever."**
+The robot repeats the instructions again and again, until it is switched off. Many robots run a forever loop inside them: *check the sensors, decide, act, check the sensors, decide, act…*
+> Repeat forever: check the light sensor.
+
+Remember the controller's three jobs from Chapter 6? **Read, check, send.** The controller does those inside a forever loop, many times every second.
+
+> **Loop language:** each time the robot goes through the loop is called one **repeat** (programmers sometimes say one *iteration*). The instructions inside the loop are called the loop's **body**.
+
+---
+
+### 3. Real life: loops everywhere
+
+- **Washing machines** loop: turn the drum left, then right, again and again, for the whole wash.
+- **Traffic lights** loop: green, amber, red, all day and all night.
+- **Factory robots** loop the same set of moves thousands of times a day.
+- **Your body** loops! You breathe in and out, and your heart beats, all day, without you thinking about it.
+- **Songs** loop their chorus. **Clocks** loop every 12 hours.
+
+> **Hawu! Fun Fact**
+> Your heart is one of the longest-running loops you'll ever meet. It beats about 100,000 times every day: squeeze, relax, squeeze, relax, without ever being told to start again.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. The taxi rank in town. The crew waits with Gogo Mabandla. A minibus taxi pulls in, fills up and drives off. Another arrives.*
+
+**Tumi:** Gogo, where does the taxi go?
+
+**Gogo Mabandla:** To Maluti View and back. Then again. All day.
+
+*Panel 2. Ayanda counts on her fingers.*
+
+**Ayanda:** So it's a loop. Repeat: fill up, drive to Maluti View, drop off, drive back.
+
+**Lwazi:** Repeat forever?
+
+*Panel 3. The driver, leaning on his taxi, overhears and laughs.*
+
+**Driver:** Forever? Haibo! Until six o'clock. Then I go home and eat.
+
+*Panel 4. Naledi writes in her notebook.*
+
+**Naledi:** Repeat *until* six o'clock. That's a different kind of loop.
+
+**Mam' Zola** *(who has just arrived)*: Yoh, Naledi. You're ahead of me. That one's in Volume 2.
+
+---
+
+### 5. Let's try it
+
+### Part A: Loops on the floor grid [Cardboard Model]
+
+**What you need:** your floor grid from Chapter 10, arrow cards, and some **loop cards** (draw a big curved arrow on card, with a space to write a number). Use string or a hoop to show what's *inside* the loop.
+
+1. Put the robot in a corner of the grid, facing along one edge.
+2. Write a program to make the robot walk all the way around the edge of the grid and back to the start. Use **only one** loop card.
+3. Lay the arrow cards **inside** the loop (inside the string or hoop), and write the number of repeats on the loop card.
+4. Run it. Did the robot get back to the start?
+5. Now use a loop to make the robot walk in a smaller square in the middle of the grid.
+6. Count your cards. How many would you have needed without the loop?
+
+### Part B: Loops in a simulator [Simulation]
+
+Use a free block-coding website or app that your club uses. Most have a "repeat" block that wraps around other blocks.
+
+1. Find the blocks for **move** (or forward), **turn** and **repeat**.
+2. Build: **repeat 4 times: move, turn right 90 degrees.** Run it. What shape does your sprite or robot trace?
+3. Change the number of repeats to 2. What happens? To 8?
+4. Try a **forever** block around **move** and **turn right 15 degrees**. What happens? How do you stop it?
+
+No computer? Do Part B on squared paper with a pencil as your "robot".
+
+> **Starter (Tumi's version)**
+> Play *Loop Dance.*
+> A grown-up holds up a loop card with a number on it, and two action cards inside: *clap* and *jump*.
+> Do the actions as many times as the number says. Then try a "forever" card… until the grown-up shouts **"STOP!"**
+
+---
+
+### 6. Think about it
+
+1. In Part A, which instructions went inside the loop, and which went outside? Why?
+2. What's the difference between a counting loop and a forever loop? Give one example of each from real life.
+3. Why do many robots need a forever loop running inside them?
+4. The taxi driver loops "until six o'clock". How is that different from "repeat 4 times"?
+
+---
+
+### 7. Eish, something went wrong!
+
+**Mistake 1: the wrong number of repeats.**
+Lwazi wanted the robot to walk around the edge of a 5 × 5 grid. He wrote:
+> Repeat 4 times: ⬆ ⬆ ⬆ ⬆ ⬆ ↱
+
+The robot walked off the edge of the grid and into the chairs.
+
+**What went wrong?** On a 5 × 5 grid, a robot starting in a corner square only needs **4** forwards to reach the next corner, not 5. Lwazi counted the *squares*, not the *moves between them*.
+
+**How to fix it:** Before you set the number in a loop, test **one repeat** by hand. Does one run of the loop body end in the right place? If yes, the rest will too.
+
+**Mistake 2: the never-ending loop.**
+Naledi put her dance inside a **forever** loop, and her group kept dancing… and dancing… and dancing.
+"Naledi, when do we STOP?" said Ayanda.
+
+**What went wrong?** A forever loop never stops by itself. That's fine for a robot checking its sensors, but not for a dance with an ending!
+
+**How to fix it:** Ask yourself: **should this loop ever end?** If yes, use a counting loop, or plan a way to stop it.
+
+---
+
+### 8. Challenge accepted! [Level Up] [Simulation]
+
+**Shapes with loops.**
+In a block-coding simulator (or on squared paper):
+1. Draw a **square** with a loop: repeat 4 times: move, turn 90°.
+2. Draw a **triangle** with a loop. (Hint: how many times? How far must you turn each time? The turns in any closed shape add up to one full turn: 360°.)
+3. Draw a **hexagon** (6 sides).
+4. Make a table:
+
+| Shape | Number of repeats | Turn each time |
+|---|---|---|
+| Square | 4 | 90° |
+| Triangle | | |
+| Hexagon | | |
+
+5. Spot the pattern in your table! Can you predict the numbers for a shape with 8 sides?
+
+---
+
+### 9. Quick recap
+
+- A **loop** repeats instructions, so you don't have to write them again and again.
+- A **counting loop** repeats an exact number of times. A **forever loop** repeats until the robot is switched off.
+- Many robots run a forever loop inside: **read the sensors, decide, act**, again and again.
+- Test **one repeat** by hand before you set the number.
+- Always ask: **should this loop ever stop?**
+
+---
+
+### 10. Check your understanding
+
+**A. Write it with a loop.**
+1. ⬆ ↱ ⬆ ↱ ⬆ ↱ ⬆ ↱
+2. clap, clap, clap, clap, clap, clap
+
+**B. Counting loop or forever loop?**
+3. A robot that checks its bumper sensor the whole time it's switched on
+4. A robot arm that puts exactly 12 eggs into a box
+5. A security light that keeps checking for movement all night
+
+**C. True or false?**
+6. A forever loop stops by itself after a while.
+7. A loop makes a program shorter.
+
+**D. Think and explain.**
+8. Why should you test one repeat of a loop before running the whole thing?
+
+> **Teach it back**
+> Teach someone at home the Loop Dance. Then explain the difference between a counting loop and a forever loop. Colour in your Chapter 12 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **loop** | An instruction that makes a robot repeat some steps. |
+| **counting loop** | A loop that repeats an exact number of times. |
+| **forever loop** | A loop that keeps repeating until the robot is switched off. |
+| **iteration** | One time through a loop. |
+| **simulator** | A computer program that lets you test a robot or program on screen, without a real robot. |
+| **sprite** | A character or object you control in a block-coding program. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+That afternoon, the crew wrote Chommie's new program on a big card:
+
+> **Repeat forever:**
+> **If it is dark, move forward.**
+
+"Now Chommie will keep checking," said Ayanda. "Not just once. Again and again."
+
+Mam' Zola put Chommie on the black tape line. It rolled forward, checking, checking, checking… then the line curved. Chommie's sensor saw the bright floor.
+
+Chommie stopped.
+
+"It stopped!" said Tumi. "That's better than hitting Ayanda!"
+
+"It's better," said Ayanda. "But it's not following the line. When it sees the bright floor, it needs to do something else. Not just stop."
+
+Naledi frowned. "So it needs two rules. *If* it's dark, do this. *If not*, do that."
+
+Mam' Zola tapped her nose, just like Gogo. "If this, then that. Next week."
+
+---
+
+## Chapter 13 · If This, Then That: Conditions
+
+> **Part 5 · Teach Your Robot to Make Decisions**
+> Build level: [Cardboard Model] → [Simulation]
+> In this chapter you will:
+> - learn how robots make choices using conditions
+> - use "if… then… else…" to give a robot two paths
+> - play the traffic light game
+> - write the rule that lets Chommie follow a line
+
+---
+
+### 1. Two roads
+
+Mam' Zola drew a road on the board. Halfway along, it split into two.
+
+"Every day you make hundreds of choices," she said. "If it's raining, you take an umbrella. If you're hungry, you eat. If Lwazi's shoelace is untied…"
+
+"…he falls over," said Naledi.
+
+"…he ties it," said Mam' Zola, "*if* he's clever."
+
+Lwazi looked down. His lace was untied. He tied it, very slowly, while everyone watched.
+
+"Chommie needs to make choices too," said Mam' Zola. "Last week it could only do one thing: *if* it's dark, move forward. Today, we give it a second road."
+
+---
+
+### 2. Meet the big idea: conditions
+
+A **condition** is a question that has only two answers: **yes** or **no** (programmers also say **true** or **false**).
+
+- *Is it dark?* Yes or no.
+- *Is the bumper pressed?* Yes or no.
+- *Is the light red?* Yes or no.
+
+Robots use conditions to choose what to do. We write them like this:
+
+> **If** *(condition)* **then** *(do this)*.
+
+Sometimes we want the robot to do one thing if the answer is yes, and a **different** thing if the answer is no. For that, we add **else** (which means "otherwise"):
+
+> **If** it is dark **then** turn on the light,
+> **else** turn off the light.
+
+Now the robot always knows what to do, whatever the answer.
+
+### Inside a loop
+Conditions are most powerful inside a **forever loop** (Chapter 12). The robot keeps asking the question, again and again, and changes what it does as the world changes:
+
+> **Repeat forever:**
+> **If** the bumper is pressed **then** turn right,
+> **else** move forward.
+
+> **Remember:** the **sensor** answers the question. The **controller** checks the condition and chooses. The **actuator** acts.
+
+---
+
+### 3. Real life: machines that choose
+
+- **Automatic doors:** if someone is in front of the door, then open, else stay closed.
+- **Kettles:** if the water is boiling, then switch off, else keep heating.
+- **Street lights:** if it is dark, then switch on, else switch off.
+- **Fridges:** if it's too warm inside, then switch the cooling on, else switch it off.
+- **Pedestrian crossings:** if the green walking person is showing, then it's safe to cross, else wait.
+- **Phones:** if the right fingerprint or PIN is entered, then unlock, else stay locked.
+
+> **Hawu! Fun Fact**
+> The world's first traffic light was put up in London in 1868, before cars existed. It was for horse carts, was lit with gas and was worked by hand by a policeman. A few weeks later, the gas leaked and the light exploded. Today's traffic lights are much safer, and many are run by controllers.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. A busy crossing in town. The crew and Gogo Mabandla wait at a pedestrian crossing. The signal shows a red standing person.*
+
+**Lwazi:** There's no car coming. Let's go!
+
+**Gogo Mabandla:** Haibo! *If* the red man is showing, *then* we wait.
+
+*Panel 2. A taxi zooms past from around the corner, right where Lwazi would have been.*
+
+**Lwazi:** …Okay. We wait.
+
+*Panel 3. The signal changes to a green walking person. They start to cross.*
+
+**Ayanda:** If green, then cross. Else, wait. Gogo, you think like a robot.
+
+**Gogo Mabandla:** No, my child. Robots think like grannies. Careful.
+
+*Panel 4. On the other side, Tumi puts his hands on his hips.*
+
+**Tumi:** If I'm hungry, then I get a vetkoek. Else…
+
+**Naledi:** Else nothing. You're always hungry.
+
+**Tumi:** Then it's a forever loop.
+
+---
+
+### 5. Let's try it
+
+### Part A: The traffic light game [Cardboard Model]
+
+**What you need:** three cards or paper plates coloured **red**, **amber** and **green**; a clear space; one person to be the **Traffic Light**.
+
+**The rules (the program):**
+> **Repeat forever:**
+> **If** green, **then** walk forward.
+> **Else if** amber, **then** walk slowly on the spot.
+> **Else** (red), **then** freeze.
+
+1. Everyone is a robot. Stand at one end of the space.
+2. The Traffic Light holds up one colour at a time, in any order, and changes it often.
+3. Robots follow the rules. Anyone who breaks the rule goes back to the start.
+4. First robot to reach the other end becomes the next Traffic Light.
+5. **New program:** change the rules! For example: *if green, then hop; if amber, then turn around; else, sit down.* Play again.
+
+### Part B: Follow the line, the human way [Cardboard Model]
+
+This is how a robot with **one** light sensor can follow the edge of a line.
+1. Make a curvy line on the floor with dark tape (or chalk), about as wide as your hand.
+2. One person is **Chommie**. They walk slowly beside the line, looking only straight down at one spot just in front of their toes. That spot is their "sensor".
+3. The program:
+> **Repeat forever:**
+> **If** the sensor sees **dark** (the tape), **then** step forward and turn a little to the **right**.
+> **Else** (bright floor), **then** step forward and turn a little to the **left**.
+4. Follow the line from one end to the other. Do you zigzag? That's what real line-following robots do!
+
+### Part C: Conditions in a simulator [Simulation]
+
+Use your club's block-coding website or app. Look for an **if… then… else** block.
+1. Make a sprite or robot that moves forward forever.
+2. Add: **if** it touches the edge (or a wall), **then** turn around.
+3. Try: **if** a key is pressed, **then** change colour, **else** stay the same.
+
+No computer? Draw your program on paper as a flowchart: a diamond shape for the question, with a "yes" arrow and a "no" arrow.
+
+> **Starter (Tumi's version)**
+> Play *If, If, If!*
+> A grown-up says a rule: "**If** I touch my head, **then** you clap!" Then they do different actions. Only clap when the condition is true!
+> Then try a rule with else: "If I touch my head, clap. Else, stamp."
+
+---
+
+### 6. Think about it
+
+1. Why does a condition only have two answers?
+2. What's the difference between "if… then" and "if… then… else"? When do you need else?
+3. In Part B, why did you zigzag along the line instead of walking straight?
+4. Gogo said robots think like grannies: careful. Why is it important for robots to check conditions *before* they act?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi wrote this program for a robot that should stay inside a box drawn on the floor:
+
+> **Repeat forever:**
+> **If** the sensor sees the line, **then** turn around.
+
+He tested it, and it worked! The robot reached the edge and turned back. Then it reached the other edge… and turned back.
+
+Then Naledi switched the main hall lights off. The robot rolled straight out of the box and under the table.
+
+**What went wrong?** Lwazi forgot two things:
+1. He never told the robot what to do when it **didn't** see the line. He got lucky: the robot was already moving forward from an earlier program.
+2. He only tested in one kind of light. In the dark, the sensor couldn't see the line at all.
+
+**How to fix it:**
+- Add **else**, so the robot always knows what to do: *else, move forward.*
+- **Test every path:** make sure you test what happens when the answer is **yes** *and* when it's **no**.
+- Test in different conditions, just like in Chapter 5.
+
+**Another common mistake:** checking conditions in the wrong order. If a robot checks "Is it day?" before "Is there a fire?", and only does the first one that's true, it might miss the fire! Put the most important (or most dangerous) question **first**.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Gogo's smart garden tap.**
+Gogo wants a robot tap that waters her spinach, but she doesn't want to waste water.
+The robot has two sensors: a **soil moisture sensor** (is the soil dry?) and a **light sensor** (is it night?).
+
+1. Write a program with **if… then… else** that waters the garden only when the soil is dry **and** it's evening or night (so less water dries up in the sun).
+2. Draw it as a flowchart, with a diamond for each question.
+3. What should happen if it's raining? Do you need a third sensor, or does the soil sensor already handle it? Explain.
+4. Which question should the robot ask **first**? Why?
+
+---
+
+### 9. Quick recap
+
+- A **condition** is a question with two answers: **yes or no** (true or false).
+- **If… then…** tells a robot what to do when the answer is yes.
+- **If… then… else…** gives the robot a plan for **both** answers.
+- Conditions inside a **forever loop** let a robot keep checking and react as things change.
+- **Test every path,** in different conditions. Put the most important question first.
+
+---
+
+### 10. Check your understanding
+
+**A. Finish the rule with "else".**
+1. If it is raining, then take an umbrella, else ______.
+2. If the bumper is pressed, then turn around, else ______.
+
+**B. Condition or not a condition?** (A condition has a yes or no answer.)
+3. Is the door open?
+4. Turn left.
+5. Is the water boiling?
+
+**C. True or false?**
+6. "Else" tells the robot what to do when the condition is false.
+7. A robot only needs to test the "yes" path of its program.
+
+**D. Think and explain.**
+8. Write an if… then… else rule for a robot that switches a fan on when it's hot.
+
+> **Teach it back**
+> Teach someone at home the traffic light game, or play *If, If, If!* with them. Explain what "else" means. Then colour in your Chapter 13 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **condition** | A question with only two answers: yes or no (true or false). |
+| **if… then** | A rule that says what to do when a condition is true. |
+| **else** | "Otherwise": what to do when the condition is false. |
+| **true / false** | Programmers' words for yes and no. |
+| **flowchart** | A drawing of a program, with diamonds for questions and arrows for what happens next. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+The crew turned Part B into Chommie's program:
+
+> **Repeat forever:**
+> **If** dark, **then** move forward and turn a little right.
+> **Else**, move forward and turn a little left.
+
+Mam' Zola put Chommie on the black tape. It rolled forward… wiggled right… wiggled left… wiggled right… and followed the curve all the way to the end of the line.
+
+The whole crew cheered. Tumi did a victory dance. Gogo, who had come to collect Lwazi, clapped from the door.
+
+Then Chommie reached the end of the tape, where Ayanda had left her toolbox on the floor. Chommie bumped into it. And kept pushing. And pushing.
+
+"Eish," said everyone at once.
+
+"It's following the line perfectly," said Naledi. "But it can't see what's *in front* of it."
+
+Ayanda looked at Chommie, then at her toolbox. "It needs a second sensor. One that looks ahead."
+
+---
+
 ## Answer key
 
 ### Chapter 1 · Yoh! What Even Is a Robot?
@@ -2868,3 +3374,33 @@ Only "moving + dark" switches the light on. For the extra challenge, the control
 6. Patterns make programs shorter, easier to read and easier to fix (you only fix a mistake once). (Any similar answer.)
 
 **Level Up (for facilitators):** unit is ⬆ ⬆ ⬆ ↱; short version "repeat 4 times: ⬆ ⬆ ⬆ ↱" (5 cards against 16, saving 11). For a 6-square side, only one number changes in a nested version ("repeat 4 times: [repeat 6 times: ⬆], ↱"), which shows why patterns make programs easier to change. Nesting is a stretch idea; Chapter 12 covers loops properly.
+
+### Chapter 12 · Again and Again: Loops
+
+1. Repeat 4 times: ⬆ ↱
+2. Repeat 6 times: clap
+3. Forever loop.
+4. Counting loop (repeat 12 times).
+5. Forever loop.
+6. False. It keeps going until the robot is switched off (or a person stops it).
+7. True.
+8. If the loop body has a mistake, the mistake is repeated every time. Testing one repeat shows if the loop body ends in the right place. (Any similar answer.)
+
+**Part A (for facilitators):** on a 5 × 5 grid from a corner, the edge loop is "repeat 4 times: ⬆ ⬆ ⬆ ⬆ ↱" (4 forwards, not 5).
+
+**Level Up:** square 4 × 90°; triangle 3 × 120°; hexagon 6 × 60°; octagon 8 × 45°. Pattern: turn = 360 ÷ number of sides. (Learners don't need to write the formula; noticing the pattern is enough.)
+
+### Chapter 13 · If This, Then That: Conditions
+
+1. Any sensible answer, for example: leave the umbrella at home.
+2. Any sensible answer, for example: move forward.
+3. Condition.
+4. Not a condition (it's an instruction).
+5. Condition.
+6. True.
+7. False. Test both the "yes" and "no" paths.
+8. For example: If it is hot, then switch the fan on, else switch the fan off.
+
+**Part B (for facilitators):** the walker follows one edge of the tape, not the middle. Turning a little right on dark and a little left on bright makes them zigzag along the left edge of the line. Real single-sensor line followers work this way. Walkers who look up at the line ahead are "cheating" with extra sensors (their eyes!), which is a nice discussion point.
+
+**Level Up:** one good answer is: Repeat forever: if the soil is dry, then (if it's dark, then open the tap, else close the tap), else close the tap. A soil sensor already handles rain, because rain makes the soil wet. Either question can go first in this case, but a good reason should be given; many learners will choose "Is the soil dry?" first because there's no point checking the time if the soil is wet.

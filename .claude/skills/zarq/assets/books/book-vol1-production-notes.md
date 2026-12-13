@@ -273,3 +273,54 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Chapter 12 (loops), Chapter 15 (Lwazi becomes Doctor Debug).
 - Build level: Cardboard Model (unplugged programming).
 - Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 12 · Again and Again: Loops
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 12.1 · Chapter opener.** The WANTED wall with Lwazi's one-line program and a hand-drawn crown. Mam' Zola holds up a big curved-arrow loop card; Tumi spins in a circle, dizzy.
+- **IMG 12.2 · Inside the loop (diagram art).** A loop card drawn as a curved arrow around three arrow cards, with the number 4; beside it, the path it makes on a grid. Teal highlight.
+- **IMG 12.3 · Loops in life.** Spot drawings: washing machine drum; traffic light with circular arrows; heart with a gentle beat line; clock face.
+- **IMG 12.4 · Kasi conversation strip.** Four panels at a busy taxi rank as described in section 4: a white minibus taxi (no brand), the friendly driver leaning on it, Gogo with a shopping bag, Mam' Zola arriving.
+- **IMG 12.5 · Floor loops.** Children on the floor grid with a hoop on the ground holding arrow cards inside it and a loop card with "4".
+- **IMG 12.6 · Simulator (diagram art).** A generic block-coding screen (no real product) with a "repeat 4" block wrapped around "move" and "turn right 90", and a square drawn on the stage.
+- **IMG 12.7 · Eish! forever dance.** Naledi's group still dancing, sweaty and tired, Ayanda holding up a sign: "WHEN DO WE STOP?"
+- **IMG 12.8 · Ending.** Chommie stopped at the curve of the black tape line, sensor over the bright floor; Tumi cheering; Ayanda and Naledi thinking.
+
+## Notes for review
+- Fact checks before print: average resting heart rate 60–100 beats per minute gives roughly 86,000–144,000 beats a day, so "about 100,000" is a fair figure for children's text (children's resting rates are a little higher).
+- Simulator kept generic and kit-neutral ("a free block-coding website or app your club uses"). Options for the facilitator's guide: Scratch, MakeCode simulators, Code.org.
+- Naledi's "repeat until" is flagged as Volume 2 content.
+- Forward references: Chapter 13 (conditions), Chapter 14 (sense-decide-act loop).
+- Build level: Cardboard Model then Simulation (paper alternative given).
+- Estimated class time: one 90-minute session, or two sessions if a computer lab is used.
+
+---
+
+## Chapter 13 · If This, Then That: Conditions
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 13.1 · Chapter opener.** Mam' Zola beside a board with a road splitting in two. Lwazi slowly tying his shoelace while the crew watches, amused.
+- **IMG 13.2 · If, then, else (diagram art).** A simple flowchart: a diamond "Is it dark?" with a YES arrow to "Light on" and a NO arrow to "Light off", inside a looping arrow labelled "Repeat forever". Teal highlight.
+- **IMG 13.3 · Machines that choose.** Spot drawings: automatic door opening; kettle with a switch clicking off; streetlight at dusk; a pedestrian signal with red standing and green walking figures; a phone fingerprint unlock.
+- **IMG 13.4 · Hawu! first traffic light.** A Victorian London street with horse carts and a tall gas-lamp traffic signal with arms, a policeman operating it. Historic, gentle; no explosion shown.
+- **IMG 13.5 · Kasi conversation strip.** Four panels at a town pedestrian crossing as described in section 4: Gogo's arm out stopping Lwazi; a taxi passing safely in its lane; then the green signal and the crew crossing; Tumi with a vetkoek.
+- **IMG 13.6 · Traffic light game.** A child holding up a red paper plate while a line of children freeze in funny poses; one child wobbling.
+- **IMG 13.7 · Human line follower (diagram art).** Top view of a curvy tape line with footprints zigzagging along its left edge; a small "sensor spot" circle in front of the toes.
+- **IMG 13.8 · Ending.** Chommie at the end of the tape line pushing against Ayanda's toolbox; the crew groaning "Eish"; Gogo at the door.
+
+## Notes for review
+- Fact checks before print: first traffic signal installed 10 December 1868 outside the Houses of Parliament in London, gas-lit, manually operated by a policeman; it exploded in January 1869 (about a month later), injuring the operator. Text says "a few weeks later" and avoids injury details.
+- Road safety: the kasi scene models waiting for the green signal; the taxi stays in its lane.
+- "Else if" appears only in the traffic light game; keep it informal at this level.
+- Part B describes real single-sensor edge-following.
+- Forward references: Chapter 14 (obstacles and sensors together), Chapter 15 (debugging), Chapter 22 (alarms).
+- Build level: Cardboard Model then Simulation (paper flowchart alternative given).
+- Estimated class time: one 90-minute session.
