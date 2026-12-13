@@ -28,7 +28,7 @@ body{font-family:Geist,Arial,sans-serif;color:#111;font-size:9.2pt;line-height:1
 .lh .name{font-family:IS;font-size:34pt;line-height:.9;letter-spacing:.06em}
 .lh .legal{font-family:GM;font-size:6.8pt;letter-spacing:.12em;text-transform:uppercase;margin-top:2mm;color:#333}
 .lh .addr{text-align:right;font-size:7.6pt;line-height:1.55;color:#333}
-.rule2{border-top:1.6pt solid #111;border-bottom:.5pt solid #111;height:1.4mm;margin-bottom:6mm}
+.rule2{border-top:1.6pt solid #111;border-bottom:.5pt solid #D98E93;height:1.4mm;margin-bottom:6mm}
 
 /* running header (other pages) */
 .rh{display:flex;align-items:center;gap:3mm;border-bottom:.6pt solid #111;padding-bottom:2.6mm;margin-bottom:5mm}
@@ -40,7 +40,7 @@ h1{font-family:IS;font-weight:400;font-size:27pt;line-height:1.05;margin:1.5mm 0
 h2{font-family:IS;font-weight:400;font-size:20pt;line-height:1.05;margin:1mm 0 1.5mm}
 .intro{color:#333;margin-bottom:3mm;max-width:160mm}
 .part{display:flex;align-items:baseline;gap:3mm;margin:4.4mm 0 1.8mm;font-family:GM;font-size:7.4pt;letter-spacing:.14em;text-transform:uppercase}
-.part b{font-weight:500;border:.6pt solid #111;padding:.3mm 1.5mm}
+.part b{font-weight:500;border:.6pt solid #111;padding:.3mm 1.5mm;background:#DAD5EC}
 .small{font-size:8pt}
 .muted{color:#555}
 p{margin:0 0 2mm}
@@ -59,10 +59,11 @@ p{margin:0 0 2mm}
 .cb{width:3.5mm;height:3.5mm;border:.6pt solid #111;flex:none;margin-top:.2mm}
 
 .note{border:.6pt solid #111;padding:2.6mm 3.2mm;margin:2mm 0 2.6mm;font-size:8.2pt}
-.note.shade{background:#f3f3f3;border-color:#f3f3f3}
+.note.shade{background:#F3F1F9;border-color:#F3F1F9;border-left:1.2mm solid #B3AAD2}
 table.list{width:100%;border-collapse:collapse;margin:1mm 0 2mm;font-size:8.6pt}
 table.list th{font-family:GM;font-weight:500;font-size:6.6pt;letter-spacing:.12em;text-transform:uppercase;text-align:left;border-bottom:.6pt solid #111;padding:1.4mm 2mm 1.4mm 0}
 table.list td{padding:1.6mm 2mm 1.6mm 0;border-bottom:.4pt solid #bbb;vertical-align:top}
+table.list .chip{display:inline-block;width:2.6mm;height:2.6mm;border-radius:50%;margin-right:2mm;vertical-align:-.2mm}
 table.list td.n{font-family:GM;font-size:7.4pt;width:16mm}
 
 ol.cl{list-style:none;counter-reset:none;margin:0 0 1.6mm}
@@ -82,10 +83,10 @@ ol.cl li span.k{font-family:GM;font-size:7.2pt;min-width:6mm;padding-top:.3mm}
 """.replace('FONTS', FONTS)
 
 
-def qmark(fill='#111'):
+def qmark(fill='#111', dot='#D98E93'):
     # Q glyph sits roughly in x 18..52, y 10..54 of the 64 box
     return (f'<g transform="translate(-35 -32)"><path d="{QPATH}" fill="{fill}"/>'
-            f'<rect x="47" y="43" width="5" height="5" rx="1" fill="{fill}"/></g>')
+            f'<rect x="47" y="43" width="5" height="5" rx="1" fill="{dot}"/></g>')
 
 
 def seal(size_mm, ring=True, uid='a'):
@@ -185,9 +186,9 @@ pages.append(page(1, 'Form ZA-00', 'Registration pack', f"""
 <div class="part"><b>1</b><span>Learner groups</span></div>
 <table class="list">
 <tr><th>Group</th><th>Ages</th><th>Focus</th></tr>
-<tr><td>ZARQ Juniors</td><td>5 to 12</td><td>Early coding, robotics and digital skills through play and building</td></tr>
-<tr><td>ZARQ Youth</td><td>13 to 17</td><td>Practical coding, robotics, AI and projects, with mentorship</td></tr>
-<tr><td>ZARQ Future</td><td>18 to 30</td><td>Career-focused skills, portfolio projects and pathways into work</td></tr>
+<tr><td><span class="chip" style="background:#A0D2D6"></span>ZARQ Juniors</td><td>5 to 12</td><td>Early coding, robotics and digital skills through play and building</td></tr>
+<tr><td><span class="chip" style="background:#B3AAD2"></span>ZARQ Youth</td><td>13 to 17</td><td>Practical coding, robotics, AI and projects, with mentorship</td></tr>
+<tr><td><span class="chip" style="background:#E4AEB1"></span>ZARQ Future</td><td>18 to 30</td><td>Career-focused skills, portfolio projects and pathways into work</td></tr>
 </table>
 
 <div class="part"><b>2</b><span>Documents in this pack</span></div>
