@@ -217,7 +217,7 @@ pages.append(page(1, 'Form ZA-00', 'Registration pack', f"""
 pages.append(page(2, 'Form ZA-01', 'Learner application form', f"""
 <div class="formno">Form ZA-01 · Part 1 of 2</div>
 <h2>Learner application form</h2>
-<p class="intro">To be completed by the learner, or by a parent or guardian for learners under 13. Please print clearly.</p>
+<p class="intro">To be completed by the learner. A parent or guardian may complete it on behalf of a young learner. <b>All learners under 18 also require a parent or guardian’s signature (Part G) and Form ZA-02.</b> Please print clearly.</p>
 
 {part('A','Learner details')}
 {frm(
