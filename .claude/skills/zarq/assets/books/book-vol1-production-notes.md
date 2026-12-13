@@ -424,3 +424,57 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Chapter 18 (brushbot), Chapter 21 (Kasi Sweeper and litter), Part 9 (showcase).
 - Build level: Cardboard Model with Adult needed for cutting.
 - Estimated class time: two 90-minute sessions.
+
+---
+
+## Chapter 18 · Bzzz! Your First Moving Robot
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 18.1 · Chapter opener.** The Mokoenas' kitchen table: a phone buzzing towards the edge (small vibration lines), Tumi frozen with his spoon in the air, Naledi diving to catch it.
+- **IMG 18.2 · How vibration moves (diagram art).** A motor shaft with an off-centre blob, wobble arrows; beside it, a side view of leaning bristles with tiny push arrows adding up to a big arrow forward.
+- **IMG 18.3 · Brushbot parts (diagram art).** Labelled top view: scrubbing brush, 2 × AA battery holder in the middle with a switch, motor at the front with the weight hanging over the edge, wires tidied with tape.
+- **IMG 18.4 · Hawu! brushbot swarm.** Dozens of tiny brushbots in a shallow tray, moving in a swirling pattern.
+- **IMG 18.5 · Kasi conversation strip.** Four panels on Gogo Mabandla's stoep as described in section 4: a phone video of a brushbot; Gogo's amused face; Lwazi's dramatic hand on heart; Gogo patting his cheek.
+- **IMG 18.6 · Safety box (design element).** Sunrise Yellow safety panel with icons: adult present, AA only (coin battery crossed out), tied-back hair, fingers away from spinning weight.
+- **IMG 18.7 · Eish! pirouette.** Naledi's brushbot spinning on the spot with a tiny tutu drawn in Tumi's imagination bubble; then zooming off the table edge into Lwazi's hands.
+- **IMG 18.8 · Ending.** Gogo's stoep: a brushbot buzzing across a tray towards a sugar bowl; Gogo laughing and wiping her eyes. Inset: Mam' Zola opening a laptop with coloured coding blocks on screen (generic, no real product).
+
+## Notes for review
+- Fact checks before print: eccentric rotating mass (ERM) vibration motors in phones and game controllers (many newer phones use linear resonant actuators instead, hence "many"); plate compactors; vibratory bowl feeders; concrete vibrators; research on bristlebot swarms (for example studies of collective motion with vibrating robots).
+- **Change from the original plan:** the brief described a toothbrush-head brushbot. Toothbrush-head brushbots normally use coin cells, which this book does not allow. This version uses a hand-sized scrubbing brush that can carry a 2 × AA holder. A toothbrush-head version could appear in a facilitator's guide only if a safe AA-powered design is tested first.
+- Safety: adult present throughout; secure weights; covered vibration motors preferred for younger groups; AA only; hair tied back.
+- Prestik: consider "reusable putty" if brand names are to be avoided.
+- Forward references: Chapter 19 (programming a real robot).
+- Build level: Real Robot with Adult needed.
+- Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 19 · Plug In the Brain: Program a Real Robot
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 19.1 · Chapter opener.** Lwazi proudly introducing Sis Thando: a young woman (about 20), tall, college hoodie (no real college name), laptop bag, warm confident smile. Mam' Zola connecting Chommie to a laptop with a cable.
+- **IMG 19.2 · Cards to blocks (diagram art).** Left: the paper program cards from earlier chapters. Right: the same program as generic coloured coding blocks (forever, if/else, move). An arrow between them.
+- **IMG 19.3 · Write, send, run, test (diagram art).** Four steps in a loop: laptop with blocks; cable or wireless signal to the robot; robot moving; magnifying glass over the robot.
+- **IMG 19.4 · Hawu! Mars helicopter.** A small four-legged helicopter with two stacked rotors hovering over red Martian ground, a rover's wheel tracks nearby. No agency logos.
+- **IMG 19.5 · Kasi conversation strip.** Four panels outside the hall as described in section 4: vetkoek in a paper bag; Thando telling her story; Tumi with sugar on his face; Naledi and Ayanda looking through the window at Chommie.
+- **IMG 19.6 · Missions.** Four small scenes: robot rolling forward to a sticker; robot tracing a slightly wonky square; robot following a curvy black line; robot stopping in front of a box.
+- **IMG 19.7 · Eish! spinning Chommie.** Chommie spinning in circles; then Lwazi holding Chommie in the air with one wheel spinning the wrong way (arrows); Mam' Zola swapping two wires with Chommie switched off.
+- **IMG 19.8 · Ending.** Evening light in the hall; Chommie going around Ayanda's toolbox on the line; Thando filming; Tumi giving her a high five; Mam' Zola pointing out of the window towards the neighbourhood.
+- **IMG 19.9 · Part 6 badge.** Round passport badge: a small robot with a laptop and a cardboard box, with "ROBOT MAKER" and "PART 6" lettering, Glacier Teal accent.
+
+## Notes for review
+- Fact checks before print: Ingenuity Mars helicopter (first flight 19 April 2021; planned up to five test flights; completed 72 flights before its mission ended in January 2024; flew autonomously because of the signal delay).
+- Kit-neutral: no kit or coding tool named. The facilitator's guide can map the missions to the club's chosen kit and to free simulators.
+- "Upload" and "download" are both used by different tools; both are explained.
+- New supporting character: **Sis Thando**, Lwazi's cousin, electrical engineering student. Sets up Chapter 25 (jobs of the future). Add to the bible if approved. No real college named.
+- "Sharp sharp" appears in the Part-complete page (as planned) and once in Chapter 18 dialogue as a genuine "all good, agreed" from Naledi to Gogo.
+- Forward references: Part 7 (Chapters 20–22, robots for real people), Chapter 25 (careers).
+- Build level: Simulation or Real Robot with Adult needed; paper version for no-kit clubs.
+- Estimated class time: two 90-minute sessions.

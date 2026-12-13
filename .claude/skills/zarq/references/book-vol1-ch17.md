@@ -208,7 +208,7 @@ Lots of glue makes models heavy, messy and slow to dry. Find the *reason* a part
 *Fixes: add a stopper · fold it into a triangle tube · line up the axles straight across · add an extra layer where the pin goes*
 
 **B. True or false?**
-5. Corrugated cardboard is strongest when you fold it against its tubes.
+5. Corrugated cardboard folds most easily along its tubes.
 6. Scoring a line makes cardboard fold neatly.
 
 **C. Think and explain.**
@@ -258,7 +258,7 @@ Tumi looked at the scrubbing brush. "Are we cleaning?"
 2. Add a stopper.
 3. Add an extra layer where the pin goes.
 4. Fold it into a triangle tube.
-5. False. It's strongest along the tubes; it folds easily along them and resists folding across them. (Accept a clear explanation either way.)
+5. True. It folds easily along the tubes and resists folding across them.
 6. True.
 7. Cardboard is cheap, quick and easy to change, so they can test size, shape and movement before spending money on metal or plastic. (Any similar answer.)
 
