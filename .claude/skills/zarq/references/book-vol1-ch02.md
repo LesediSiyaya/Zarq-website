@@ -305,7 +305,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 2.9 · Part 1 complete page.** Inventor Passport page with a Part 1 badge (Glacier Teal), the crew cheering around Chommie.
 
 ## Notes for review
-- Fact checks before print: the number of computers in a modern car (commonly reported as 50 to over 100), farm watering robots as an example.
+- Fact-checked December 2026: modern cars commonly have 50 to 100 or more control units, up to about 150; even low-end cars have 30 to 50 (IEEE Spectrum; Wikipedia, Electronic control unit), so "can have more than 50" stands. Farm watering example holds: soil-moisture sensors open valves automatically when the soil gets too dry (Penn State Extension). Strictly this is an automatic system rather than a robot, which fits the chapter's Sense/Decide/Act framing.
 - Ramp as a simple machine (inclined plane) and seesaw as a lever are standard science; keep wording simple.
 - Build level: whole chapter is Cardboard Model.
 - Estimated class time: one 60–90 minute session.

@@ -70,12 +70,12 @@ You might already have seen machines that sense, decide and act.
 
 - **Automatic doors** at a shopping centre. A sensor notices you walking up, the controller decides "someone is here", and a motor slides the doors open.
 - **Robot vacuum cleaners.** They sense walls and furniture, decide where to turn, and drive around cleaning the floor.
-- **Robot arms in car factories.** They follow instructions to weld and paint car bodies, again and again, with great accuracy.
+- **Robot arms in car factories.** They follow instructions to weld car bodies together and help paint them, again and again, with great accuracy.
 
 And the traffic light at the taxi rank? Most simple traffic lights just change colour on a timer. They act, but they don't sense anything. We'll come back to that mystery in Challenge accepted.
 
 > **Hawu! Fun Fact**
-> The word *robot* comes from a play written in 1920 by Karel Čapek, a writer from the country now called the Czech Republic. It comes from *robota*, a Czech word for hard, forced work.
+> The word *robot* first appeared in a play written in 1920 by Karel Čapek, a writer from the country now called the Czech Republic. His brother Josef suggested the word. It comes from *robota*, a Czech word for hard, forced work.
 
 ---
 
@@ -279,6 +279,6 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 1.7 · Ending.** Mam' Zola in the doorway with a dripping umbrella; the crew around Chommie; Chommie's screen flickering with a faint glow; Tumi pointing, eyes wide.
 
 ## Notes for review
-- Fact checks before print: the origin of the word "robot" (Karel Čapek's play *R.U.R.*, 1920, from Czech *robota*), and the example of robot arms in car factories.
+- Fact-checked December 2026: word "robot" first used in Karel Čapek's play *R.U.R.* (written 1920, first staged 1921); Josef Čapek suggested it; Czech *robota* = forced labour (MIT Press Reader; Wikipedia, R.U.R.). Car-factory robots spot-weld car bodies and help paint and seal them (ABB body-in-white). Wording adjusted to "weld car bodies together and help paint them".
 - Build level: whole chapter is Cardboard Model (no electronics).
 - Estimated class time: one 60–90 minute session.

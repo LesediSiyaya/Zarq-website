@@ -51,7 +51,7 @@ In Chapter 1 you learnt that a robot can **sense, decide and act on its own**. S
 
 ### In the home
 - **Robot vacuum cleaners** sense walls and furniture and decide where to drive. *Autonomous.*
-- **Robot lawnmowers** cut grass inside a boundary wire buried at the edge of the garden. They sense the wire and turn back. *Autonomous.*
+- **Robot lawnmowers** cut grass inside a thin boundary wire, pegged down or lightly buried around the edge of the garden. The wire carries a weak signal; the mower senses it and turns back. *Autonomous.*
 
 ### In hospitals and clinics
 - **Surgery robots** help doctors do very careful operations. A surgeon sits at a control desk and moves the robot's tiny arms, which can make smaller, steadier movements than a human hand. *Robot helper: the surgeon decides.*
@@ -253,7 +253,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 3.8 · Ending.** WANTED wall covered in Robot Spotter tables; one table has a gold star next to "clinic gate"; Ayanda pointing at it.
 
 ## Notes for review
-- Fact checks before print: Zipline drone deliveries (Rwanda from 2016, later other African countries); robot lawnmower boundary wires; surgery robots controlled by a surgeon; Mars signal delay (several minutes up to about 20 minutes, depending on planet positions).
+- Fact-checked December 2026: Zipline launched in Muhanga, Rwanda on 14 October 2016; fixed-wing drones drop boxes by parachute without landing; later Ghana (2019), Nigeria and Kenya (Gavi; MIT Technology Review). Lawnmower boundary wire is a low-voltage signal loop, pegged or lightly buried; some newer mowers are wire-free (Husqvarna); wording adjusted. da Vinci surgery robots move only as the surgeon at the console directs (Intuitive; Hannover Medical School). Pharmacy robots pick medicine boxes (ABB, Shanghai Seventh People's Hospital). Milking robots: cow identified by tag, laser/camera finds teats, arm attaches cups (Wikipedia, Automatic milking). Mars signal delay about 3 to 22 minutes one way; Perseverance avoids rocks by itself (NASA).
 - No claims about specific South African hospitals, farms or mines by name.
 - Build level: whole chapter is Cardboard Model. The Robot Spotter walk needs a group or adult for road safety.
 - Estimated class time: one 60–90 minute session (walk may need extra time).
