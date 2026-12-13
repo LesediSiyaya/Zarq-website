@@ -636,3 +636,80 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Part 9 (Chapters 26–28: the showcase).
 - Build level: Cardboard Model (posters and interviews).
 - Estimated class time: one 90-minute session (plus interviews at home).
+
+---
+
+## Chapter 26 · Plan Your Big Invention
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 26.1 · Chapter opener.** Mam' Zola circling a Saturday on a calendar in red on the WANTED wall; the crew looking at Chommie, who sits on the table with a little paper "TOUR GUIDE" badge.
+- **IMG 26.2 · Project plan (diagram art).** Six icons in a row: target (problem), list with two columns (must-haves/nice-to-haves), box of materials, calendar (timeline), team of people (roles), warning triangle (risks).
+- **IMG 26.3 · Hawu! Braille.** A teenage boy in early-1800s clothes, feeling raised dots on a page with his fingertips, at a wooden desk. Inset: raised Braille dots on a lift button.
+- **IMG 26.4 · Kasi conversation strip.** Four panels at a planning table as described in section 4: Gogo with her handbag; Mr Dube; Bra Jabu; Naledi writing on a big SHOWCASE PLAN chart; everyone turning to Lwazi.
+- **IMG 26.5 · Planning pages.** Children at a table filling in timeline tables and risk lists, with coloured pencils and old blueprints spread out.
+- **IMG 26.6 · Eish! scope creep.** Lwazi's can-crusher drawing covered in eight add-ons: lights, a screen, a solar panel, speech bubbles in three languages, folding hinges. Ayanda pointing at it gently; then the simple version with three ticks.
+- **IMG 26.7 · Ending.** The wall with a painted banner "MALUTI VIEW YOUNG INVENTORS' SHOWCASE" and five project plans pinned beneath it.
+
+## Notes for review
+- Fact checks before print: Louis Braille lost his sight after an accident at age 3 and developed his system by about age 15 (1824); Braille appears on many medicine boxes and lift buttons; South African banknotes include tactile features for blind and partially sighted people (check the exact feature: some series use raised marks rather than standard Braille). If unsure, remove "bank notes".
+- Four-week timeline is a suggestion; facilitators can stretch it.
+- Showcase projects set up Chapters 27 and 28.
+- Build level: Any (planning chapter; builds use earlier chapters' methods).
+- Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 27 · Build, Test, Eish, Repeat
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 27.1 · Chapter opener.** The hall as a busy workshop: cardboard everywhere, coloured water in cups, tape on the floor, Gogo's gate leaning on the wall, Tumi catching a falling vetkoek, Chommie on its tape path, Mam' Zola walking with her hands behind her back.
+- **IMG 27.2 · The Eish Loop and fair test (diagram art).** The six-step Eish Loop circle; beside it, three identical carts with only the wheel size changed, labelled "change ONE thing".
+- **IMG 27.3 · Hawu! 5,127 prototypes.** A long shelf stretching into the distance, lined with slightly different cardboard vacuum cleaner prototypes, with one shiny finished one at the end. No brand.
+- **IMG 27.4 · Kasi conversation strip.** Four panels as described in section 4: Bra Jabu pushing a short lever with effort; Lwazi thinking; the longer handle taped on; Lwazi writing in his testing log.
+- **IMG 27.5 · Testing log (design element).** A neat, filled-in sample testing log page with the "WHY" column highlighted in Sunrise Yellow.
+- **IMG 27.6 · Eish! the sunny window.** Golden afternoon light through west windows onto the floor; Chommie veering off the tape towards a plate of vetkoek; Tumi diving in front of it, arms wrapped around the plate.
+- **IMG 27.7 · The fix.** Wider, darker tape near the windows; old curtains half-drawn; Chommie back on track.
+- **IMG 27.8 · Ending.** Evening, the hall set up in a circle of tables; Ayanda at her table with a blank page; Naledi sitting down beside her.
+
+## Notes for review
+- Fact checks before print: James Dyson's 5,127 prototypes (1979–1984) for the cyclonic bagless vacuum; name and brand left out of reader text.
+- The sunlight bug is a callback to Chapter 5 (test sensors in real conditions) and Chapter 19 (calibration).
+- Lever principle (longer handle needs less force) shown informally; full explanation can come in Volume 2.
+- "Broom handle (cardboard model version)" keeps the build within cardboard.
+- Forward references: Chapter 28 (pitch and showcase).
+- Build level: Any.
+- Estimated class time: three or four sessions across weeks 1–4.
+
+---
+
+## Chapter 28 · Show and Tell Like a Pro
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 28.1 · Chapter opener.** The empty hall in morning light; Ayanda practising her pitch to Chommie, card in hand; Naledi beside her encouraging; Lwazi and Tumi slipping in at the back.
+- **IMG 28.2 · Poster layout (diagram art).** A sample poster with labelled sections: title, problem, how it works (sense–decide–act drawing), testing chart, biggest Eish!, what's next, names.
+- **IMG 28.3 · Pitch structure (diagram art).** Seven steps as stepping stones from "Hello" to "Thank you".
+- **IMG 28.4 · Kasi conversation strip.** Four panels at the showcase as described in section 4: a full hall; Gogo in her best hat at Lwazi's table; Tumi waving ten fingers; Bra Sipho calling out "I say yes!".
+- **IMG 28.5 · The showcase.** Wide scene of the hall: tables with Goat Guard 3.0 on Gogo's gate, Reach Helper 2.0, the Kasi Can Crusher, Tumi's Snack Delivery Bot with vetkoek, Chommie leading a small group along a tape path; Bra Jabu's labelled bins; families everywhere.
+- **IMG 28.6 · Eish! flat batteries.** Chommie stopped with a dark screen in front of Lwazi's table; then Lwazi calmly holding up fresh AA batteries from a repair kit; the crowd cheering.
+- **IMG 28.7 · Ayanda's speech.** Ayanda at the front in her decorated wheelchair, card put away, speaking confidently; Naledi and Lwazi on either side; Tumi in front holding Chommie; a large, warm crowd.
+- **IMG 28.8 · Certificates and badges.** Gogo pinning beaded badges (red, white, three white, one blue) onto the crew's shirts; Mam' Zola holding certificates; Chommie with a big smile on its screen.
+- **IMG 28.9 · Part 9 badge.** Round passport badge: a trophy-shaped lightbulb with "YOUNG INVENTOR" and "PART 9" lettering, Glacier Teal accent.
+- **IMG 28.10 · Volume 2 teaser.** A parcel opened on the hall table: a small circuit board, a two-eyed distance sensor and a tiny speaker; a handwritten note; the crew leaning in; a speech bubble from inside Chommie: "Sharp sharp!" Heather Lavender accent (Volume 2 colour).
+
+## Notes for review
+- No Hawu! Fun Fact in this chapter on purpose: the bible allows it only for genuinely surprising facts, and this chapter is about the showcase.
+- "Sharp sharp" use in this chapter: Lwazi's line in section 1 (genuine "well done, agreed"), the Part 9 complete page, and the Volume 2 teaser (both planned in the bible). Chommie's first spoken word sets up Volume 2 ("Loves the word 'sharp'").
+- Gogo's beaded badge pattern matches her necklace in Chapter 11.
+- Certificate wording in the facilitator note follows ZARQ's rule: not a formal or NQF qualification unless stated.
+- Volume 2 teaser follows the bible: Chommie gains a proper controller, an obstacle sensor and a speaker in Volume 2.
+- Build level: Any.
+- Estimated class time: one session to prepare, plus the showcase event.

@@ -4,7 +4,7 @@
 
 ZARQ Young Inventors · Volume 1
 
-Review draft · 25 of 28 chapters compiled
+Review draft · 28 of 28 chapters · December 2026
 
 ---
 
@@ -35,6 +35,9 @@ Review draft · 25 of 28 chapters compiled
 23. Robot or AI? Hawu, Aren't They the Same?
 24. Build It Fair, Build It Kind
 25. Jobs of the Future and Your Place in Them
+26. Plan Your Big Invention
+27. Build, Test, Eish, Repeat
+28. Show and Tell Like a Pro
 
 ---
 
@@ -6397,6 +6400,882 @@ Colour in your **Part 8 badge** in your Inventor Passport. You're officially a f
 
 ---
 
+## Chapter 26 · Plan Your Big Invention
+
+> **Part 9 · The Young Inventor's Showcase**
+> Build level: [Any]
+> In this chapter you will:
+> - choose a problem for your big invention
+> - plan what you'll build, with must-haves and nice-to-haves
+> - make a timeline, a materials list and a team plan
+> - think ahead about what could go wrong
+
+---
+
+### 1. Four weeks
+
+Mam' Zola stuck a calendar on the WANTED wall and drew a big red circle around one Saturday.
+
+"Showcase day," she said. "Four weeks from today. Families, neighbours, Mr Dube, Bra Jabu, Gogo, everyone. Each of you will show a big invention. And as a team, you'll show one more thing."
+
+"What thing?" asked Naledi.
+
+Mam' Zola pointed at Chommie. "Chommie will be your tour guide. It will lead visitors from one invention to the next."
+
+The crew went very quiet.
+
+"Four weeks," said Ayanda. "That's not very long."
+
+"That's why," said Mam' Zola, "today, nobody builds. Today, we plan."
+
+This time, even Lwazi didn't groan.
+
+---
+
+### 2. Meet the big idea: a good plan
+
+Big projects can feel scary. A good plan breaks a big project into small, clear steps, so you always know what to do next.
+
+A project plan answers these questions:
+
+**1. What problem am I solving, and for whom?** (Chapters 16 and 20)
+
+**2. What will my invention do?** Split it into:
+- **Must-haves:** the few things it *must* do to solve the problem. Build these first.
+- **Nice-to-haves:** extra features you'll add *only if there's time*.
+
+**3. What do I need?** A **materials list**, with where you'll get each thing and what it costs. Try to reuse and recycle.
+
+**4. When will I do each part?** A **timeline**, week by week.
+
+**5. Who does what?** If you're in a team, decide **roles**. Everyone should have an important job.
+
+**6. What could go wrong?** A **risk list**, with a backup plan for each risk.
+
+> **Engineers' rule:** get a simple version working first, then make it better. A simple invention that works beats an amazing invention that isn't finished.
+
+### Choosing a problem
+If you're not sure which problem to choose, score each idea from 1 to 3:
+
+| Idea | Does it help a real person? | Can I build a model in 4 weeks? | Do I have the materials? | Am I excited about it? | Total |
+|---|---|---|---|---|---|
+| | | | | | |
+
+The idea with the highest total is often a good choice, but trust your heart too.
+
+---
+
+### 3. Real life: how real projects are planned
+
+- **Building projects** have detailed timelines. Bra Sipho's hall extension had a plan showing when the foundations, walls, roof and ramp would be done, and who would do each part.
+- **Space missions** are planned for years, with backup plans for almost everything that could go wrong.
+- **Event planners** for weddings, funerals and festivals make lists of tasks, people and deadlines, so nothing is forgotten on the big day.
+- **Software teams** often build the simplest working version first, test it with users, and then add features one by one.
+
+> **Hawu! Fun Fact**
+> Louis Braille went blind as a small child. When he was only about 15, he invented a system of raised dots that blind people could read with their fingertips. Today, Braille is used all over the world, including on many medicine boxes, lift buttons and bank notes.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. A planning meeting at the hall. Gogo Mabandla, Mr Dube and Bra Jabu sit with the crew around a table covered in lists.*
+
+**Mam' Zola:** The inventors have plans. But a showcase needs a community.
+
+*Panel 2. Gogo puts her handbag on the table.*
+
+**Gogo Mabandla:** I'll make vetkoek. Two hundred. Nobody comes to an event with no food.
+
+**Tumi:** Two hundred and one. One for me.
+
+*Panel 3. Mr Dube taps a list.*
+
+**Mr Dube:** I'll bring the cool drinks. And boxes, if anyone runs out of cardboard.
+
+**Bra Jabu:** And I'll set up recycling bins. Labelled. No litter at *this* event.
+
+*Panel 4. Naledi writes everything on a big chart titled SHOWCASE PLAN.*
+
+**Naledi:** Food, drinks, bins… Who's in charge of the chairs?
+
+*Everyone turns to look at Lwazi.*
+
+**Lwazi:** …Eish. Okay. Doctor Debug, Doctor of Chairs.
+
+---
+
+### 5. Let's try it: make your project plan
+
+### What you need
+- The project plan pages (below), or a large sheet of paper
+- Pencil, ruler, coloured pencils
+- Your blueprints and test logs from earlier chapters
+
+### Steps
+1. **Choose your problem.** Use the scoring table in section 2 if you need help.
+2. **Write your problem statement:** *"___ needs a way to ___ because ___."*
+3. **List must-haves and nice-to-haves.** Keep the must-haves short: three is plenty.
+4. **Sketch your design.** Update an old blueprint, or draw a new one.
+5. **Make your materials list.**
+6. **Make your timeline.** Fill in the four-week plan.
+7. **Write your risk list.** At least three risks and backups.
+8. **Check with a partner or adult.** Is it realistic? Is anything missing?
+
+### Project plan pages
+
+**My problem statement**
+> ___________ needs a way to ___________ because ___________.
+
+**Must-haves and nice-to-haves**
+| Must-haves (build first) | Nice-to-haves (only if there's time) |
+|---|---|
+| 1. | |
+| 2. | |
+| 3. | |
+
+**Materials list**
+| Material | How many | Where I'll get it | Cost |
+|---|---|---|---|
+| | | | |
+
+**Four-week timeline**
+| Week | What I'll do | Done? |
+|---|---|---|
+| 1 | Finish design; collect materials; build the main body | |
+| 2 | Build moving parts; first test | |
+| 3 | Test, Eish!, fix, test again; start my poster | |
+| 4 | Final fixes; practise my pitch; finish poster | |
+
+**Risk list**
+| What could go wrong? | How likely? (low/medium/high) | My backup plan |
+|---|---|---|
+| | | |
+
+> **Starter (Tumi's version)**
+> With a grown-up, make a **picture plan** for your invention: four boxes, one for each week. Draw what you'll do in each box. Tick each box when it's done.
+
+---
+
+### 6. Think about it
+
+1. Why should you build the must-haves first?
+2. What's the biggest risk in your plan? What's your backup?
+3. Why do you think Mam' Zola made the crew plan instead of build on the first day?
+4. Gogo, Mr Dube and Bra Jabu offered to help. Who in *your* community could help with your project?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi's first plan for his can crusher had this must-have list:
+
+1. Crushes cans
+2. Counts the cans
+3. Says "Thank you!" in three languages
+4. Has flashing lights
+5. Sorts steel and aluminium
+6. Has a screen that shows how much money the cans are worth
+7. Runs on solar power
+8. Folds up to fit in a backpack
+
+"Lwazi," said Ayanda gently, "that's eight must-haves. In four weeks."
+
+"They're all important!"
+
+"Which one does Bra Jabu actually need?"
+
+Lwazi thought about Bra Jabu's trolley, the long walk and the bags full of cans. "He needs more cans to fit in each bag. So… number one. Crushing."
+
+**What went wrong?** Lwazi tried to put everything into his must-have list. This is called **scope creep**: when a project keeps growing until it can't be finished.
+
+**How to fix it:**
+- Ask: **what does my user really need?** That's your must-have.
+- Move everything else to **nice-to-haves**.
+- Get the must-have **working first**. Then, if there's time, add one nice-to-have at a time.
+
+Lwazi's new must-haves:
+1. Crushes cans flat with one push
+2. Safe: no fingers can get caught
+3. Strong enough for 20 cans in a row
+
+Nice-to-haves: *counts the cans; says thank you (in one language first!).*
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The "what if" game.**
+In pairs, swap project plans. Your job is to find risks your partner missed.
+1. Read your partner's plan carefully.
+2. Ask at least **five** "what if…?" questions. For example:
+   - *What if the batteries are flat on showcase day?*
+   - *What if it's sunny and your light sensor gets confused?*
+   - *What if a small child touches it?*
+   - *What if you're sick in week 3?*
+   - *What if the glue doesn't dry in time?*
+3. Together, add the best risks to the plan, with a backup for each.
+4. Rate each risk: **how likely** (low, medium, high) and **how bad** (small, medium, big). Which risks should you deal with first?
+
+---
+
+### 9. Quick recap
+
+- A **project plan** breaks a big project into small steps.
+- Split features into **must-haves** (build first) and **nice-to-haves** (only if there's time).
+- Make a **materials list**, a **timeline**, **team roles** and a **risk list** with backups.
+- Watch out for **scope creep**. Start simple, then improve.
+- **Get a simple version working first.**
+- Big projects need a **community**. Ask for help.
+
+---
+
+### 10. Check your understanding
+
+**A. Must-have or nice-to-have?** (For a robot that helps carry water from a tap to a garden.)
+1. Carries a full 5-litre bottle without spilling
+2. Plays music while it works
+3. Doesn't tip over on the path
+4. Has a name painted on the side
+
+**B. True or false?**
+5. It's best to build every feature at once.
+6. A risk list helps you plan for things that might go wrong.
+7. Scope creep means a project keeps growing until it's hard to finish.
+
+**C. Think and explain.**
+8. Why is a simple invention that works better than an amazing invention that isn't finished?
+
+> **Teach it back**
+> Show someone at home your project plan. Explain your must-haves and one risk with its backup plan. Colour in your Chapter 26 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **project** | A planned piece of work with a goal. |
+| **must-have** | A feature your invention needs to solve the problem. |
+| **nice-to-have** | An extra feature to add only if there's time. |
+| **timeline** | A plan showing when each part of a project will be done. |
+| **risk** | Something that might go wrong. |
+| **scope creep** | When a project keeps growing until it's hard to finish. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+By the end of the session, five project plans were pinned to the wall under a big banner Naledi had painted: **MALUTI VIEW YOUNG INVENTORS' SHOWCASE.**
+
+- **Naledi:** *Goat Guard 3.0*, a real pressure-mat alarm for Gogo's garden gate, with a soft beep and a light ("for the chickens' nerves").
+- **Ayanda:** *Reach Helper 2.0*, a hydraulic arm with a turning base and a gripper, tested by her mother, her teacher and Mr Dube.
+- **Lwazi:** *Kasi Can Crusher*, a lever crusher model for Bra Jabu. Three must-haves. Only three.
+- **Tumi:** *Snack Delivery Bot*, a cardboard cart that carries vetkoek to visitors (pushed by Tumi, "because I'm the motor").
+- **The team:** *Chommie the Tour Guide*, following a tape path around the hall, stopping when someone is in front of it.
+
+Mam' Zola read them all, twice. "These are good plans," she said. "Now let's see how they survive real life."
+
+"What does that mean?" asked Tumi.
+
+Lwazi grinned. "It means," he said, "Eish is coming."
+
+---
+
+## Chapter 27 · Build, Test, Eish, Repeat
+
+> **Part 9 · The Young Inventor's Showcase**
+> Build level: [Any]
+> In this chapter you will:
+> - build your big invention step by step
+> - test it fairly and record what happens
+> - improve it in small, careful steps
+> - test it with real users and in real conditions before the big day
+
+---
+
+### 1. Week two
+
+By week two, the hall looked like a workshop. Cardboard everywhere. Syringes in cups of coloured water. Tape on the floor. Gogo's garden gate (borrowed, with permission) leaning against the wall.
+
+Naledi's pressure mat beeped. Ayanda's hydraulic arm creaked. Lwazi's can crusher went *crunch*. Tumi's Snack Delivery Bot carried a vetkoek in a perfectly straight line, then dropped it.
+
+"Eish!" said Tumi, catching it. "Five-second rule!"
+
+Chommie rolled along the tape path around the hall, wiggle right, wiggle left, stopping whenever someone walked in front of it.
+
+Mam' Zola walked from table to table with her hands behind her back, asking the same question every time:
+
+"What did you change? And why?"
+
+---
+
+### 2. Meet the big idea: iterate
+
+Inventors almost never get it right the first time. They **iterate**: build a version, test it, learn from it, improve it, and test again. Each round is called an **iteration**. That's the **Eish Loop** you've been using all year:
+
+> **Predict → Build → Test → Eish! → Fix → Explain** → and round again.
+
+### Fair tests
+When you test, make it a **fair test**:
+- **Change only one thing at a time.** If you change the wheels *and* the weight *and* the surface, you won't know which change made the difference.
+- **Keep everything else the same.**
+- **Test more than once.** Do it three times and look at all the results. One lucky result can fool you.
+- **Measure** if you can: time, distance, how many cans, how many times it worked.
+
+### Test with real users, in real conditions
+Your invention has to work:
+- for the **real people** who'll use it, not just for you
+- in the **real place** where it'll be used
+- at the **real time** it'll be used
+
+### The testing log
+Keep a **testing log**. For every test, write:
+
+| Date | What I tested | What I predicted | What happened | What I changed | Why I changed it |
+|---|---|---|---|---|---|
+
+The last column, **why**, is the most important. It shows your thinking.
+
+---
+
+### 3. Real life: testing, testing, testing
+
+- **Cars** are crash-tested with test dummies, driven in deserts and snow, and tested for years before they're sold.
+- **Medicines** go through many rounds of careful tests before doctors can use them.
+- **Phones** are dropped, bent, heated and frozen in test labs to see how tough they are.
+- **Robots** are tested in simulators first, then in safe test areas, then slowly in the real world, with people watching closely.
+- **Bridges** are designed to hold far more weight than they will ever need to carry, and checked regularly.
+
+> **Hawu! Fun Fact**
+> One inventor built 5,127 prototypes of a new kind of vacuum cleaner over about five years before he got it right. Almost every one of them failed in some small way, and every failure taught him something.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. The hall, week three. Bra Jabu tests Lwazi's can crusher. He puts in a can and pushes the lever.*
+
+**Lwazi:** Well? Well?
+
+**Bra Jabu:** It crushes. But the handle is too short. I have to push very hard. After fifty cans, my arm will fall off.
+
+*Panel 2. Lwazi's face falls. Then he thinks.*
+
+**Lwazi:** A longer handle… is a longer lever. Less push needed!
+
+**Bra Jabu:** You tell me. You're the doctor.
+
+*Panel 3. Lwazi tapes a long piece of broom handle (cardboard model version) onto the lever. Bra Jabu tries again.*
+
+**Bra Jabu:** Hawu! Like butter.
+
+*Panel 4. Lwazi writes in his testing log.*
+
+**Lwazi** *(writing)*: "Changed: longer handle. Why: Bra Jabu's arm."
+
+**Naledi** *(reading over his shoulder)*: That's the best 'why' I've ever seen.
+
+---
+
+### 5. Let's try it: build and iterate
+
+### What you need
+- Your project plan from Chapter 26
+- Your materials
+- A testing log (copy the table from section 2, or use the pages at the back of the book)
+- A stopwatch or phone timer, a ruler or tape measure
+- Real users to test with (family, friends, neighbours)
+
+> [Adult needed] for cutting, real circuits and anything with batteries, as in earlier chapters.
+
+### Steps
+
+**Week 1: build the basic version**
+1. Build the **must-haves** only. No decorations yet.
+2. **Test the very first version** as soon as it does *anything*. Don't wait until it's perfect.
+3. Write your first test in your testing log.
+
+**Week 2: fair tests and fixes**
+4. Choose **one** problem to fix. Change **one** thing. Test **three** times. Record.
+5. Repeat for the next problem.
+
+**Week 3: test with real users, in real conditions**
+6. Ask at least **two** real users to try your invention. Watch quietly. Don't explain too much: see if they can work it out.
+7. Ask them: *What was easy? What was hard? What would you change?*
+8. Test in the **real place** (the hall, on the showcase day layout) at the **same time of day** as the showcase.
+9. Fix the most important problem they found.
+
+**Week 4: finish**
+10. Only now: add a nice-to-have if there's time, and decorate.
+11. Do a **final full test**, exactly as it will be on showcase day.
+12. Pack a **repair kit**: spare batteries, tape, glue, spare wheels, scissors (with an adult).
+
+> **Starter (Tumi's version)**
+> Test your invention with three different people. Draw a happy face, a "so-so" face or a sad face for each test. Then change one thing and test again. Did you get more happy faces?
+
+---
+
+### 6. Think about it
+
+1. What was the most important change you made? Why did you make it?
+2. What did your real users find that you didn't expect?
+3. Why is it important to change only one thing at a time?
+4. How many iterations did your invention go through? How did it get better each time?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** two days before the showcase, the crew held a **dress rehearsal**: everything set up, exactly like the real day.
+
+Chommie set off on its tour. Wiggle right, wiggle left, along the tape, past Naledi's table, past Ayanda's table…
+
+Then it reached the big windows on the west side of the hall. The afternoon sun was pouring in, bright and golden. Chommie wiggled. Then it wiggled more. Then it turned in a circle and drove off the path, straight towards Tumi's vetkoek.
+
+"Not the vetkoek!" shouted Tumi, throwing himself in front of it.
+
+Chommie's distance sensor noticed him. It stopped. Tumi lay on the floor, protecting the vetkoek with his whole body.
+
+**What went wrong?** The crew had tested Chommie every week, but always in the **morning**, when the west windows were in shade. In the afternoon, the bright sunlight on the floor made the light sensor think the dark tape was bright. Chommie couldn't see the line.
+
+"Chapter 5," said Ayanda quietly. "Test your sensor in real conditions."
+
+"Morning, afternoon, sun, cloud," said Naledi.
+
+**How they fixed it:**
+1. They checked: what time is the showcase? **2 o'clock.** Afternoon sun. So they tested at 2 o'clock.
+2. They **recalibrated** the sensor in the program, changing the number that tells Chommie the difference between "dark" and "bright", using readings taken in the afternoon light.
+3. They used **wider, darker tape** near the windows.
+4. And as a backup, Mr Dube lent them some old curtains for the west windows.
+
+Chommie went round the whole path five times in a row, at 2 o'clock, in full sun.
+
+"Doctor Debug," said Lwazi, "prescribes testing at the real time."
+
+**Another common mistake:** "It worked once, so it's finished." One success can be luck. Test several times, in real conditions, with real users.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Design your own fair test.**
+Choose one question about your invention, for example:
+- *Do bigger wheels make my cart faster on gravel?*
+- *Does a longer handle make my crusher easier to push?*
+- *Does darker tape help my robot follow the line in sunlight?*
+
+1. Write your question.
+2. Decide:
+   - **What I'll change** (only one thing): ___
+   - **What I'll keep the same:** ___
+   - **What I'll measure:** ___
+3. **Predict** the result.
+4. Test each version **three times** and record the results in a table.
+5. Work out the **average** (add the three results and divide by 3).
+6. Draw a bar chart.
+7. Write a **conclusion:** was your prediction right? What will you do next?
+
+---
+
+### 9. Quick recap
+
+- Inventors **iterate**: build, test, learn, improve, and repeat.
+- Make it a **fair test**: change **one thing**, keep everything else the same, and test **more than once**.
+- Keep a **testing log**, especially the **why**.
+- Test with **real users**, in the **real place**, at the **real time**.
+- Do a **dress rehearsal** and pack a **repair kit**.
+- One success can be luck. **Test again.**
+
+---
+
+### 10. Check your understanding
+
+**A. Fair test or not fair?**
+1. Ayanda changes the size of the syringe *and* the length of the arm, then tests once.
+2. Lwazi changes only the handle length and tests three times with the same cans.
+3. Naledi tests her alarm once in the morning and decides it works all day.
+
+**B. True or false?**
+4. An iteration is one round of build, test and improve.
+5. Testing with real users is a waste of time if the invention works for you.
+6. The "why" column in a testing log shows your thinking.
+
+**C. Think and explain.**
+7. Why did Chommie work in the morning but not in the afternoon? How did the crew fix it?
+
+> **Teach it back**
+> Show someone at home your testing log. Explain one change you made and why. Colour in your Chapter 27 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **iterate** | To repeat a cycle of building, testing and improving. |
+| **iteration** | One round of that cycle. |
+| **fair test** | A test where you change only one thing and keep everything else the same. |
+| **average** | A middle value: add the results and divide by how many there are. |
+| **calibrate** | To adjust and test until a machine works exactly right. |
+| **dress rehearsal** | A full practice, set up exactly like the real event. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+The night before the showcase, the crew stayed late to set up. Tables in a circle. Posters half-finished. Chommie's tape path gleaming on the floor. Gogo's gate, with Naledi's pressure mat, standing in the corner like a sculpture.
+
+Mam' Zola stood in the middle of the hall and looked around.
+
+"Every invention here broke at least three times," she said.
+
+"Mine broke eleven times," said Lwazi proudly.
+
+"And every one is better because of it."
+
+Ayanda was sitting quietly at her table, looking at a blank piece of paper.
+
+"What's that?" asked Naledi.
+
+"My pitch," said Ayanda. "Mam' Zola asked me to introduce the whole showcase. To everyone." She swallowed. "I've never spoken in front of so many people."
+
+Naledi sat down next to her. "Then tomorrow, we practise. Together."
+
+"Like a dress rehearsal," said Ayanda, and almost smiled.
+
+---
+
+## Chapter 28 · Show and Tell Like a Pro
+
+> **Part 9 · The Young Inventor's Showcase**
+> Build level: [Any]
+> In this chapter you will:
+> - make a clear, eye-catching showcase poster
+> - write and practise a 1-minute pitch
+> - answer questions with confidence, even when you don't know the answer
+> - celebrate everything you've learnt this year
+
+---
+
+### 1. The practice
+
+The morning of the showcase, Ayanda and Naledi sat in the empty hall. Ayanda held her pitch on a card. Her hands were shaking a little.
+
+"I've written it," she said. "But when I say it out loud, my voice goes small."
+
+"Then say it to Chommie first," said Naledi. "Chommie never laughs."
+
+Ayanda turned to Chommie. She took a breath.
+
+"Good afternoon, Maluti View. My name is Ayanda Nkosi…"
+
+Her voice was small. But she kept going. By the end, it was a little bigger.
+
+"Again," said Naledi.
+
+Ayanda said it again. And again. The fourth time, Lwazi and Tumi came in and sat at the back to listen. The fifth time, Mam' Zola was there too.
+
+When Ayanda finished, Tumi clapped so loudly that Chommie's screen flickered.
+
+"Sharp sharp," said Lwazi, and he meant it.
+
+---
+
+### 2. Meet the big idea: share your work clearly
+
+An invention can only help people if they understand it. Engineers, scientists and inventors all need to **communicate**: to explain their ideas clearly so others can use them, support them or improve them.
+
+At a showcase, you share your work in two ways: a **poster** and a **pitch**.
+
+### A great showcase poster
+- **A big, clear title**: the name of your invention, readable from 2 metres away.
+- **The problem:** one or two sentences. Who needs this and why?
+- **How it works:** a labelled drawing or photo, with **sense, decide, act**.
+- **What we tested:** one small table or chart from your testing log.
+- **Our biggest Eish!:** one thing that went wrong, and how you fixed it.
+- **What's next:** one improvement you'd make with more time.
+- **Your name** and your team.
+
+Keep words short. Use pictures, arrows and colour. Leave empty space, so it's easy to read.
+
+### A great 1-minute pitch
+Use this structure:
+1. **Hello:** "Good afternoon. My name is ___."
+2. **The problem:** "___ needs a way to ___ because ___."
+3. **Our invention:** "So we built ___."
+4. **How it works:** "It senses ___, decides ___ and acts by ___." (Show it!)
+5. **What we learnt:** "Our biggest Eish! was ___. We fixed it by ___."
+6. **What's next:** "Next, we want to ___."
+7. **Thank you:** "Thank you. Any questions?"
+
+### Speaking tips
+- **Practise out loud** at least five times. To a mirror, a pet, a friend or a robot!
+- **Speak slowly.** Nervous people speak fast. Pause after each part.
+- **Look at your audience**, not just your card.
+- **Show, don't just tell.** Point to your invention, or make it work.
+- **Smile.** You've worked hard. Be proud.
+- **Nervous is normal.** Even experienced speakers feel nervous. Take a deep breath before you start.
+
+### Answering questions
+- **Listen** to the whole question.
+- It's okay to say: **"That's a good question. I don't know yet, but I'd like to find out."** That's what real engineers say.
+- If you don't understand, ask: **"Could you say that again, please?"**
+
+---
+
+### 3. Real life: people who share ideas
+
+- **Scientists** share discoveries at conferences, with posters and talks, so others can check and build on their work.
+- **Inventors** pitch their ideas to people who might help fund or build them.
+- **Engineers** explain their designs to clients, users and their teams. A great design that nobody understands is hard to build.
+- **Community leaders** present plans at meetings so everyone can give their views.
+- **Learners all over the world** take part in science fairs, robotics competitions and innovation challenges, sharing what they've built.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Showcase day. The hall is full. Families, neighbours, Bra Sipho, Sis Thando, Sis Lerato, Aunt Mpho, Mam' Nomsa. Gogo Mabandla, in her best hat, stands at Lwazi's table.*
+
+**Gogo Mabandla:** So, Doctor Debug. Tell me about this crusher.
+
+*Panel 2. Lwazi stands tall and points to his poster.*
+
+**Lwazi:** Bra Jabu needs to fit more cans in each bag, because the walk to the buy-back centre is far. So I built a lever crusher. A longer handle means less push.
+
+*Panel 3. Gogo narrows her eyes.*
+
+**Gogo Mabandla:** And if a child puts their fingers in?
+
+**Lwazi:** There's a guard here. Fingers can't reach. We tested it with Tumi's fingers. *(Tumi waves from the next table, all ten fingers.)*
+
+*Panel 4. Gogo smiles slowly.*
+
+**Gogo Mabandla:** And what's next?
+
+**Lwazi:** A real one, made of metal. With Bra Sipho's help. If he says yes.
+
+**Bra Sipho** *(from across the room)*: I say yes!
+
+---
+
+### 5. Let's try it: poster and pitch
+
+### Part A: Make your poster
+**What you need:** a large sheet of card (A2 or bigger), coloured pencils or markers, glue, photos or drawings of your invention, your testing log.
+
+1. **Plan the layout** in pencil first. Leave space for each section from section 2.
+2. Write your **title** big and clear.
+3. Add each section with short sentences, drawings and arrows.
+4. Add **one** chart or table from your testing log.
+5. **Check:** can someone read your title from 2 metres away? Can they understand your invention in 30 seconds?
+
+### Part B: Write your pitch
+1. Use the 7-part structure in section 2.
+2. Write it on a small card, in short notes, not full sentences.
+3. Time it. Aim for **about 1 minute**.
+
+### Part C: Practise
+1. Practise **five times** out loud.
+2. Practise once to a partner. They give you **two stars and a wish**: two things you did well and one thing to improve.
+3. Practise answering three questions your partner asks.
+
+### Part D: The showcase
+1. Set up your invention, poster and repair kit.
+2. Welcome visitors. Pitch to anyone who stops.
+3. Let visitors try your invention if it's safe.
+4. Collect **feedback** on sticky notes: *What did you like? What would you improve?*
+
+> **Starter (Tumi's version)**
+> Learn a **3-sentence pitch**:
+> 1. "This is my ___."
+> 2. "It helps ___ by ___."
+> 3. "My favourite part is ___."
+> Practise it with a grown-up, then say it to a visitor at the showcase.
+
+### Feedback card
+| What did you like? | What would you improve? | Your name (optional) |
+|---|---|---|
+| | | |
+
+---
+
+### 6. Think about it
+
+1. What part of your pitch felt strongest? What part felt hardest?
+2. What was the most surprising question a visitor asked you?
+3. What feedback will you use to improve your invention?
+4. Look back at Chapter 1. What did you think a robot was then? What do you know now?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** halfway through the showcase, Chommie was leading Mam' Nomsa and three little children along the tour path. It stopped at Naledi's table. It stopped at Ayanda's table. Then, right in front of Lwazi's table, with everyone watching, it stopped… and didn't start again.
+
+Its screen went dark.
+
+The hall went quiet. Everyone looked at Lwazi.
+
+Lwazi's heart was pounding. Then he remembered: *stay calm. What changed?*
+
+"Ladies and gentlemen," he said, loudly and slowly. "You are about to see real debugging."
+
+He picked up Chommie. He checked the screen: dark. He checked the wheels: fine. He opened the battery holder.
+
+"Batteries," he said. "Chommie has been working all afternoon. Its lunchbox is empty."
+
+He took four fresh AA batteries from the repair kit, clicked them in, switched Chommie on and put it back on the line. The screen lit up. Two dot eyes. A smile.
+
+Chommie rolled on.
+
+The whole hall cheered louder than for anything else all day.
+
+**What went wrong?** Chommie's batteries ran flat. Running all afternoon used more energy than one set of batteries could give.
+
+**What went right:**
+- The crew had a **repair kit** with spare batteries (Chapter 27).
+- Lwazi **stayed calm** and **checked simple things first** (Chapter 15).
+- He **explained** what he was doing, so the audience understood.
+
+**Lesson:** things go wrong, even on the big day. That's not a failure. How you handle it is what people remember.
+
+Mam' Nomsa patted Lwazi's shoulder. "That," she said, "was the best part of the whole show."
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The question bank.**
+1. Write down **ten questions** a visitor might ask about your invention. Include some hard ones:
+   - *How much would a real one cost?*
+   - *What happens if it breaks?*
+   - *Who else could use it?*
+   - *Is it safe for children?*
+   - *Why didn't you just buy one?*
+2. Write a short answer to each.
+3. For any question you can't answer, write: *"I don't know yet. To find out, I would ___."*
+4. Practise with a partner who asks the questions in a random order.
+5. **Reflect:** which question would you most like to be asked? Why?
+
+---
+
+### 9. Quick recap
+
+- Inventions only help people if they're **communicated clearly**.
+- A good **poster** has: title, problem, how it works, testing, biggest Eish!, what's next.
+- A good **1-minute pitch** has: hello, problem, invention, how it works, what we learnt, what's next, thank you.
+- **Practise out loud**, speak **slowly**, **show** your invention and **smile**.
+- It's okay to say: **"I don't know yet, but I'd like to find out."**
+- When things go wrong in front of people: **stay calm, check simple things, explain what you're doing.**
+
+---
+
+### 10. Check your understanding
+
+**A. Put the pitch in order.**
+1. What we learnt · Hello · Thank you · The problem · How it works · Our invention · What's next
+
+**B. True or false?**
+2. A good poster has as many words as possible.
+3. It's okay to say "I don't know yet" when you don't know the answer.
+4. Feeling nervous means you're not ready.
+
+**C. Think and explain.**
+5. When Chommie stopped during the showcase, what did Lwazi do well?
+
+> **Teach it back**
+> Give your 1-minute pitch to someone at home. Ask them for two stars and a wish. Then colour in your **final** stamp, the Chapter 28 stamp, in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **communicate** | To share ideas and information clearly. |
+| **pitch** | A short talk that explains your idea or invention. |
+| **poster** | A large sheet with words and pictures that explains your work at a glance. |
+| **audience** | The people watching and listening. |
+| **feedback** | Comments that help you improve your work. |
+| **showcase** | An event where people show what they've made. |
+| **confidence** | Believing in yourself, even when you feel nervous. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+At four o'clock, Mam' Zola asked everyone to gather in the middle of the hall. Ayanda wheeled forward to the front, holding her card. Naledi stood on one side of her, Lwazi on the other. Tumi stood in front, holding Chommie.
+
+Ayanda looked at the crowd: Gogo in her best hat, Mr Dube with his cool drinks, Bra Jabu by his labelled bins, Bra Sipho, Sis Thando, Sis Lerato, Aunt Mpho, Mam' Nomsa, and dozens of families she'd never met.
+
+Her voice started small.
+
+"Good afternoon, Maluti View. My name is Ayanda Nkosi. This year, we learnt that a robot senses, decides and acts. But we also learnt something more important." She looked down at her card, then put it away. "We learnt that the best inventions start by *listening*. To Gogo. To Bra Jabu. To Mr Dube. To each other."
+
+Her voice wasn't small any more.
+
+"We made a lot of mistakes. Lwazi made the most." Everyone laughed, Lwazi loudest of all. "But every mistake taught us something. So if you ever think you're not clever enough to build things… you're wrong. You're just not finished *yet*."
+
+The applause went on for a long time.
+
+Afterwards, Mam' Zola handed each of them a certificate. Gogo Mabandla pinned a beaded badge on each of their shirts: red, white, three white, one blue.
+
+"For my inventors," she said.
+
+Chommie's screen showed two dot eyes and the biggest smile it could make.
+
+---
+
+### Sharp sharp! Part 9 complete
+
+You've finished **Part 9: The Young Inventor's Showcase**, and the whole of **Volume 1**. You can now:
+- plan a big invention with must-haves, a timeline and a risk list
+- build, test fairly, and improve your invention through many iterations
+- make a clear poster and give a confident 1-minute pitch
+- stay calm and debug, even in front of an audience
+
+Colour in your **Part 9 badge**, then turn to the back of your Inventor Passport and fill in your **certificate**. You are officially a **Young Inventor**.
+
+---
+
+### Sharp sharp! See you in Volume 2
+
+A week after the showcase, a parcel arrived at the hall. It was addressed to:
+
+> **The Maluti View Young Inventors**
+> *c/o Chommie*
+
+Inside were three things: a small black circuit board with lots of tiny pins, a sensor with two round eyes that could see much further than before, and a tiny speaker.
+
+There was also a note, in Mam' Zola's handwriting:
+
+> *Chommie has learnt to sense, decide and act.*
+> *Now it's time for Chommie to grow up.*
+> *Ready to build smarter?*
+
+Lwazi held up the speaker. "Does this mean Chommie can *talk*?"
+
+Tumi pressed his face against Chommie's screen. "Chommie, can you hear me?"
+
+For a moment, nothing happened.
+
+Then, from somewhere deep inside the box, a tiny voice crackled:
+
+**"Sharp sharp!"**
+
+> **Coming next: Volume 2 · *Sharp Sharp, Robot!***
+> *Cardboard, code and curiosity: your crew's guide to building smart machines.*
+
+---
+
 ## Answer key
 
 ### Chapter 1 · Yoh! What Even Is a Robot?
@@ -6740,3 +7619,38 @@ Only "moving + dark" switches the light on. For the extra challenge, the control
 8. It means you can't do it well right now, but you can learn and improve. "Yet" reminds you that your abilities can grow. (Any similar answer.)
 
 **Facilitators:** if possible, invite real local visitors who work with technology in different ways, and include women and people from the community. Check current local details (college courses, bursaries, learnerships) before sharing them, as these change every year.
+
+### Chapter 26 · Plan Your Big Invention
+
+1. Must-have.
+2. Nice-to-have.
+3. Must-have.
+4. Nice-to-have.
+5. False. Build the must-haves first, then add features one at a time.
+6. True.
+7. True.
+8. A working invention can actually help someone and be shown and tested. An unfinished one can't help anyone yet. (Any similar answer.)
+
+**Project planning (for facilitators):** check that each learner's must-haves are realistic for four weeks with the materials available. Encourage at least one test with a real user before the showcase. For group projects, check that every member has a meaningful role.
+
+### Chapter 27 · Build, Test, Eish, Repeat
+
+1. Not fair. Two things changed and it was tested only once.
+2. Fair.
+3. Not fair (or not complete). She needs to test at different times and more than once.
+4. True.
+5. False. Real users find problems you might not notice.
+6. True.
+7. In the afternoon, bright sunlight from the west windows made the light sensor think the dark tape was bright. They tested at the real showcase time, recalibrated the sensor, used wider, darker tape and added curtains as a backup. (Any similar answer that mentions real conditions.)
+
+**Facilitators:** set aside at least one session for user testing and a dress rehearsal at the real venue and time of day. Encourage learners to celebrate their failures: count them!
+
+### Chapter 28 · Show and Tell Like a Pro
+
+1. Hello → The problem → Our invention → How it works → What we learnt → What's next → Thank you.
+2. False. Short words, pictures and empty space make a poster easier to read.
+3. True.
+4. False. Nervous is normal; practice helps.
+5. He stayed calm, checked simple things first, used the repair kit, and explained what he was doing to the audience. (Any two.)
+
+**Showcase (for facilitators):** invite families and community members, and make sure every learner presents at least once. Collect feedback cards so learners can see their impact. Celebrate learning and effort, not just finished products. Certificates should state that the learner completed the ZARQ Young Inventors Volume 1 programme; they are not a formal qualification unless stated.

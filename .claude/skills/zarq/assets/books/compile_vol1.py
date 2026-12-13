@@ -44,7 +44,7 @@ manuscript = [
     "# Eish, My First Robot!",
     "*Build it. Code it. Fix it. A robotics adventure for young South African inventors*",
     "ZARQ Young Inventors · Volume 1",
-    f"Review draft · {n} of 28 chapters compiled",
+    f"Review draft · {n} of 28 chapters · December 2026",
     "---",
     "## Contents",
     "\n".join(toc),
