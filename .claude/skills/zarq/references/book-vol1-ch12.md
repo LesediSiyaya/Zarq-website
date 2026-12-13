@@ -276,7 +276,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 12.8 · Ending.** Chommie stopped at the curve of the black tape line, sensor over the bright floor; Tumi cheering; Ayanda and Naledi thinking.
 
 ## Notes for review
-- Fact checks before print: average resting heart rate 60–100 beats per minute gives roughly 86,000–144,000 beats a day, so "about 100,000" is a fair figure for children's text (children's resting rates are a little higher).
+- Fact-checked December 2026 (all confirmed): average resting heart rate 60–100 beats per minute gives roughly 86,000–144,000 beats a day, so "about 100,000" is a fair figure for children's text (children's resting rates are a little higher).
+- Sources: general reference (60–100 beats per minute × 1,440 minutes ≈ 86,000–144,000 a day)
 - Simulator kept generic and kit-neutral ("a free block-coding website or app your club uses"). Options for the facilitator's guide: Scratch, MakeCode simulators, Code.org.
 - Naledi's "repeat until" is flagged as Volume 2 content.
 - Forward references: Chapter 13 (conditions), Chapter 14 (sense-decide-act loop).

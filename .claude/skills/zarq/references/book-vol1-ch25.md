@@ -321,7 +321,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 25.8 · Part 8 badge.** Round passport badge: a small rocket, a lightbulb and a robot head, with "FUTURE THINKER" and "PART 8" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Apple's App Store opened in July 2008 and Google's Android Market later in 2008. South African pathways: TVET colleges (NC(V) and NATED programmes), universities and universities of technology, learnerships and apprenticeships (SETA-linked), Mathematics vs Mathematical Literacy for engineering entry. Subjects named (IT, CAT, EGD, Technology) are CAPS subjects, offered where schools have them.
+- Fact-checked December 2026 (all confirmed): Apple's App Store opened in July 2008 and Google's Android Market later in 2008. South African pathways: TVET colleges (NC(V) and NATED programmes), universities and universities of technology, learnerships and apprenticeships (SETA-linked), Mathematics vs Mathematical Literacy for engineering entry. Subjects named (IT, CAT, EGD, Technology) are CAPS subjects, offered where schools have them.
+- Sources: https://www.macrumors.com/2018/07/10/happy-10th-anniversary-app-store
 - No specific bursary, college or company is named, to avoid out-of-date information. The facilitator's guide can list current local options.
 - New supporting character: **Sis Lerato**, solar installer. Add to the bible if approved.
 - Gender and background stereotypes are challenged gently.

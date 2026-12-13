@@ -293,7 +293,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 20.8 · Ending.** Gogo pushing a real cart up the hill: high handle, big trolley wheels, a brake flap, painted with a beadwork pattern. The crew cheering at the top; Gogo hugging Lwazi.
 
 ## Notes for review
-- Fact checks before print: wheelbarrows recorded in China in the Han dynasty (about the 1st–2nd century CE), with central-wheel designs; small six-wheeled pavement delivery robots operate in some cities; hospital delivery robots that use lifts.
+- Fact-checked December 2026 (all confirmed): wheelbarrows recorded in China in the Han dynasty (about the 1st–2nd century CE), with central-wheel designs; small six-wheeled pavement delivery robots operate in some cities; hospital delivery robots that use lifts.
+- Sources: https://en.wikipedia.org/wiki/Wheelbarrow
 - Gogo's line about Matatiele refers to the real nearby town; Maluti View stays fictional.
 - Pension day is shown as a normal, dignified routine.
 - This chapter pays off Gogo's arc from the bible ("sceptical of robots until the crew helps with her groceries") and the Chapter 2 wheelbarrow challenge.

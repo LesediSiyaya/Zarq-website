@@ -296,7 +296,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 8.9 · Part 3 badge.** Round passport badge: a small robot outline with a sensor, a chip, a wheel and a battery labelled around it, with "ROBOT BUILDER" and "PART 3" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Opportunity rover (landed January 2004, planned 90-sol mission, last contact June 2018 after a planet-wide dust storm, mission declared over February 2019); button battery swallowing danger; red/yellow/green LED forward voltage of about 2 V, so 3 V with about 100 Ω gives roughly 10 mA, a safe current; kitchen foil conducts; short-circuiting AA batteries can cause heating.
+- Fact-checked December 2026 (all confirmed): Opportunity rover (landed January 2004, planned 90-sol mission, last contact June 2018 after a planet-wide dust storm, mission declared over February 2019); button battery swallowing danger; red/yellow/green LED forward voltage of about 2 V, so 3 V with about 100 Ω gives roughly 10 mA, a safe current; kitchen foil conducts; short-circuiting AA batteries can cause heating.
+- Sources: https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/
 - Safety: no button or coin cells anywhere in the book, AA only, adult present throughout, no mains. "Load shedding" is used as a familiar South African experience without blame or politics.
 - Chommie's battery holder takes 4 × AA in the story (motors need more than the LED circuit); no kit named.
 - Forward references: Part 4 (Chapter 9 onwards: instructions and sequences), Chapter 18 (brushbot, which also uses AA power), Chapter 22 (alarms).

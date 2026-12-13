@@ -292,7 +292,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 13.8 · Ending.** Chommie at the end of the tape line pushing against Ayanda's toolbox; the crew groaning "Eish"; Gogo at the door.
 
 ## Notes for review
-- Fact checks before print: first traffic signal installed 10 December 1868 outside the Houses of Parliament in London, gas-lit, manually operated by a policeman; it exploded in January 1869 (about a month later), injuring the operator. Text says "a few weeks later" and avoids injury details.
+- Fact-checked December 2026: first traffic signal installed outside the Houses of Parliament, London, on 9 December 1868 (some sources say 10 December); gas-lit and worked by a policeman; it exploded on 2 January 1869. Text says "a few weeks later" and leaves out injury details. Confirmed.
+- Sources: https://en.wikipedia.org/wiki/History_of_traffic_lights
 - Road safety: the kasi scene models waiting for the green signal; the taxi stays in its lane.
 - "Else if" appears only in the traffic light game; keep it informal at this level.
 - Part B describes real single-sensor edge-following.

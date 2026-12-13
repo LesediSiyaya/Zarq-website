@@ -279,7 +279,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 4.9 · Part 2 badge.** Round passport badge: a magnifying glass over a small robot, with "ROBOT SPOTTER" and "PART 2" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: "3 Ds" (dull, dirty, dangerous) is a widely used robotics phrase, so it's presented as "engineers have a saying" with no origin claim. Sewer-inspection crawler robots and remote-controlled bomb-disposal robots are well-established uses. Titanic: Jason Jr. explored the wreck in July 1986, tethered to the submersible Alvin and controlled by a pilot inside it; wreck depth about 3,800–4,000 m, written as "about 4 kilometres" (Woods Hole Oceanographic Institution).
+- Fact-checked December 2026 (all confirmed): "3 Ds" (dull, dirty, dangerous) is a widely used robotics phrase, so it's presented as "engineers have a saying" with no origin claim. Sewer-inspection crawler robots and remote-controlled bomb-disposal robots are well-established uses. Titanic: Jason Jr. explored the wreck in July 1986, tethered to the submersible Alvin and controlled by a pilot inside it; wreck depth about 3,800–4,000 m, written as "about 4 kilometres" (Woods Hole Oceanographic Institution).
+- Sources: https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1986-return-to-the-rms-titanic/
 - New supporting character: **Mr Dube**, spaza shop owner. Add to the bible if approved.
 - Forward references: Chapter 25 (jobs of the future), Chapter 5 (sensors).
 - Fairness and jobs are touched on lightly here; Chapter 24 covers them fully.

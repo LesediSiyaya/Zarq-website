@@ -321,7 +321,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 19.9 · Part 6 badge.** Round passport badge: a small robot with a laptop and a cardboard box, with "ROBOT MAKER" and "PART 6" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Ingenuity Mars helicopter (first flight 19 April 2021; planned up to five test flights; completed 72 flights before its mission ended in January 2024; flew autonomously because of the signal delay).
+- Fact-checked December 2026 (all confirmed): Ingenuity Mars helicopter (first flight 19 April 2021; planned up to five test flights; completed 72 flights before its mission ended in January 2024; flew autonomously because of the signal delay).
+- Sources: https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/
 - Kit-neutral: no kit or coding tool named. The facilitator's guide can map the missions to the club's chosen kit and to free simulators.
 - "Upload" and "download" are both used by different tools; both are explained.
 - New supporting character: **Sis Thando**, Lwazi's cousin, electrical engineering student. Sets up Chapter 25 (jobs of the future). Add to the bible if approved. No real college named.

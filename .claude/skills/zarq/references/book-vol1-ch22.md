@@ -317,7 +317,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 22.9 · Part 7 badge.** Round passport badge: a heart, a shopping cart wheel and a small alarm bell, with "PROBLEM-SOLVER" and "PART 7" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: photoelectric smoke alarms use light scattering in a dark chamber (ionisation alarms work differently, hence "many smoke alarms"); flashing and vibrating alerting devices for Deaf and hard-of-hearing people (doorbells, pillow shakers); river-level early-warning sensors.
+- Fact-checked December 2026 (all confirmed): photoelectric smoke alarms use light scattering in a dark chamber (ionisation alarms work differently, hence "many smoke alarms"); flashing and vibrating alerting devices for Deaf and hard-of-hearing people (doorbells, pillow shakers); river-level early-warning sensors.
+- Sources: https://webarchive.library.unt.edu/eot2008/20090508081916/http:/epa.gov/radiation/sources/smoke_photo.html
 - Safety: pressure-mat circuit uses 2 × AA, an active 3 V buzzer, an LED with a resistor, flat taped wires; adult present. Smoke-alarm testing at home with an adult.
 - Inclusion: Mr Dube's hearing aid is shown naturally; Deaf and hard-of-hearing users are designed for, not pitied. Use "Deaf" (capital D) for the Deaf community.
 - New minor character: **Mam' Nomsa**, customer (one scene).

@@ -317,7 +317,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 15.8 · Part 5 badge.** Round passport badge: a magnifying glass over a tiny bug next to a loop arrow and an if-diamond, with "DEBUGGER" and "PART 5" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: the 1947 moth found in the Harvard Mark II computer and taped into the logbook with the note "First actual case of bug being found" (the logbook is held by the Smithsonian); the word "bug" for technical faults is older (used in the 1800s, including by Edison). Text says this so it doesn't claim the moth invented the word.
+- Fact-checked December 2026 (all confirmed): the 1947 moth found in the Harvard Mark II computer and taped into the logbook with the note "First actual case of bug being found" (the logbook is held by the Smithsonian); the word "bug" for technical faults is older (used in the 1800s, including by Edison). Text says this so it doesn't claim the moth invented the word.
+- Sources: https://www.si.edu/object/log-book-computer-bug:nmah_334663
 - Character arcs: Lwazi becomes "Doctor Debug" (bible: by Chapter 15) and Ayanda learns to share ideas before they're perfect (bible: her growth). Both happen here; later chapters can build on them.
 - Bug card 7 links to the hardware/software words.
 - Forward references: Part 6 (Chapters 16–19), Chapter 27 (Build, Test, Eish, Repeat).

@@ -295,7 +295,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 27.8 · Ending.** Evening, the hall set up in a circle of tables; Ayanda at her table with a blank page; Naledi sitting down beside her.
 
 ## Notes for review
-- Fact checks before print: James Dyson's 5,127 prototypes (1979–1984) for the cyclonic bagless vacuum; name and brand left out of reader text.
+- Fact-checked December 2026 (all confirmed): James Dyson's 5,127 prototypes (1979–1984) for the cyclonic bagless vacuum; name and brand left out of reader text.
+- Sources: https://www.gizmodo.com/praising-failure-james-dyson-talks-vacuums-5-127-proto-5790556
 - The sunlight bug is a callback to Chapter 5 (test sensors in real conditions) and Chapter 19 (calibration).
 - Lever principle (longer handle needs less force) shown informally; full explanation can come in Volume 2.
 - "Broom handle (cardboard model version)" keeps the build within cardboard.

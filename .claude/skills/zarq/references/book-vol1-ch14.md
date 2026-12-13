@@ -273,7 +273,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 14.8 · Ending.** Chommie wandering across the hall away from the line; Lwazi studying the program card closely, the others looking at him in surprise.
 
 ## Notes for review
-- Fact checks before print: robot vacuum cliff sensors (downward infrared sensors); lidar towers on some robot vacuums for mapping; robotic mowers stopping blades when lifted (lift sensors); warehouse robots stopping for people. The right-hand (wall-follower) rule works for simply connected mazes and can loop forever around a free-standing wall.
+- Fact-checked December 2026 (all confirmed): robot vacuum cliff sensors (downward infrared sensors); lidar towers on some robot vacuums for mapping; robotic mowers stopping blades when lifted (lift sensors); warehouse robots stopping for people. The right-hand (wall-follower) rule works for simply connected mazes and can loop forever around a free-standing wall.
+- Sources: https://www.dreametech.com/blogs/blog/lidar-navigation-robot-vacuum
 - The distance sensor in the story is described as ultrasonic (sound echo), matching Chapter 5; no kit or model named.
 - Forward references: Chapter 15 (debugging; Lwazi becomes Doctor Debug), Chapter 19 (programming a real robot).
 - Build level: Cardboard Model then Simulation.

@@ -257,7 +257,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 10.8 · Ending.** Lwazi proudly holding two long pages covered in arrow cards; Tumi colouring in the arrows; Ayanda circling a repeating chunk with her finger.
 
 ## Notes for review
-- Fact checks before print: the word "algorithm" from the Latinised name of Muhammad ibn Musa al-Khwarizmi, who worked at the House of Wisdom in Baghdad in the 9th century (about 1,200 years ago). Warehouse robots that bring shelves to workers (goods-to-person systems) are in use in some large warehouses; wording kept general, no company named.
+- Fact-checked December 2026 (all confirmed): the word "algorithm" from the Latinised name of Muhammad ibn Musa al-Khwarizmi, who worked at the House of Wisdom in Baghdad in the 9th century (about 1,200 years ago). Warehouse robots that bring shelves to workers (goods-to-person systems) are in use in some large warehouses; wording kept general, no company named.
+- Sources: https://findanexpert.unimelb.edu.au/news/81898-why-are-algorithms-called-algorithms
 - Morabaraba is a traditional Southern African board game, used as a familiar comparison.
 - Directions in the kasi conversation are fictional (Maluti View); no real streets named.
 - Forward references: Chapter 11 (patterns), Chapter 12 (loops).

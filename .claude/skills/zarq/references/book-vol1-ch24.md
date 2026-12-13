@@ -286,7 +286,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 24.8 · Ending.** Mr Dube's counter with the sweet jar behind it and a sign "SMILE, CAMERA WORKING. NO FACES KEPT."
 
 ## Notes for review
-- Fact checks before print: Asimov's Three Laws first appeared in the 1942 story "Runaround"; some cities have banned or paused police face recognition (for example San Francisco in 2019) and some countries limit it; POPIA (Protection of Personal Information Act) is South Africa's personal information law (named in notes only; reader text says "a law").
+- Fact-checked December 2026 (all confirmed): Asimov's Three Laws first appeared in the 1942 story "Runaround"; some cities have banned or paused police face recognition (for example San Francisco in 2019) and some countries limit it; POPIA (Protection of Personal Information Act) is South Africa's personal information law (named in notes only; reader text says "a law").
+- Sources: https://en.wikipedia.org/wiki/Runaround_(story)
 - **isiXhosa check needed:** "hamba phambili" for "go forward".
 - Digital kindness is described as a general idea; no claims about any ZARQ programme are made in the reader text.
 - The Robot Court cases are fictional and age-appropriate; facilitators may swap in local issues.

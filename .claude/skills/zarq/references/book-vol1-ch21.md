@@ -49,7 +49,7 @@ People sort by looking and feeling. Machines sort by testing **properties**. A *
 
 ### Important: not all metal is magnetic
 - **Steel** (food tins, many lids and bottle caps) **is** pulled by a magnet.
-- **Aluminium** (most cool drink cans) **is not** pulled by a magnet.
+- **Aluminium** (many cool drink cans) **is not** pulled by a magnet. Some cans are steel, so test with a magnet.
 
 Recycling plants use other tricks to pull out aluminium, like special spinning magnets that push it away instead.
 
@@ -154,7 +154,7 @@ Then the magnet station: the magnet picked up the steel tins and bottle caps, bu
 
 **What went wrong?**
 1. The **order** of the stations mattered. Fanning first blew small, light items (like plastic bottle caps) into the wrong box. Sorting by size **before** air would have caught them.
-2. The magnet wasn't broken. Most cool drink cans are **aluminium**, which isn't magnetic. Naledi's machine needed a different way to sort them.
+2. The magnet wasn't broken. Naledi's cool drink cans were **aluminium**, which isn't magnetic. Naledi's machine needed a different way to sort them.
 
 **How to fix it:**
 - Think about the **order** of your stations, just like the order of conditions in Chapter 14. Which test should come first?
@@ -269,7 +269,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 21.8 · Ending.** Bra Jabu's improved trolley with big wheels, a fold-down cover and painted labels CANS · PLASTIC · PAPER; Lwazi's cardboard can-crusher model in Bra Jabu's hands; three labelled boxes at the field gate.
 
 ## Notes for review
-- Fact checks before print: most beverage cans in South Africa are aluminium, but some are steel (a cautious wording, "most cool drink cans", is used); eddy-current separators for aluminium; optical sorters and AI robot arms in recycling plants; aluminium can be recycled repeatedly without loss of quality; reclaimers collect a large share of South Africa's post-consumer recyclables (figures often quoted as most of it; the text says "a large share" to avoid a specific number).
+- Fact-checked December 2026: steel is magnetic and aluminium is not; eddy-current separators push aluminium out; aluminium recycles repeatedly with no loss of quality (about 1% lost in melting). Reclaimers collected about 51% of South Africa's post-consumer paper and packaging in 2017 (SA Journal of Science), so "a large share" holds. CORRECTED: "most cool drink cans are aluminium" changed to "many… some are steel, test with a magnet", because the South African steel/aluminium can mix is not clearly documented. Still needs a tone check with a reclaimer organisation.
+- Sources: https://sajs.co.za/article/view/8921/17428 ; https://international-aluminium.org/landing/aluminium-is-infinitely-recyclable/
 - Sensitivity: Bra Jabu and reclaimers are shown with dignity and expertise; the chapter models "helper, not replacement". Ask a reviewer who works with reclaimer organisations to check the tone.
 - New supporting character: **Bra Jabu**, reclaimer. Add to the bible if approved.
 - Safety and hygiene: clean items only, no glass or sharp edges, gloves outdoors, adult supervision.

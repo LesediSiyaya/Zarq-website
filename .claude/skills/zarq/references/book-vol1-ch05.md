@@ -263,7 +263,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 5.8 · Ending.** Mam' Zola holds up a tiny light sensor between two fingers; the crew leans in; Chommie's screen face shows a hopeful expression.
 
 ## Notes for review
-- Fact checks before print: ultrasonic distance sensors commonly work at about 40 kHz; human hearing up to about 20 kHz (lower in adults); bat echolocation. Motion sensors on security lights are passive infrared (PIR) and detect body heat. Phone sensors (ambient light, proximity, accelerometer/gyroscope) vary by model, so the Level Up challenge says "most smartphones" and "if auto-brightness is on". Kettle switch-off and fridge thermostat as temperature sensing.
+- Fact-checked December 2026 (all confirmed): ultrasonic distance sensors commonly work at about 40 kHz; human hearing up to about 20 kHz (lower in adults); bat echolocation. Motion sensors on security lights are passive infrared (PIR) and detect body heat. Phone sensors (ambient light, proximity, accelerometer/gyroscope) vary by model, so the Level Up challenge says "most smartphones" and "if auto-brightness is on". Kettle switch-off and fridge thermostat as temperature sensing.
+- Sources: https://courses.physics.illinois.edu/ece110/fa2021/content/labs/Experiments/Sensor_US_tutorial.pdf ; https://en.wikipedia.org/wiki/Passive_infrared_sensor
 - Chommie's first sensor is a light sensor, matching the bible (Vol 1: light sensor "eye" and wheels). The component shown at the end is a light-dependent resistor (LDR) or similar; no brand or kit named.
 - The Human Sensor game is inclusive: Robots can walk, roll or move a toy car on a table. Blindfold optional.
 - Forward references: Chapter 6 (controllers), Chapter 14 (obstacles and sensors together), Chapter 22 (alarms and detectors).

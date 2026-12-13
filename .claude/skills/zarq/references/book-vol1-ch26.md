@@ -74,7 +74,7 @@ The idea with the highest total is often a good choice, but trust your heart too
 - **Software teams** often build the simplest working version first, test it with users, and then add features one by one.
 
 > **Hawu! Fun Fact**
-> Louis Braille went blind as a small child. When he was only about 15, he invented a system of raised dots that blind people could read with their fingertips. Today, Braille is used all over the world, including on many medicine boxes, lift buttons and bank notes.
+> Louis Braille went blind as a small child. When he was only about 15, he invented a system of raised dots that blind people could read with their fingertips. Today, Braille is used all over the world, including on many medicine boxes and lift buttons.
 
 ---
 
@@ -313,7 +313,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 26.7 · Ending.** The wall with a painted banner "MALUTI VIEW YOUNG INVENTORS' SHOWCASE" and five project plans pinned beneath it.
 
 ## Notes for review
-- Fact checks before print: Louis Braille lost his sight after an accident at age 3 and developed his system by about age 15 (1824); Braille appears on many medicine boxes and lift buttons; South African banknotes include tactile features for blind and partially sighted people (check the exact feature: some series use raised marks rather than standard Braille). If unsure, remove "bank notes".
+- Fact-checked December 2026: Louis Braille lost his sight after an accident at age 3 and had his system working by about age 15 (1824); Braille is on many medicine boxes and lift buttons. CORRECTED: "bank notes" removed. South African banknotes carry tactile (raised) marks for blind and partially sighted people, not Braille (SARB).
+- Sources: https://www.resbank.co.za/en/home/what-we-do/banknotes-and-coin/Banknotes
 - Four-week timeline is a suggestion; facilitators can stretch it.
 - Showcase projects set up Chapters 27 and 28.
 - Build level: Any (planning chapter; builds use earlier chapters' methods).

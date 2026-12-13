@@ -277,7 +277,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 18.8 · Ending.** Gogo's stoep: a brushbot buzzing across a tray towards a sugar bowl; Gogo laughing and wiping her eyes. Inset: Mam' Zola opening a laptop with coloured coding blocks on screen (generic, no real product).
 
 ## Notes for review
-- Fact checks before print: eccentric rotating mass (ERM) vibration motors in phones and game controllers (many newer phones use linear resonant actuators instead, hence "many"); plate compactors; vibratory bowl feeders; concrete vibrators; research on bristlebot swarms (for example studies of collective motion with vibrating robots).
+- Fact-checked December 2026 (all confirmed): eccentric rotating mass (ERM) vibration motors in phones and game controllers (many newer phones use linear resonant actuators instead, hence "many"); plate compactors; vibratory bowl feeders; concrete vibrators; research on bristlebot swarms (for example studies of collective motion with vibrating robots).
+- Sources: https://arxiv.org/abs/1302.5952
 - **Change from the original plan:** the brief described a toothbrush-head brushbot. Toothbrush-head brushbots normally use coin cells, which this book does not allow. This version uses a hand-sized scrubbing brush that can carry a 2 × AA holder. A toothbrush-head version could appear in a facilitator's guide only if a safe AA-powered design is tested first.
 - Safety: adult present throughout; secure weights; covered vibration motors preferred for younger groups; AA only; hair tied back.
 - Prestik: consider "reusable putty" if brand names are to be avoided.

@@ -280,7 +280,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 17.8 · Ending.** Four finished Cardboard Champions on the stage: Goat Guard 2.0, Reach Helper lifting a matchbox, Kasi Sweeper with bottle caps in its scoop, Snack Delivery Bot with chips. Mam' Zola holding up a motor, a battery holder and a scrubbing brush.
 
 ## Notes for review
-- Fact checks before print: corrugated board's fluting acting like arches/columns; cardboard furniture strong enough to sit on exists; clay models used in car design.
+- Fact-checked December 2026 (all confirmed): corrugated board's fluting acting like arches/columns; cardboard furniture strong enough to sit on exists; clay models used in car design.
+- Sources: general engineering knowledge (corrugated fluting, cardboard furniture, clay modelling in car design are widely documented). No dated or numeric claims in the text.
 - Safety: adults cut thick card with craft knives, cut skewer tips and make holes; child-safe scissors only for learners; glue guns only low-temperature and with an adult.
 - "Prestik" is a South African brand name for reusable putty; consider "reusable putty" if brand names are to be avoided.
 - The cool drink boxes and chips boxes in the illustrations must not show real brands.

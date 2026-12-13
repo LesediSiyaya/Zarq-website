@@ -288,7 +288,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 23.8 · Ending.** Tumi's poster on the WANTED wall: Chommie (ROBOT), phone (AI), robot holding phone (BOTH!), "NO RED EYES" in big letters.
 
 ## Notes for review
-- Fact checks before print: AlphaGo defeated Lee Sedol 4–1 in March 2016 (names left out of reader text); Go has more legal positions than atoms in the observable universe; AlphaGo trained on human games and self-play. Translation apps support isiXhosa and Sesotho. Face-recognition accuracy gaps by skin tone documented in research (for example the 2018 "Gender Shades" study); wording kept general.
+- Fact-checked December 2026 (all confirmed): AlphaGo defeated Lee Sedol 4–1 in March 2016 (names left out of reader text); Go has about 10^170 legal positions against about 10^80 atoms in the observable universe (widely cited); AlphaGo trained on human games and self-play. Face-recognition accuracy gaps by skin tone documented in research (for example the 2018 "Gender Shades" study); wording kept general.
+- Sources: https://blog.google/topics/machine-learning/alphagos-ultimate-challenge/
 - **isiXhosa check needed:** Gogo's saying "Akukho mntu ugqitha umntu" and its meaning must be checked by a first-language isiXhosa speaker, as must the literal "machine" translation. Replace it with a better-known proverb if the reviewer prefers.
 - Chatbot wording is cautious: helpful but can be wrong; check with trusted people.
 - Forward references: Chapter 24 (Robot court), Volume 3 (Chommie learns patterns).

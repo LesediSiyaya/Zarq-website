@@ -286,7 +286,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 11.9 · Part 4 badge.** Round passport badge: a numbered list, a grid arrow and a bead pattern, with "PROGRAMMER" and "PART 4" lettering, Glacier Teal accent.
 
 ## Notes for review
-- Fact checks before print: Esther Mahlangu, Ndebele artist from Mpumalanga, painted an art car in 1991 (the car maker's name is left out on purpose); her work has been exhibited internationally.
+- Fact-checked December 2026 (all confirmed): Esther Mahlangu, Ndebele artist from Mpumalanga, painted an art car in 1991 (the car maker's name is left out on purpose); her work has been exhibited internationally.
+- Sources: https://en.wikipedia.org/wiki/Esther_Mahlangu
 - Cultural sensitivity: beadwork and Ndebele painting are described as living traditions with respect, not as "decoration". Ask a cultural reviewer to check the beadwork wording and the colours used in Gogo's necklace (colours carry meaning in some traditions).
 - The emoji beads in Part A are placeholders; replace them with drawn coloured circles in the designed book.
 - Heritage Day (24 September) is mentioned without a date.

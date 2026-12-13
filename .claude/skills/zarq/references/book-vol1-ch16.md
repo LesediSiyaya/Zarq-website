@@ -288,7 +288,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 16.8 · Ending.** The WANTED wall with four labelled blueprints: Goat Guard 2.0, Reach Helper, Kasi Sweeper, Snack Delivery Bot.
 
 ## Notes for review
-- Fact checks before print: Douglas Engelbart's first mouse prototype (1964, built by Bill English) had a wooden shell, two perpendicular metal wheels and one button. Names left out of the reader text.
+- Fact-checked December 2026 (all confirmed): Douglas Engelbart's first mouse prototype (1964, built by Bill English) had a wooden shell, two perpendicular metal wheels and one button. Names left out of the reader text.
+- Sources: https://www.computerhistory.org/revolution/input-output/14/350
 - The kasi conversation shows inclusive design (ramp and wide doors) without making Ayanda's wheelchair the topic, in line with the bible.
 - The four crew projects set up Chapter 17 (building), Chapter 21 (Lwazi's sweeper links to the litter challenge) and Part 9 (showcase).
 - Forward references: Chapter 17 (Cardboard Champion), Chapter 20 (Granny's Grocery Helper), Chapter 26 (Plan your big invention).

@@ -295,7 +295,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 6.9 · Ending.** Dark hall lit only by a doorway. Chommie on the floor next to a dark tape line, wheels loose in a cardboard box beside it; the crew looking at the wheels.
 
 ## Notes for review
-- Fact checks before print: Apollo Guidance Computer memory (about 2,048 words of erasable memory and about 36,864 words of fixed "rope" memory, roughly 4 KB and 72 KB) compared with a basic modern phone (several gigabytes), so "many thousands of times more" is a safe understatement. Microwave door interlock switches stop heating when the door opens. Some traffic lights use vehicle sensors (for example loops in the road); others are timer-only, so the text says "at some crossings".
+- Fact-checked December 2026 (all confirmed): Apollo Guidance Computer memory (about 2,048 words of erasable memory and about 36,864 words of fixed "rope" memory, roughly 4 KB and 72 KB) compared with a basic modern phone (several gigabytes), so "many thousands of times more" is a safe understatement. Microwave door interlock switches stop heating when the door opens. Some traffic lights use vehicle sensors (for example loops in the road); others are timer-only, so the text says "at some crossings".
+- Sources: https://www.righto.com/2019/07/software-woven-into-wire-core-rope-and.html
 - No brand of microcontroller or kit named (kit-neutral).
 - The cut-out cards should go on a printable page at the back of the book.
 - Forward references: Chapter 7 (actuators and motors), Chapter 9 (instructions and sequences), Chapter 13 (conditions: "if this, then that").

@@ -257,7 +257,8 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 9.7 · Ending.** Close-up of feet: Tumi's small shoes beside Mam' Zola's long shoes; Ayanda pointing; Chommie lying on its side after a high five.
 
 ## Notes for review
-- Fact checks before print: Ada Lovelace's notes on the Analytical Engine were published in 1843 and included a method for calculating Bernoulli numbers; the Analytical Engine was designed by Charles Babbage but never completed. "Often called the first computer programmer" is the safe wording (some historians debate the title).
+- Fact-checked December 2026 (all confirmed): Ada Lovelace's notes on the Analytical Engine were published in 1843 and included a method for calculating Bernoulli numbers; the Analytical Engine was designed by Charles Babbage but never completed. "Often called the first computer programmer" is the safe wording (some historians debate the title).
+- Sources: https://en.wikipedia.org/wiki/Note_G
 - Food safety: peanut butter (from the original plan) replaced with jam or margarine because of nut allergies; cardboard props offered as an alternative. Blunt knives or spreaders only.
 - Ujeqe is steamed bread; quantities and times in Gogo's dialogue are approximate and only used to make the point about exact instructions.
 - Forward references: Chapter 10 (grid), Chapter 15 (debugging).
