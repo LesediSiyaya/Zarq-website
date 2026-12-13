@@ -29,6 +29,13 @@ The single source of website copy is `src/app/components/zarq/content.ts`. When 
 | Pink | #FFC8DD | accent, highlights, pills |
 | Lilac | #E7C6FF | secondary accent, blurred blobs |
 | Rose | #8A3B62 | accent text on light backgrounds |
+| Obsidian | #0B0F19 | brand guide core dark (same as Ink) |
+| Paper (warm white) | #F7F5F2 | brand guide core light |
+| Quartz Rose | #E4AEB1 | brand guide accent |
+| Heather Lavender | #B3AAD2 | brand guide accent |
+| Glacier Teal | #A0D2D6 | brand guide accent (ZARQ Digital sub-brand colour) |
+
+The brand guide (`assets/brand-guide/`, boards ZARQ-SPEC-v1.0) is the template used for client branding and website briefs: overview board, 01 logo system, 02 colour & type, 03 applications. Its rule is 90% neutral / 10% accent. Sub-brand colours: DIGITAL teal, HUB lavender, ROBOTICS rose. Keep the board structure unchanged when adapting it.
 
 Fonts (files in `public/fonts/`): **Instrument Serif** (display, italic for the emphasised half of a headline), **Geist** (body), **Geist Mono** (small uppercase eyebrows/labels with letter spacing).
 
