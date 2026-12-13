@@ -558,3 +558,81 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Part 8 (Chapter 23: robots and AI).
 - Build level: all three (Cardboard Model, Simulation, Real Robot with Adult needed).
 - Estimated class time: two 90-minute sessions.
+
+---
+
+## Chapter 23 · Robot or AI? Hawu, Aren't They the Same?
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 23.1 · Chapter opener.** Tumi asking his question; Lwazi doing a stiff "evil robot" pose; Naledi rolling her eyes; Ayanda with her notebook. A TV-style thought bubble above Tumi shows a cartoon robot with red eyes, crossed out.
+- **IMG 23.2 · Robot, AI or both? (diagram art).** A three-part Venn-style diagram: Chommie in "Robot", a phone in "AI", a farm robot with a camera in the middle "Both".
+- **IMG 23.3 · Learning from examples (diagram art).** A row of labelled example cards (healthy and sick leaves) feeding into a simple computer icon, with a new leaf card coming out with a guessed label.
+- **IMG 23.4 · Hawu! Go.** A wooden Go board with black and white stones, mid-game; a laptop on one side of the table and a thoughtful human player on the other. No real people depicted.
+- **IMG 23.5 · Kasi conversation strip.** Four panels on Gogo's stoep as described in section 4: Naledi holding a phone with a translation app (generic); Gogo speaking; the screen showing the literal translation; Gogo smiling and shaking her head.
+- **IMG 23.6 · Teach the Machine game.** Children sorting leaf and fruit cards under two labels; one child (the Machine) studying them, hand on chin.
+- **IMG 23.7 · Eish! red means ripe.** Naledi confidently labelling a ripe yellow banana "NOT RIPE"; Lwazi exasperated.
+- **IMG 23.8 · Ending.** Tumi's poster on the WANTED wall: Chommie (ROBOT), phone (AI), robot holding phone (BOTH!), "NO RED EYES" in big letters.
+
+## Notes for review
+- Fact checks before print: AlphaGo defeated Lee Sedol 4–1 in March 2016 (names left out of reader text); Go has more legal positions than atoms in the observable universe; AlphaGo trained on human games and self-play. Translation apps support isiXhosa and Sesotho. Face-recognition accuracy gaps by skin tone documented in research (for example the 2018 "Gender Shades" study); wording kept general.
+- **isiXhosa check needed:** Gogo's saying "Akukho mntu ugqitha umntu" and its meaning must be checked by a first-language isiXhosa speaker, as must the literal "machine" translation. Replace it with a better-known proverb if the reviewer prefers.
+- Chatbot wording is cautious: helpful but can be wrong; check with trusted people.
+- Forward references: Chapter 24 (Robot court), Volume 3 (Chommie learns patterns).
+- Build level: Cardboard Model (unplugged).
+- Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 24 · Build It Fair, Build It Kind
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 24.1 · Chapter opener.** Mr Dube sitting on a crate in his shop, looking worried, phone in hand showing a camera; the crew around him asking questions; Mam' Zola at the counter with a loaf of bread.
+- **IMG 24.2 · Four big questions (diagram art).** Four icons around a robot: a shield (safety), a balance scale (fairness), a padlock (privacy), two hands shaking (jobs and people). Centre: a heart labelled "kindness test".
+- **IMG 24.3 · Hawu! Three Laws.** An old typewriter with a sheet of paper and a small toy robot beside it, in a 1940s study. No portrait.
+- **IMG 24.4 · Kasi conversation strip.** Four panels at Mr Dube's shop as described in section 4: Mam' Nomsa with bread, hands on hips; Mr Dube defensive; Naledi suggesting moving the jar; everyone laughing.
+- **IMG 24.5 · Robot Court.** A hall set up like a courtroom: a "judge" with a toy gavel, two sides at tables, witnesses on chairs, a jury of children with voting cards. A cardboard "Talking Teddy" on the evidence table.
+- **IMG 24.6 · Eish! voice Chommie.** Gogo speaking to Chommie with no response; Tumi on tiptoes trying; Mam' Zola's speech bubble with a tick; Lwazi facepalming.
+- **IMG 24.7 · Builder's Promise poster.** A colourful poster of ten promises with many signatures, including a big flourish (Gogo) and a small drawing of Chommie (Tumi).
+- **IMG 24.8 · Ending.** Mr Dube's counter with the sweet jar behind it and a sign "SMILE, CAMERA WORKING. NO FACES KEPT."
+
+## Notes for review
+- Fact checks before print: Asimov's Three Laws first appeared in the 1942 story "Runaround"; some cities have banned or paused police face recognition (for example San Francisco in 2019) and some countries limit it; POPIA (Protection of Personal Information Act) is South Africa's personal information law (named in notes only; reader text says "a law").
+- **isiXhosa check needed:** "hamba phambili" for "go forward".
+- Digital kindness is described as a general idea; no claims about any ZARQ programme are made in the reader text.
+- The Robot Court cases are fictional and age-appropriate; facilitators may swap in local issues.
+- Forward references: Chapter 25 (jobs of the future), the Builder's Promise in the front of the book.
+- Build level: Cardboard Model (discussion and debate).
+- Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 25 · Jobs of the Future and Your Place in Them
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 25.1 · Chapter opener.** The hall with four career tables and handwritten signs: Sis Thando with a laptop and wires; Aunt Mpho in uniform with a blood pressure machine and tablet; Bra Sipho in a reflective vest with a toy TLB; Sis Lerato (young woman, work overalls, tool belt, confident) with a small solar panel and battery.
+- **IMG 25.2 · Many jobs (diagram art).** A ring of small figures in different work clothes around a robot: engineer, electrician, programmer at a laptop, designer sketching, drone operator, nurse with a tablet, farmer with a sensor, solar installer on a roof, teacher.
+- **IMG 25.3 · Pathways (diagram art).** A road map: School (Maths, Science, IT/EGD signs) → forks to University, TVET College, Learnership/Apprenticeship → all leading to "Jobs in technology", with a small "Bursary" signpost.
+- **IMG 25.4 · Kasi conversation strip.** Four panels at Sis Lerato's table as described in section 4: Naledi and Ayanda interviewing; Sis Lerato on a roof in a flashback inset, installing panels; everyone laughing; Naledi holding a small solar cell up to the light.
+- **IMG 25.5 · Future Me posters.** The crew making posters on the floor with coloured pencils and magazine cut-outs.
+- **IMG 25.6 · Eish! Lwazi's maths.** Lwazi pushing his paper away, upset; Sis Thando sitting beside him, kind and serious; then Lwazi drawing his poster with "NOT GOOD AT MATHS YET".
+- **IMG 25.7 · Ending.** A wall of Future Me posters: product designer Naledi; mechatronics engineer Ayanda with an accessible-tech company; Doctor Debug, Robotics Engineer; robot chef Tumi with Gogo as the boss. Visitors reading them.
+- **IMG 25.8 · Part 8 badge.** Round passport badge: a small rocket, a lightbulb and a robot head, with "FUTURE THINKER" and "PART 8" lettering, Glacier Teal accent.
+
+## Notes for review
+- Fact checks before print: Apple's App Store opened in July 2008 and Google's Android Market later in 2008. South African pathways: TVET colleges (NC(V) and NATED programmes), universities and universities of technology, learnerships and apprenticeships (SETA-linked), Mathematics vs Mathematical Literacy for engineering entry. Subjects named (IT, CAT, EGD, Technology) are CAPS subjects, offered where schools have them.
+- No specific bursary, college or company is named, to avoid out-of-date information. The facilitator's guide can list current local options.
+- New supporting character: **Sis Lerato**, solar installer. Add to the bible if approved.
+- Gender and background stereotypes are challenged gently.
+- Lwazi's maths mark and Thando's story are fictional; growth mindset is presented simply, without overclaiming research.
+- Forward references: Part 9 (Chapters 26–28: the showcase).
+- Build level: Cardboard Model (posters and interviews).
+- Estimated class time: one 90-minute session (plus interviews at home).
