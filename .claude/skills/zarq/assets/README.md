@@ -17,5 +17,5 @@ Templates expect an `assets/` folder next to them (fonts from `public/fonts/`, p
   Needs in `assets/`: the fonts, founder-lesedi-headshot.jpg, kids-robotics-class.jpg, robotics-car.jpg, robotics-wiring.jpg.
 
 ## academy/
-- `ZARQ-Academy-registration-pack.pdf`: 8-page fillable registration pack (application, parent consent, terms, POPIA and media consent, code of conduct). Draft v1, Dec 2026, awaiting Lesedi's approval.
+- `ZARQ-Academy-registration-pack.pdf`: 8-page fillable registration pack (application, parent consent, terms, POPIA and media consent, code of conduct). Formal monochrome edition (Rev. 1, Dec 2026): ruled form grid, Q seal from favicon.svg (qpath.txt), awaiting Lesedi's approval.
 - Rebuild: `python3 build.py` (writes pack.html) → `node render.cjs $PWD/pack.html` (design.pdf + fields.json) → `python3 fill.py` (adds the fillable fields). Run in a scratch copy of the folder.
