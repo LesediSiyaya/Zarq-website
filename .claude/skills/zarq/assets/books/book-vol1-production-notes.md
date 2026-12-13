@@ -1,0 +1,199 @@
+# Eish, My First Robot! · Production notes
+
+Illustration briefs and review notes, by chapter.
+
+## Chapter 1 · Yoh! What Even Is a Robot?
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 1.1 · Chapter opener spread.** Inside a small community-hall storeroom on a rainy afternoon. Naledi pushes the door open, Lwazi trips on his shoelace, Ayanda switches on the light from her wheelchair, Tumi peeks from behind Naledi. In the centre, half-built Chommie sits on a shelf between a broken projector and a box of netball bibs, wires hanging out of the back. Rain on the window; mountains faintly visible outside.
+- **IMG 1.2 · Sense, Decide, Act diagram.** Diagram art. Three connected boxes with arrows: SENSE (eye/ear/hand icon) → DECIDE (simple chip/brain icon) → ACT (wheel/arm icon). Underneath, the same loop for a hand near a hot pot: skin feels heat → brain decides → hand pulls back. Neutral line art with Glacier Teal highlights.
+- **IMG 1.3 · Robots near you.** Three small spot illustrations: automatic doors opening as a child approaches; a round robot vacuum turning near a chair leg; a robot arm in a car factory spraying paint on a car body.
+- **IMG 1.4 · Kasi conversation strip.** Four comic panels as described in section 4. Expressions: Lwazi proud in panel 2, embarrassed in panel 3; Naledi drawing three boxes in panel 4; everyone turning to Tumi on "Can it eat pap?"
+- **IMG 1.5 · Robot or Not? cards.** Twelve simple card illustrations of the objects listed in section 5, in a consistent icon style, plus three labelled piles.
+- **IMG 1.6 · Be a Robot (Starter).** Two children playing: one with eyes closed taking a step after a shoulder tap, the other tapping. Small labels: sense, decide, act.
+- **IMG 1.7 · Ending.** Mam' Zola in the doorway with a dripping umbrella; the crew around Chommie; Chommie's screen flickering with a faint glow; Tumi pointing, eyes wide.
+
+## Notes for review
+- Fact-checked December 2026: word "robot" first used in Karel Čapek's play *R.U.R.* (written 1920, first staged 1921); Josef Čapek suggested it; Czech *robota* = forced labour (MIT Press Reader; Wikipedia, R.U.R.). Car-factory robots spot-weld car bodies and help paint and seal them (ABB body-in-white). Wording adjusted to "weld car bodies together and help paint them".
+- Build level: whole chapter is Cardboard Model (no electronics).
+- Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 2 · Machine, Computer, Robot: Eish, What's the Difference?
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 2.1 · Chapter opener.** Community hall table. Mam' Zola (adult woman facilitator, friendly, practical, wearing a plain lanyard) holds a small screwdriver; Chommie's back panel is open. The crew leans in. Batteries sit in a tin to one side, clearly removed.
+- **IMG 2.2 · Inside Chommie (diagram art).** Cutaway diagram of Chommie: two motors joined to wheels (label: machine parts), a green circuit board (label: computer / controller), a battery holder with no batteries (label: power), an empty space behind the screen with two loose wires (label: sensor goes here?). Clean line art, Glacier Teal highlights.
+- **IMG 2.3 · Simple machines.** Three spot illustrations: a child pushing a loaded wheelbarrow; a ramp up to a classroom door with Ayanda rolling up it; two children on a seesaw of different sizes.
+- **IMG 2.4 · Input, process, output (diagram art).** A calculator showing 2 + 2 = 4, with three labelled arrows: buttons (input) → chip (process) → screen (output).
+- **IMG 2.5 · Robot = machine + computer + sensors (diagram art).** Three icons (gear, chip, eye) joining into a simple robot outline.
+- **IMG 2.6 · Kasi conversation strip.** Four panels in Gogo's kitchen as described in section 4. Gogo: older woman, headscarf, reading glasses on a chain, sharp sense of humour in her expression. End panel: Lwazi facing a tall pile of dishes, looking at the reader.
+- **IMG 2.7 · Three Circles diagram.** Three overlapping circles labelled DOES WORK, FOLLOWS INSTRUCTIONS, SENSES, with a small robot icon in the centre and blank spaces for learners to write.
+- **IMG 2.8 · My Body Is a Robot (Starter).** Tumi and two younger children pointing at their eyes, heads and legs, with small labels: sensors, computer, moving parts.
+- **IMG 2.9 · Part 1 complete page.** Inventor Passport page with a Part 1 badge (Glacier Teal), the crew cheering around Chommie.
+
+## Notes for review
+- Fact-checked December 2026: modern cars commonly have 50 to 100 or more control units, up to about 150; even low-end cars have 30 to 50 (IEEE Spectrum; Wikipedia, Electronic control unit), so "can have more than 50" stands. Farm watering example holds: soil-moisture sensors open valves automatically when the soil gets too dry (Penn State Extension). Strictly this is an automatic system rather than a robot, which fits the chapter's Sense/Decide/Act framing.
+- Ramp as a simple machine (inclined plane) and seesaw as a lever are standard science; keep wording simple.
+- Build level: whole chapter is Cardboard Model.
+- Estimated class time: one 60–90 minute session.
+- Gogo's wheelbarrow plan is set up here and returns in Chapter 20 (Granny's Grocery Helper).
+
+---
+
+## Chapter 3 · Robots in the Kitchen, Clinic and Kraal
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 3.1 · Chapter opener.** Community hall wall with a big WANTED poster: "A sensor for Chommie". Mam' Zola points at it; the crew gathers with notebooks; Chommie sits on the table with its front panel showing an empty sensor space.
+- **IMG 3.2 · Who is in charge? (diagram art).** Three columns, each with a simple icon pair: person with remote → toy car (remote-controlled); robot vacuum alone with a thought bubble (autonomous); surgeon at a control desk → robot arm (robot helper). Arrows show who sends decisions.
+- **IMG 3.3 · Robots at work (spot illustrations).** Robot vacuum turning at a couch leg; robot lawnmower at a garden edge; surgeon at a console with a robot arm over a covered patient (no blood, calm and clinical); pharmacy robot arm picking a medicine box from tall shelves; cow standing in a milking robot stall; farm drone above green fields; small mining robot with headlights in a tunnel; Mars rover on red rocky ground.
+- **IMG 3.4 · Hawu! drone.** A fixed-wing delivery drone over green hills dropping a small parcel on a parachute towards a rural hospital.
+- **IMG 3.5 · Kasi conversation strip.** Four panels on a stoep as described in section 4. Aunt Mpho: adult woman, nurse's uniform, warm smile. Final panel: Tumi proudly holding a toy remote-control car, a dog lying in the background looking unimpressed.
+- **IMG 3.6 · Remote or Robot? (Starter).** Two pairs of children: in one, a child calls out "left!" while the other obeys; in the other, a child walks alone with a hand reaching for a wall, about to turn.
+- **IMG 3.7 · Kraal-counting gate (challenge prompt).** A kraal gate at sunset with cattle walking through and a blank labelled outline where learners can draw their sensor.
+- **IMG 3.8 · Ending.** WANTED wall covered in Robot Spotter tables; one table has a gold star next to "clinic gate"; Ayanda pointing at it.
+
+## Notes for review
+- Fact-checked December 2026: Zipline launched in Muhanga, Rwanda on 14 October 2016; fixed-wing drones drop boxes by parachute without landing; later Ghana (2019), Nigeria and Kenya (Gavi; MIT Technology Review). Lawnmower boundary wire is a low-voltage signal loop, pegged or lightly buried; some newer mowers are wire-free (Husqvarna); wording adjusted. da Vinci surgery robots move only as the surgeon at the console directs (Intuitive; Hannover Medical School). Pharmacy robots pick medicine boxes (ABB, Shanghai Seventh People's Hospital). Milking robots: cow identified by tag, laser/camera finds teats, arm attaches cups (Wikipedia, Automatic milking). Mars signal delay about 3 to 22 minutes one way; Perseverance avoids rocks by itself (NASA).
+- No claims about specific South African hospitals, farms or mines by name.
+- Build level: whole chapter is Cardboard Model. The Robot Spotter walk needs a group or adult for road safety.
+- Estimated class time: one 60–90 minute session (walk may need extra time).
+
+---
+
+## Chapter 4 · Robots Do the 3 Ds: Dull, Dirty, Dangerous
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 4.1 · Chapter opener.** Community hall. Lwazi, arriving first, reads a question written on the back of his hand. Mam' Zola holds up three large cards: DULL, DIRTY, DANGEROUS. Tumi grabs the DIRTY card and points at Lwazi's muddy takkies with the untied lace.
+- **IMG 4.2 · The 3 Ds (diagram art).** Three panels with simple icons: a robot arm placing lids on a line of identical bottles (dull); a small wheeled camera robot inside a round pipe with its headlight on (dirty); a tracked robot with a gripper approaching a lone bag while people wait behind a barrier far away (dangerous). Calm, not scary.
+- **IMG 4.3 · Good at / struggles with.** Split page. Left: a robot measuring precisely, a robot in a hot tunnel. Right: a robot confused by an unexpected ball rolling past; a nurse comforting a child while a robot stands by holding a tray.
+- **IMG 4.4 · Hawu! Titanic.** Deep dark-blue ocean. A small box-shaped robot with lights, on a long cable from a small white submarine, peers through a window of an old shipwreck. Gentle, not spooky.
+- **IMG 4.5 · Kasi conversation strip.** Four panels outside a spaza shop as described in section 4. Mr Dube: older man, flat cap, apron, friendly. Crates of cool drinks; a hand-painted shop sign with no real brand names.
+- **IMG 4.6 · Robot or Me? (Starter).** A group of young children: some standing stiffly with robot arms, others sitting with a hand on their heart, giggling.
+- **IMG 4.7 · Eish! The room-cleaner.** Lwazi's imagined cardboard robot proudly dropping a school shoe into a bin, with homework and a toy car already inside. Lwazi with hands on his head.
+- **IMG 4.8 · Ending.** WANTED wall covered in robot designs: Goat Guard (with a cartoon goat), Drain Crawler, room-cleaner with a "Do Not Bin" box. Lwazi taps the poster; Chommie on the table with its empty sensor space.
+- **IMG 4.9 · Part 2 badge.** Round passport badge: a magnifying glass over a small robot, with "ROBOT SPOTTER" and "PART 2" lettering, Glacier Teal accent.
+
+## Notes for review
+- Fact checks before print: "3 Ds" (dull, dirty, dangerous) is a widely used robotics phrase, so it's presented as "engineers have a saying" with no origin claim. Sewer-inspection crawler robots and remote-controlled bomb-disposal robots are well-established uses. Titanic: Jason Jr. explored the wreck in July 1986, tethered to the submersible Alvin and controlled by a pilot inside it; wreck depth about 3,800–4,000 m, written as "about 4 kilometres" (Woods Hole Oceanographic Institution).
+- New supporting character: **Mr Dube**, spaza shop owner. Add to the bible if approved.
+- Forward references: Chapter 25 (jobs of the future), Chapter 5 (sensors).
+- Fairness and jobs are touched on lightly here; Chapter 24 covers them fully.
+- Build level: whole chapter is Cardboard Model. No tools beyond paper and pencils.
+- Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 5 · Robot Senses: Sensors
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 5.1 · Chapter opener.** Mam' Zola holds Chommie with its back panel open: wires, a small green board, an empty space with two holes. Lwazi waves a hand in front of Chommie's blank screen face; Tumi does a robot pose.
+- **IMG 5.2 · Your senses, robot sensors (diagram art).** Two-column labelled drawing: an eye next to a light sensor and small camera; an ear next to a microphone; a fingertip next to a small push switch; a hand near a cup of tea next to a temperature sensor. Neutral colours, teal highlight.
+- **IMG 5.3 · Six sensors around you.** Six small spot drawings: a streetlight at dusk; a robot vacuum bumper touching a chair leg; a car reversing towards a wall with curved echo lines; a security light switching on as a person walks past; a phone with sound waves; a kettle with steam.
+- **IMG 5.4 · Hawu! bat.** A bat at night with curved sound lines bouncing off a moth; beside it a small robot with a two-eyed distance sensor sending similar lines to a wall.
+- **IMG 5.5 · Kasi conversation strip.** Four panels at Gogo Mabandla's gate as described in section 4. Gogo Mabandla: older woman, headwrap, cardigan, hands on hips. Small white motion sensor under an outside light. Final panel: Lwazi mid-sneeze, light on, dog barking.
+- **IMG 5.6 · Human Sensor game.** Hall floor with cushions as obstacles. A child with eyes closed moves slowly; a Sensor child claps; a Safety Spotter walks alongside. Ayanda plays Robot in her wheelchair in a second group.
+- **IMG 5.7 · Eish! Goat Guard.** Naledi's cardboard Goat Guard in a vegetable garden, alarm lines buzzing as a cloud's shadow passes; a goat calmly eating spinach in the sunny part, unnoticed.
+- **IMG 5.8 · Ending.** Mam' Zola holds up a tiny light sensor between two fingers; the crew leans in; Chommie's screen face shows a hopeful expression.
+
+## Notes for review
+- Fact checks before print: ultrasonic distance sensors commonly work at about 40 kHz; human hearing up to about 20 kHz (lower in adults); bat echolocation. Motion sensors on security lights are passive infrared (PIR) and detect body heat. Phone sensors (ambient light, proximity, accelerometer/gyroscope) vary by model, so the Level Up challenge says "most smartphones" and "if auto-brightness is on". Kettle switch-off and fridge thermostat as temperature sensing.
+- Chommie's first sensor is a light sensor, matching the bible (Vol 1: light sensor "eye" and wheels). The component shown at the end is a light-dependent resistor (LDR) or similar; no brand or kit named.
+- The Human Sensor game is inclusive: Robots can walk, roll or move a toy car on a table. Blindfold optional.
+- Forward references: Chapter 6 (controllers), Chapter 14 (obstacles and sensors together), Chapter 22 (alarms and detectors).
+- Build level: whole chapter is Cardboard Model. No electricity used by learners.
+- Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 6 · The Robot Brain: Controllers
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 6.1 · Chapter opener.** Chommie on the table with a small light sensor taped to its front and its back panel open. Mam' Zola points to a small green circuit board; Lwazi holds up his thumb beside it to compare; Tumi presses his ear to Chommie.
+- **IMG 6.2 · Read, check, send (diagram art).** A loop with three labelled stops: a sensor icon → "Read the inputs"; a small chip with a rule card → "Check the rules"; a wheel and a lamp → "Send the outputs". A curved arrow returns to the start. Teal highlight.
+- **IMG 6.3 · Controllers around you.** Four spot drawings: microwave with a small chip shown inside a cut-away; washing machine; a traffic light at a four-way crossing; a robot vacuum turning at a wall.
+- **IMG 6.4 · Hawu! Moon computer.** A simple retro computer keypad with number buttons beside a modern phone, with a small Moon and rocket in the background. No real logos or agency marks.
+- **IMG 6.5 · Kasi conversation strip.** Four panels inside Mr Dube's spaza shop as described in section 4. Mr Dube: older man, flat cap, apron, friendly smile; hand-painted shop sign with no real brand names. Pies in a small generic microwave.
+- **IMG 6.6 · Be the Controller.** Three children at a table: one flipping an input card (DARK), one checking a rule sheet, one acting as the Motor, switching on a torch. Cards drawn clearly enough to read.
+- **IMG 6.7 · Controller Says (Starter).** Young children in a hall: some crouched "asleep" in front of a moon card, one giggling as the facilitator points the wrong way.
+- **IMG 6.8 · Eish! Instruction unclear.** Lwazi frozen holding a rule sheet with a NOTHING card on the table; the Motor child frozen mid-step; Naledi with hands up in frustration.
+- **IMG 6.9 · Ending.** Dark hall lit only by a doorway. Chommie on the floor next to a dark tape line, wheels loose in a cardboard box beside it; the crew looking at the wheels.
+
+## Notes for review
+- Fact checks before print: Apollo Guidance Computer memory (about 2,048 words of erasable memory and about 36,864 words of fixed "rope" memory, roughly 4 KB and 72 KB) compared with a basic modern phone (several gigabytes), so "many thousands of times more" is a safe understatement. Microwave door interlock switches stop heating when the door opens. Some traffic lights use vehicle sensors (for example loops in the road); others are timer-only, so the text says "at some crossings".
+- No brand of microcontroller or kit named (kit-neutral).
+- The cut-out cards should go on a printable page at the back of the book.
+- Forward references: Chapter 7 (actuators and motors), Chapter 9 (instructions and sequences), Chapter 13 (conditions: "if this, then that").
+- Build level: whole chapter is Cardboard Model. No electricity used by learners.
+- Estimated class time: one 60–90 minute session.
+
+---
+
+## Chapter 7 · Making Things Move: Actuators and Motors
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 7.1 · Chapter opener.** A box tipped over on the table: two small wheels and two small motors with wires spill out. Naledi holds a motor; Tumi holds up a wheel; Chommie waits with an open underside.
+- **IMG 7.2 · Four ways to move (diagram art).** Four labelled panels: a motor with a wheel spinning; a servo with a dial pointing to a set position; two connected syringes with water and arrows (hydraulics); a soft gripper with an air tube (pneumatics). Teal highlight.
+- **IMG 7.3 · Things that move.** Spot drawings: a tracked robot on rocky ground; a factory robot arm with three joints labelled like shoulder, elbow, wrist; three grippers (two-finger, soft rubber, suction); a car brake pedal with a thin pipe to the wheel.
+- **IMG 7.4 · Hawu! spider.** A friendly-looking spider with arrows showing fluid flowing into its legs as they stretch. Not scary.
+- **IMG 7.5 · Kasi conversation strip.** Four panels outside Gogo Mabandla's house as described in section 4. A yellow TLB (no brand) behind safety tape; Bra Sipho, a young adult operator in a hard hat and reflective vest. Final panel: Tumi flexing; Gogo laughing.
+- **IMG 7.6 · Hydraulic arm build (diagram art).** Step-by-step labelled drawings for steps 1–6: syringes, coloured water, tubing, cardboard strips, split-pin elbow, the arm lifting.
+- **IMG 7.7 · Eish! spongy arm.** Lwazi's tube popping off, a spray of blue water landing on Naledi's sketchbook; Naledi's shocked face; small air bubbles visible in the tube.
+- **IMG 7.8 · Ending.** Dark hall; Chommie on the floor with wheels fitted and an empty battery space; Tumi peering into it with a torch.
+
+## Notes for review
+- Fact checks before print: spider legs extended by hydraulic pressure (haemolymph) because some leg joints lack extensor muscles, and dead spiders curl their legs; TLB/excavator arms use hydraulic cylinders; car brakes are hydraulic. Syringe size and force (smaller piston = more force on the bigger one per Pascal's principle) matches the Level Up answer.
+- New supporting character: **Bra Sipho**, TLB operator (one scene). Add to the bible if approved.
+- Safety: syringes without needles only, new from a pharmacy; adult cuts thick cardboard; water spills only. "Prestik" is a common South African name for reusable adhesive putty; swap for "reusable putty" if brand names are to be avoided.
+- The brief named a "syringe-and-straw" arm. Tubing is recommended because straws leak; the straw option is kept as a fallback.
+- Forward references: Chapter 8 (energy and batteries), Chapter 17 (Cardboard Champion uses this arm).
+- Build level: whole chapter is Cardboard Model. No electricity.
+- Estimated class time: one 90-minute session, or two shorter sessions (build and test).
+
+---
+
+## Chapter 8 · No Power, No Party: Energy and Batteries
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 8.1 · Chapter opener.** A family kitchen at night during load shedding, lit by a rechargeable lamp. Naledi's mother (warm, tired smile, work clothes) serving supper; Tumi staring at the lamp; Naledi explaining.
+- **IMG 8.2 · A simple circuit (diagram art).** A 2 × AA battery holder with + and – marked, wires to a resistor and an LED, with arrows showing the flow round the loop. Second small drawing: the same circuit with a gap and a crossed-out arrow.
+- **IMG 8.3 · Battery safety rules.** Seven simple icons in a grid with ticks and crosses: AA holder (tick); coin battery (cross, out of reach of a small child); + touching – with foil (cross, heat lines); cutting a battery (cross); old and new mixed (cross); hand letting go of a hot wire; wall socket (cross); recycling box (tick). Sunrise Yellow safety accent.
+- **IMG 8.4 · Hawu! Opportunity.** A six-wheeled rover with solar panel "wings" on a dusty red plain, a giant dust storm rolling in on the horizon. No agency logos.
+- **IMG 8.5 · Kasi conversation strip.** Four panels at Mr Dube's spaza shop during load shedding as described in section 4. Dark street, lit shop, solar panels visible on the roof. Mr Dube firm but kind, holding up a hand; Naledi pulling Lwazi's collar.
+- **IMG 8.6 · Paper circuit build (diagram art).** Step-by-step labelled drawings: LED long and short legs; drawn path with gaps; foil strips; LED and resistor taped across gaps; battery holder wires; the LED glowing; the optional foil flap switch.
+- **IMG 8.7 · Eish! Lwazi's LED.** Lwazi talking to his paper circuit; Ayanda beside him with a checklist on a clipboard; a zoomed-in circle showing the LED legs the wrong way round.
+- **IMG 8.8 · Ending.** Dim hall; Chommie, now with a smiling screen face, has rolled off a curving black tape line and is gently bumping Ayanda's wheelchair wheel. Lwazi with hands on his head; Ayanda calm and thoughtful.
+- **IMG 8.9 · Part 3 badge.** Round passport badge: a small robot outline with a sensor, a chip, a wheel and a battery labelled around it, with "ROBOT BUILDER" and "PART 3" lettering, Glacier Teal accent.
+
+## Notes for review
+- Fact checks before print: Opportunity rover (landed January 2004, planned 90-sol mission, last contact June 2018 after a planet-wide dust storm, mission declared over February 2019); button battery swallowing danger; red/yellow/green LED forward voltage of about 2 V, so 3 V with about 100 Ω gives roughly 10 mA, a safe current; kitchen foil conducts; short-circuiting AA batteries can cause heating.
+- Safety: no button or coin cells anywhere in the book, AA only, adult present throughout, no mains. "Load shedding" is used as a familiar South African experience without blame or politics.
+- Chommie's battery holder takes 4 × AA in the story (motors need more than the LED circuit); no kit named.
+- Forward references: Part 4 (Chapter 9 onwards: instructions and sequences), Chapter 18 (brushbot, which also uses AA power), Chapter 22 (alarms).
+- Build level: Real Robot with Adult needed. Starter version is a no-electricity body game.
+- Estimated class time: one 90-minute session.

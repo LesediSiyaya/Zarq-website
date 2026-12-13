@@ -1,0 +1,2118 @@
+# Eish, My First Robot!
+
+*Build it. Code it. Fix it. A robotics adventure for young South African inventors*
+
+ZARQ Young Inventors · Volume 1
+
+Review draft · 8 of 28 chapters compiled
+
+---
+
+## Contents
+
+1. Yoh! What Even Is a Robot?
+2. Machine, Computer, Robot: Eish, What's the Difference?
+3. Robots in the Kitchen, Clinic and Kraal
+4. Robots Do the 3 Ds: Dull, Dirty, Dangerous
+5. Robot Senses: Sensors
+6. The Robot Brain: Controllers
+7. Making Things Move: Actuators and Motors
+8. No Power, No Party: Energy and Batteries
+
+---
+
+## Chapter 1 · Yoh! What Even Is a Robot?
+
+> **Part 1 · Welcome to the World of Robots**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - find out what makes a robot a robot
+> - learn the three things every robot does
+> - play Robot or Not? and become a robot detective
+
+---
+
+### 1. The mystery in the storeroom
+
+It was a rainy Tuesday at the Maluti View community hall. The tech club was supposed to start at three o'clock, but Mam' Zola was late. The taxi from town was stuck behind a herd of cows. Again.
+
+"Let's explore," said Naledi, already pushing open the storeroom door.
+
+"Explore what? Old chairs?" said Lwazi. He tripped over his own shoelace on the way in. "Eish. Who put the floor there?"
+
+Ayanda rolled in behind them and switched on the light. Between a broken projector and a box of netball bibs sat something strange. It was a small box with two wheels, a round screen for a face and an antenna with a bottle cap stuck on the end. Wires hung out of the back like spaghetti.
+
+Tumi, Naledi's little brother, hid behind her legs. "Is it alive?"
+
+"Yoh," whispered Naledi. "I think it's a robot."
+
+"A robot?" Lwazi laughed. "The robot is the thing at the taxi rank that turns red when you're late for school."
+
+Ayanda tilted her head. "Is a traffic light really a robot, though? And is this?"
+
+Nobody had an answer.
+
+Taped to the box was a note in Mam' Zola's handwriting:
+
+> *Unfinished project. Needs a team. Can you work out what a robot really is?*
+
+---
+
+### 2. Meet the big idea: Sense, Decide, Act
+
+People call lots of things "robots": toys, cartoons, even traffic lights. (In South Africa we really do call traffic lights robots!) But when engineers talk about robots, they usually mean a machine that can do three things.
+
+**1. Sense.** A robot notices something about the world around it. It uses parts called **sensors**. A sensor might notice light, sound, touch, heat or how far away something is.
+
+**2. Decide.** A robot uses what it noticed to choose what to do. It follows instructions that people gave it. The part that does this is the **controller**, a kind of robot brain.
+
+**3. Act.** A robot does something in the real world. It might move, pick something up, make a sound or switch on a light.
+
+So the short version is:
+
+> **A robot is a machine that can sense, decide and act on its own.**
+
+You already do all three, all day long. Imagine you touch a hot pot on the stove.
+
+- **Sense:** your skin feels the heat.
+- **Decide:** your brain says, "Hot! Move away!"
+- **Act:** your hand pulls back fast.
+
+A robot works in a similar way, but instead of skin, brain and muscles, it uses sensors, a controller and moving parts.
+
+> **Good to know.** People don't all agree on one perfect definition of a robot. Some machines sit on the border, and engineers sometimes argue about them. In this book we use *sense, decide, act* as our test, because it helps us understand how robots work.
+
+---
+
+### 3. Real life: robots near you
+
+You might already have seen machines that sense, decide and act.
+
+- **Automatic doors** at a shopping centre. A sensor notices you walking up, the controller decides "someone is here", and a motor slides the doors open.
+- **Robot vacuum cleaners.** They sense walls and furniture, decide where to turn, and drive around cleaning the floor.
+- **Robot arms in car factories.** They follow instructions to weld car bodies together and help paint them, again and again, with great accuracy.
+
+And the traffic light at the taxi rank? Most simple traffic lights just change colour on a timer. They act, but they don't sense anything. We'll come back to that mystery in Challenge accepted.
+
+> **Hawu! Fun Fact**
+> The word *robot* first appeared in a play written in 1920 by Karel Čapek, a writer from the country now called the Czech Republic. His brother Josef suggested the word. It comes from *robota*, a Czech word for hard, forced work.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. The crew sits around the strange box. Tumi pokes the antenna.*
+
+**Tumi:** If I press its nose, will it do something?
+
+**Naledi:** It hasn't got a nose. That's a bottle cap.
+
+*Panel 2. Lwazi holds up a wind-up toy car from the storeroom shelf.*
+
+**Lwazi:** Check this one. It moves by itself. Robot, sharp sharp. Done.
+
+**Ayanda:** Does it know where it's going?
+
+*Panel 3. Lwazi lets the car go. It drives straight into the wall and keeps buzzing against it.*
+
+**Lwazi:** …Eish.
+
+**Ayanda:** It acts, but it can't sense the wall and it can't decide to turn. So it's a machine, not a robot.
+
+*Panel 4. Naledi opens her sketchbook and draws three boxes: SENSE, DECIDE, ACT.*
+
+**Naledi:** So our box needs all three. Let's make a list of what it needs.
+
+**Tumi:** Can it eat pap?
+
+**Everyone:** No, Tumi.
+
+---
+
+### 5. Let's try it: Robot or Not?
+
+Become a robot detective. You'll test everyday objects with the **Sense, Decide, Act** check.
+
+### What you need
+- 12 small pieces of paper (scrap paper is fine), or a page in your book
+- A pencil
+- Optional: a friend or two
+
+No paper? Draw three big boxes on the ground with a stick, or use the table in this book.
+
+### Steps
+1. Write one object on each piece of paper:
+   kettle, wind-up toy car, automatic door, robot vacuum cleaner, calculator, bicycle, traffic light, cellphone, ceiling fan, robot arm in a car factory, teddy bear, washing machine.
+2. Make three piles: **Robot**, **Machine but not a robot** and **Not sure yet**.
+3. Pick up one card. Ask the three detective questions:
+   - **Sense:** Does it notice something about the world by itself?
+   - **Decide:** Does it choose what to do based on what it noticed?
+   - **Act:** Does it do something, like move or make a sound?
+4. If the answer is **yes, yes, yes**, put it on the Robot pile. If it does some of these but not all, put it on the Machine pile. If you're not sure, put it on Not sure yet.
+5. Do the same for all 12 cards.
+6. Compare with a friend. Where do you disagree? Explain your thinking to each other. You may both be right about different parts.
+
+> **Starter (Tumi's version)**
+> Play *Be a Robot*. One person is the robot and closes their eyes. The other person is the world.
+> - Tap the robot's shoulder once. The robot must take one step forward.
+> - Tap twice. The robot must turn around.
+> The tap is what the robot **senses**. Remembering the rule is the **decision**. The step is the **action**. Swap and play again.
+
+### My detective table
+
+| Object | Sense? | Decide? | Act? | My verdict |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+
+---
+
+### 6. Think about it
+
+1. Your body senses, decides and acts. Does that make you a robot? Why or why not?
+2. Which object was the hardest to sort? What made it tricky?
+3. Think of a machine at home or school. What would you add to turn it into a robot?
+4. Draw a robot that could help someone in Maluti View. What would it sense? What would it decide? What would it do?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** "It moves by itself, so it's a robot."
+
+Lwazi's wind-up car moved by itself, but it crashed into the wall and kept going. A ceiling fan moves too, but it doesn't notice anything around it.
+
+**How to fix your thinking:** Don't stop at *Act*. Check all three questions. Moving is only one part.
+
+**Another common mistake:** "It looks like a person, so it's a robot."
+A teddy bear has a face, but it can't sense, decide or act. And many real robots look nothing like people. A robot vacuum looks like a flat round tin!
+
+**Detective tip:** Judge a robot by what it **does**, not by what it **looks like**.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The kettle mystery.** Many electric kettles switch themselves off when the water boils. Inside is a part that senses heat. When the water is hot enough, it clicks and the kettle turns off.
+
+- Does the kettle sense? Decide? Act?
+- Is it a robot?
+
+**Think it through:** The kettle does sense and act. But it can only do one fixed thing, and nobody can give it new instructions. Engineers usually call this an **automatic machine** rather than a robot. A robot can normally be given different instructions, or *programmed*, to do new tasks.
+
+**The traffic light mystery.** Some newer traffic lights have sensors in the road that notice waiting cars. Are those robots? Write down your answer and your reasons. Then compare with your crew. There's no single right answer here. What matters is how well you explain.
+
+**Design challenge:** Draw a "robot upgrade" for an ordinary traffic light at the taxi rank. What could it sense? What could it decide? How would it help people?
+
+---
+
+### 9. Quick recap
+
+- A robot is a machine that can **sense, decide and act** on its own.
+- **Sensors** help a robot notice the world.
+- The **controller** follows instructions to decide what to do.
+- Robots **act** by moving, making sounds, lighting up and more.
+- Moving or looking like a person doesn't make something a robot. Check all three.
+
+---
+
+### 10. Check your understanding
+
+**A. Robot or not?** Write *Robot* or *Machine* and give one reason.
+1. A robot vacuum cleaner that turns when it bumps into a chair
+2. A bicycle
+3. Automatic shopping-centre doors
+4. A calculator
+
+**B. Match it up.** Match each part to its job.
+5. Sensor · Controller · Moving parts
+   a) decides what to do  b) notices the world  c) acts in the world
+
+**C. Fix Lwazi's sentence.**
+6. "A robot is anything that moves by itself." Rewrite it so it's correct.
+
+> **Teach it back**
+> Explain to someone at home, in your own words, what makes a robot a robot. When you've done it, colour in your Chapter 1 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **robot** | A machine that can sense, decide and act on its own. |
+| **machine** | A tool with parts that helps us do work. |
+| **sensor** | A part that helps a robot notice things, like light, sound, touch or distance. |
+| **controller** | The robot's "brain": it follows instructions and makes choices. |
+| **act** | To do something in the real world, like move or make a sound. |
+| **automatic** | Works by itself without a person controlling every step. |
+| **program** | A set of instructions a robot or computer can follow. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+That evening, Mam' Zola finally arrived, shaking rain off her umbrella. She found the crew sitting around the strange box with a list in Naledi's sketchbook:
+
+> *Our robot needs:*
+> *1. something to SENSE with*
+> *2. something to DECIDE with*
+> *3. something to ACT with*
+> *4. a name*
+
+"So," said Mam' Zola, smiling. "What are you going to call it?"
+
+Lwazi grinned. "It's our new friend. Our chommie."
+
+The screen on the box flickered once, then went dark again.
+
+"Did you see that?" whispered Tumi.
+
+*To be continued in Chapter 2…*
+
+---
+
+## Chapter 2 · Machine, Computer, Robot: Eish, What's the Difference?
+
+> **Part 1 · Welcome to the World of Robots**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - find out what a machine is and what a computer is
+> - discover how a robot is a mix of both, plus sensors
+> - sort everyday things with the Three Circles game
+
+---
+
+### 1. What's inside Chommie?
+
+On Thursday, the crew raced to the hall straight after school. Chommie was waiting on the table, exactly where they had left it.
+
+"It flickered," said Tumi, for the fifth time that week. "I saw it."
+
+"Let's find out why," said Mam' Zola. She unplugged the loose wires, took out the batteries and put them in a tin. "Rule number one: we only open a robot when the power is out. Now, who wants to look inside?"
+
+She unscrewed the back panel. Everyone leaned in.
+
+Inside were two small motors joined to the wheels, a flat green board covered in tiny black squares and silver lines, and a battery holder. At the front, behind the screen, was an empty space with two loose wires.
+
+"Yoh, it's like a little town in there," said Naledi.
+
+Ayanda pointed at the wheels. "The motors make it move. That part's a machine."
+
+Lwazi pointed at the green board. "And this looks like the inside of my cousin's old phone."
+
+"Good eyes," said Mam' Zola. "That board is a tiny computer. So, is Chommie a machine or a computer?"
+
+"Both?" said Naledi.
+
+"Then what's that empty space for?" asked Ayanda.
+
+Mam' Zola smiled. "That's the mystery for today."
+
+---
+
+### 2. Meet the big idea: machines, computers and robots
+
+### What is a machine?
+
+A **machine** is a tool with parts that helps us do work, like lifting, moving, cutting or turning.
+
+Some machines are simple and don't need electricity at all:
+- A **wheelbarrow** helps you carry heavy loads.
+- A **ramp** helps you move things up a height with less effort. Yes, a ramp is a machine!
+- A **seesaw** is a lever. It helps a small push lift a big weight.
+
+Other machines use electricity, like a fan, a washing machine or a drill.
+
+### What is a computer?
+
+A **computer** is a machine that follows instructions to work with information. It does three things:
+
+1. **Input:** information goes in. You press a button, type, speak or tap a screen.
+2. **Process:** the computer follows its instructions to work out what to do with that information.
+3. **Output:** information comes out. A number on a screen, a sound, a message.
+
+Press **2 + 2 =** on a calculator.
+- Input: the buttons you pressed.
+- Process: the calculator works out the answer.
+- Output: **4** appears on the screen.
+
+Many computers don't look like computers at all. There are small computers hidden inside microwaves, washing machines, cars and TV remotes.
+
+### So what is a robot?
+
+Remember Chapter 1? A robot can **sense, decide and act**. Now look what happens when we put the pieces together:
+
+| A robot needs… | Which is like… | Its job |
+|---|---|---|
+| **Sensors** | the input | to **sense** the world |
+| **A computer (controller)** | the process | to **decide** what to do |
+| **Machine parts** (motors, wheels, arms) | the output | to **act** in the world |
+
+> **A robot is a machine and a computer working together, with sensors to notice the world.**
+
+Chommie has the machine parts (motors and wheels) and the computer (the green board). But that empty space at the front? That's where its sensor should go. Without a sensor, Chommie can't notice anything around it.
+
+---
+
+### 3. Real life: machines and computers around Maluti View
+
+- **At home:** Gogo's wheelbarrow is a machine. The TV remote has a tiny computer inside. Neither of them is a robot.
+- **At the spaza shop:** the card machine is a computer. It takes your card details as input, processes the payment and outputs a slip.
+- **On the road:** a taxi is a machine. Modern cars also have small computers inside that help control the engine and brakes.
+- **On a farm:** some farms use robots that sense when crops need water, decide how much to give, and switch on the water.
+
+> **Hawu! Fun Fact**
+> A modern car can have more than 50 small computers inside it, each with its own job, from the engine to the windows.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Lwazi's kitchen. Gogo is peeling potatoes. Lwazi waves Naledi's sketchbook.*
+
+**Lwazi:** Gogo, guess what. We're building a robot.
+
+**Gogo:** A robot? In my day the only robot was the one at the taxi rank.
+
+*Panel 2. Lwazi points at the fridge, the kettle and Gogo's old radio.*
+
+**Lwazi:** These are all machines, Gogo. And the radio has a little computer inside.
+
+**Gogo:** Haibo! My radio is clever?
+
+*Panel 3. Lwazi thinks hard.*
+
+**Lwazi:** Well… it follows instructions. But it can't notice anything by itself. So it's not a robot.
+
+**Gogo:** And you? You notice that the dishes need washing?
+
+*Panel 4. Lwazi looks at the pile of dishes, then at the camera.*
+
+**Lwazi:** Eish. My sensors are working too well today.
+
+---
+
+### 5. Let's try it: The Three Circles game
+
+### What you need
+- A big sheet of paper, the back of an old poster or the page in this book
+- A pencil or a piece of chalk
+- The object cards from Chapter 1, or new ones
+- Optional: three pieces of string to make circles on the floor
+
+No paper? Draw three big overlapping circles on the ground with a stick or chalk.
+
+### Steps
+1. Draw three big circles that overlap in the middle, like this diagram (see picture).
+2. Label them:
+   - **DOES WORK** (it's a machine: it moves, lifts, turns or heats)
+   - **FOLLOWS INSTRUCTIONS** (it has a computer inside)
+   - **SENSES** (it notices something about the world)
+3. Write or draw these objects on cards:
+   wheelbarrow, calculator, thermometer, kettle that switches off by itself, microwave, cellphone, bicycle, automatic gate with a sensor, robot vacuum cleaner, ramp, TV remote.
+4. For each card, ask: *Does it do work? Does it follow instructions? Does it sense?* Place it in every circle that fits. If it fits two circles, put it where those two overlap.
+5. Look at the very middle, where all three circles overlap. Those are your **robots**.
+6. Compare with a friend. Did you put anything in different places? Explain why.
+
+> **Starter (Tumi's version)**
+> Play *My Body Is a Robot*. When the leader calls out a body part, point to it and shout its robot job:
+> - "Eyes!" → "Sensors!"
+> - "Brain!" → "Computer!"
+> - "Legs!" → "Moving parts!"
+> Then try it fast. Then try it backwards: the leader says "Sensors!" and you point.
+
+---
+
+### 6. Think about it
+
+1. Why do you think a ramp counts as a machine even though it has no moving parts?
+2. Which object did you find hardest to place? What made you change your mind?
+3. A microwave has a computer and heats food. What sensor could you add to make it smarter?
+4. Chommie has machine parts and a computer, but no sensor. What would you like it to be able to notice?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** "A computer is a screen and a keyboard."
+
+Naledi put the microwave only in the DOES WORK circle. "It's not a computer," she said. "There's no keyboard."
+
+But a microwave has buttons (input), a tiny computer that counts down the time (process), and it beeps and switches off (output).
+
+**How to fix your thinking:** Look for **input, process, output**, not for a screen. Many computers are hidden inside other things.
+
+**Another common mistake:** "All machines need electricity."
+A wheelbarrow, a ramp and a seesaw are machines, and they need only you!
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The cellphone debate.** A cellphone has lots of sensors: a camera, a microphone, a touchscreen, and sensors that notice when you turn it sideways. It definitely has a computer inside.
+
+- Does it **sense**? Does it **decide**? Does it **act** in the real world?
+- Most engineers would *not* call a cellphone a robot. Why do you think that is?
+
+*Hint:* think about whether it can move or change things around it by itself.
+
+**Upgrade challenge: Gogo's robot wheelbarrow.**
+Draw a plan to turn Gogo's ordinary wheelbarrow into a robot that follows her to the shop.
+- Which **sensor** would it need, and where would it go?
+- Where would the **computer** sit?
+- Which **machine parts** would make it move?
+Label each part of your drawing. Keep this plan safe. You'll need it in Chapter 20!
+
+---
+
+### 9. Quick recap
+
+- A **machine** helps us do work. Some need electricity, some don't.
+- A **computer** follows instructions: **input → process → output**.
+- Many computers are hidden inside everyday things.
+- A **robot** is a machine and a computer working together, with **sensors** so it can notice the world.
+- Sense = input, decide = process, act = output.
+
+---
+
+### 10. Check your understanding
+
+**A. Machine, computer or robot?** Write one, and give a reason.
+1. A seesaw
+2. A calculator
+3. A robot vacuum cleaner that turns when it bumps into a chair
+
+**B. Input, process or output?** For a microwave, label each one.
+4. You press START.
+5. The microwave counts down from 30 seconds.
+6. It beeps when the food is ready.
+
+**C. True or false?**
+7. Every computer has a screen.
+8. A ramp is a machine.
+
+> **Teach it back**
+> Find something at home with a hidden computer inside. Show someone at home where its input, process and output are. Then colour in your Chapter 2 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **machine** | A tool with parts that helps us do work. |
+| **computer** | A machine that follows instructions to work with information. |
+| **input** | Information that goes into a computer or robot. |
+| **process** | Working out what to do with the information, by following instructions. |
+| **output** | What comes out or happens: a message, a sound, a movement. |
+| **lever** | A bar that turns on a point to help lift or move things, like a seesaw. |
+| **controller** | The robot's computer "brain". |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+Mam' Zola screwed Chommie's back panel on again.
+
+"So now you know what's missing," she said. "Next week, we go hunting. Robots are hiding all over South Africa, in places you'd never expect."
+
+"Like where?" asked Naledi.
+
+"Like hospitals," said Mam' Zola. "And farms. And mines deep under the ground."
+
+Lwazi's eyes went wide. "Under the ground? Yoh."
+
+---
+
+### Sharp sharp! Part 1 complete
+
+You've finished **Part 1: Welcome to the World of Robots**. You can now:
+- explain what a robot is: something that can sense, decide and act
+- tell the difference between a machine, a computer and a robot
+- spot input, process and output in everyday things
+
+Colour in your **Part 1 badge** in your Inventor Passport. You're officially a robot detective.
+
+---
+
+## Chapter 3 · Robots in the Kitchen, Clinic and Kraal
+
+> **Part 2 · Robots Are Everywhere**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - discover robots at work in homes, hospitals, farms, mines and even space
+> - find out who is really in charge: the robot or a person
+> - go on a Robot Spotter walk
+
+---
+
+### 1. The Robot Hunt
+
+Mam' Zola stuck a big sheet of paper on the hall wall. At the top she had written:
+
+> **WANTED: A sensor for Chommie.**
+> *Find out how real robots notice the world.*
+
+"Chommie needs a sensor," she said. "But which one? Before we choose, let's see how robots out there do their jobs. This week, you're robot hunters."
+
+"Where do we hunt?" asked Naledi. "There are no robots in Maluti View."
+
+"Are you sure?" said Mam' Zola. "Some robots are hiding in plain sight. And some are working in places you've never been."
+
+Ayanda was already making a list: *home, clinic, farm, mine, space?*
+
+Lwazi read it over her shoulder. "Space? Yoh. Now we're talking."
+
+---
+
+### 2. Meet the big idea: who is in charge?
+
+Robots work in many places. But here's an important question detectives always ask: **who is deciding?**
+
+In Chapter 1 you learnt that a robot can **sense, decide and act on its own**. Some machines that people call robots don't actually decide for themselves. A person controls them. So there are three kinds:
+
+**1. Remote-controlled machine.** A person makes every decision, using buttons, a joystick or a screen. The machine just does what it's told, right then. A remote-control toy car is like this. The person controlling it is called the **operator**.
+
+**2. Autonomous robot.** *Autonomous* (say: aw-TON-uh-mus) means it can work by itself. The robot senses, decides and acts without a person controlling each step. A robot vacuum cleaner is autonomous.
+
+**3. Robot helper (a mix).** A person is in charge of the big decisions, and the robot handles some parts by itself. Many robots in hospitals and mines work like this.
+
+> **Detective question:** When it's working, who decides what happens next: a person, the machine, or both?
+
+---
+
+### 3. Real life: robots at work
+
+### In the home
+- **Robot vacuum cleaners** sense walls and furniture and decide where to drive. *Autonomous.*
+- **Robot lawnmowers** cut grass inside a thin boundary wire, pegged down or lightly buried around the edge of the garden. The wire carries a weak signal; the mower senses it and turns back. *Autonomous.*
+
+### In hospitals and clinics
+- **Surgery robots** help doctors do very careful operations. A surgeon sits at a control desk and moves the robot's tiny arms, which can make smaller, steadier movements than a human hand. *Robot helper: the surgeon decides.*
+- **Pharmacy robots** in some pharmacies pick the right box of medicine from tall shelves. *Autonomous, with people checking.*
+
+### On farms and in the kraal
+- **Milking robots** on some dairy farms let a cow walk in when she is ready. The robot senses where she is standing and attaches the milking cups. *Autonomous, with a farmer checking.*
+- **Farm drones** fly over fields and take pictures that show which crops are thirsty or sick. Some are flown by a person; others follow a flight path by themselves.
+
+### Under the ground
+- **In mines**, robots and remote-controlled machines can go into places that are too dangerous for people, for example to check the rock after blasting. *Often remote-controlled, sometimes a mix.*
+
+### In space
+- **Mars rovers** are robots that drive on the planet Mars. Messages from Earth take minutes to arrive, so a rover has to make some decisions by itself, like stopping before a big rock. *Robot helper: scientists on Earth choose where it goes, and the rover handles the details.*
+
+> **Hawu! Fun Fact**
+> In Rwanda, robot drones fly blood and medicine to hospitals in the hills. They fly a planned route by themselves and drop their parcel by parachute. This service began in 2016 and has since spread to other African countries.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Saturday afternoon. Naledi's Aunt Mpho, in her nurse's uniform, has come to visit. The crew sits on the stoep with juice.*
+
+**Naledi:** Aunt Mpho, are there robots at your hospital?
+
+**Aunt Mpho:** At the big hospital in the city, there's a robot that helps with operations.
+
+*Panel 2. Lwazi leans forward, eyes wide.*
+
+**Lwazi:** So the robot does the operation by itself?
+
+**Aunt Mpho:** Hawu, no! The surgeon controls every move from a desk. The robot just makes her hands steadier.
+
+*Panel 3. Ayanda writes in her notebook.*
+
+**Ayanda:** So the person decides and the robot acts. That's a robot helper.
+
+**Aunt Mpho:** Exactly. I'd trust a surgeon with a robot. Not a robot with no surgeon.
+
+*Panel 4. Tumi holds up his remote-control car proudly.*
+
+**Tumi:** My car is a robot helper too!
+
+**Naledi:** Tumi, you crashed it into the dog three times.
+
+**Tumi:** …The dog has no sensors.
+
+---
+
+### 5. Let's try it: Robot Spotter walk
+
+### What you need
+- Your book or a piece of paper and a pencil
+- A walk around your home, school or neighbourhood (stay with a group or an adult, and keep safe near roads)
+
+No walk possible? Do it from memory, or look at the pictures in this chapter.
+
+### Steps
+1. Make a table with four columns: **What I saw · Where · Sense? Decide? Act? · Who decides?**
+2. Walk slowly and look for any machine that moves, switches on by itself or follows instructions. Think: gates, doors, lights, taps, appliances, cars, phones.
+3. For each one, fill in the table. In the last column, choose: **a person**, **the machine**, or **both**.
+4. Put a star next to anything that is a real autonomous robot. (Don't worry if you find none. Most places in South Africa have more machines than robots, and that's useful to know too!)
+5. Back at the club, share your list. Which machine was the closest to being a robot? What would it need to become one?
+
+> **Starter (Tumi's version)**
+> Play *Remote or Robot?* in pairs.
+> - **Round 1, remote control:** your partner says "forward", "left", "right" or "stop", and you obey each word.
+> - **Round 2, robot:** you follow one rule by yourself: *walk forward until you touch something, then turn right.* Your partner just watches.
+> After both rounds, ask: who was deciding in round 1? Who was deciding in round 2?
+
+### My Robot Spotter table
+
+| What I saw | Where | Sense? Decide? Act? | Who decides? |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+---
+
+### 6. Think about it
+
+1. Why might a hospital want a person in charge of a surgery robot, instead of letting it decide by itself?
+2. Why do Mars rovers need to make some decisions by themselves?
+3. Which job in Maluti View would you trust a robot to do completely by itself? Which job would you never hand to a robot?
+4. Chommie needs a sensor. From the robots in this chapter, which sensor do you think would be most useful for a little robot on wheels?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** "Tumi's remote-control car is a robot."
+
+The car moves, and it even has a tiny computer inside that receives signals. But who decides where it goes? Tumi does, every second. The car can't notice the dog or decide to avoid it.
+
+**How to fix your thinking:** Ask the detective question: **who is deciding?** If a person decides every step, it's a remote-controlled machine, not an autonomous robot.
+
+**Another common mistake:** "If it's a robot, nobody needs to watch it."
+Even autonomous robots, like milking robots and pharmacy robots, have people checking on them. Good engineers plan for things to go wrong.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Design a kraal-counting gate.**
+At sunset, the cattle come home through the kraal gate. Sometimes one goes missing and nobody notices until morning.
+
+Design a robot gate helper that counts the cattle as they walk in.
+1. What could it **sense** to know a cow is passing? (Think: something that notices when a big body blocks or touches it.)
+2. What would it **decide**? (Hint: compare the number that came in with the number that should be there.)
+3. How would it **act** to tell the family? (A light? A sound? A message?)
+4. Is your design remote-controlled, autonomous, or a robot helper? Explain.
+
+Draw and label your design. You'll learn how to build sensors like this later in the book.
+
+---
+
+### 9. Quick recap
+
+- Robots work in homes, hospitals, farms, mines and even space.
+- Always ask the detective question: **who is deciding?**
+- **Remote-controlled:** a person (the operator) decides every step.
+- **Autonomous:** the robot senses, decides and acts by itself.
+- **Robot helper:** a person decides the big things and the robot handles some details.
+- Even autonomous robots need people to check on them.
+
+---
+
+### 10. Check your understanding
+
+**A. Remote-controlled, autonomous or robot helper?**
+1. A toy car you steer with a remote
+2. A robot vacuum cleaner
+3. A surgery robot moved by a surgeon at a desk
+4. A robot lawnmower that turns back at a boundary wire
+
+**B. Finish the sentence.**
+5. A person who controls a machine is called the ______.
+6. *Autonomous* means ______.
+
+**C. Think and explain.**
+7. Give one reason a Mars rover can't wait for instructions from Earth for every move.
+
+> **Teach it back**
+> Tell someone at home about one robot from this chapter, and explain who is in charge of it. Then colour in your Chapter 3 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **autonomous** | Able to work by itself, without a person controlling each step. |
+| **remote-controlled** | Controlled by a person from a distance, with buttons, a joystick or a screen. |
+| **operator** | The person who controls a machine. |
+| **drone** | A flying machine with no pilot on board. Some are remote-controlled, some fly by themselves. |
+| **rover** | A robot vehicle that drives around and explores, like the ones on Mars. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+Back at the hall, the crew pinned their Robot Spotter tables on the WANTED wall. Most of the lists were full of machines. Ayanda's had one star: the automatic gate at the clinic, which opened when a car rolled up.
+
+"It senses the car," she said. "That's what Chommie needs. A way to notice what's in front of it."
+
+Lwazi frowned. "But why build robots at all? People can open gates."
+
+Mam' Zola picked up her bag. "Good question. Bring it with you next week."
+
+---
+
+## Chapter 4 · Robots Do the 3 Ds: Dull, Dirty, Dangerous
+
+> **Part 2 · Robots Are Everywhere**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - find out why people build robots at all
+> - sort jobs into dull, dirty and dangerous
+> - discover what robots still can't do
+> - design a robot for a job nobody wants
+
+---
+
+### 1. Lwazi's big question
+
+Lwazi arrived at the hall first, which had never happened before. He had written his question from last week on the back of his hand.
+
+"*Why build robots at all?*" he read out. "People can open gates. People can vacuum. So why?"
+
+Mam' Zola smiled and handed out three cards. One said **DULL**. One said **DIRTY**. One said **DANGEROUS**.
+
+"Engineers have a saying," she said. "Robots are good for the 3 Ds. Jobs that are dull, dirty or dangerous."
+
+Tumi held up the DIRTY card. "Like washing Lwazi's takkies?"
+
+"Haibo!" said Lwazi. Then he looked at his shoes. "…Okay, fair."
+
+---
+
+### 2. Meet the big idea: the 3 Ds
+
+People build robots to help with jobs that are hard or unpleasant for humans. Most of those jobs fit into one or more of the **3 Ds**:
+
+**1. Dull.** The same small job, again and again, for hours. People get bored and tired, and tired people make mistakes. A robot doesn't get bored. *Example: a factory robot putting the same lid on thousands of bottles.*
+
+**2. Dirty.** Jobs that are messy, smelly or unhealthy. *Example: a small robot with a camera that crawls through sewer pipes to find cracks and blockages, so no one has to climb inside.*
+
+**3. Dangerous.** Jobs where a person could get hurt. *Example: a remote-controlled robot that a bomb-disposal team sends to check a suspicious bag, while the people stay far away.*
+
+Some jobs are two Ds, or even all three. Cleaning inside a hot, smelly tank is dirty *and* dangerous. Checking thousands of identical parts is dull, and if the parts are for car brakes, getting it wrong is dangerous too.
+
+> **Detective question:** Is this job dull, dirty, dangerous, or more than one? And does it really need a robot?
+
+---
+
+### 3. Real life: but robots can't do everything
+
+Robots are very good at some things and very bad at others.
+
+**Robots are good at:**
+- doing the same movement exactly the same way, thousands of times
+- working without getting tired, bored, hungry or scared
+- going into places that are too small, hot, deep or poisonous for people
+- measuring things very precisely
+
+**Robots still struggle with:**
+- **surprises.** A robot follows its instructions. If something happens that its builders never planned for, it may not know what to do.
+- **common sense.** A person knows a crying child needs help. A robot only "knows" what its sensors and instructions allow.
+- **caring.** A robot can't comfort a sick person or understand how someone feels the way a nurse or a gogo can.
+- **looking after itself.** Robots need power, cleaning, repairs and people to check on them.
+- **deciding what's right.** People decide what robots should and shouldn't do. That's a big job, and it stays with us.
+
+So the best answer is often **people and robots working together**: the robot does the dull, dirty or dangerous part, and people do the thinking, caring and checking.
+
+> **Hawu! Fun Fact**
+> In 1986, a small robot called Jason Jr. explored inside the wreck of the *Titanic*, about 4 kilometres under the sea. It was joined to a small submarine by a long cable, and a pilot inside the submarine controlled it. No diver could go that deep and survive.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. The crew is walking home past the spaza shop. Mr Dube, the owner, is stacking crates of cool drinks in the sun.*
+
+**Naledi:** Mr Dube, would you want a robot to stack your crates?
+
+**Mr Dube:** Yoh, on a hot day like this? Sign me up.
+
+*Panel 2. Lwazi points at the till.*
+
+**Lwazi:** And to work the till? Then you could sleep all day.
+
+**Mr Dube:** Hawu, no. Who would ask Gogo Mabandla about her knee? Who would let little ones pay tomorrow when they're one rand short?
+
+*Panel 3. Ayanda writes in her notebook.*
+
+**Ayanda:** So stacking crates is dull. But the till isn't only about money. It's about people.
+
+**Mr Dube:** Now you're talking. Let the robot lift. I'll do the chatting.
+
+*Panel 4. Tumi tugs Naledi's sleeve.*
+
+**Tumi:** Can a robot do my homework? It's very dull.
+
+**Naledi:** Then the robot would get clever and you wouldn't.
+
+**Tumi:** …Eish.
+
+---
+
+### 5. Let's try it: Design a robot for a job nobody wants
+
+### What you need
+- Paper and a pencil, or the design page in this book
+- Coloured pencils or crayons (optional)
+- A partner or small group
+
+### Steps
+1. **List the jobs.** With your group, list 6 jobs at home, at school or in your community that nobody enjoys. Think: washing pots, sorting rubbish, cleaning toilets, sweeping the yard, checking the water tank, chasing goats out of the garden.
+2. **Sort them.** Write D1 (dull), D2 (dirty) or D3 (dangerous) next to each job. Some will get more than one.
+3. **Choose one job.** Pick the one you think a robot could help with most.
+4. **Plan your robot.** Answer these on the design page:
+   - What does it need to **sense**?
+   - What does it need to **decide**?
+   - How does it **act**? (wheels, arms, a brush, a scoop…)
+   - Who decides: a person, the robot, or both?
+5. **Find its weak spot.** Write one thing your robot *can't* do, and who will help with that part.
+6. **Draw it.** Draw and label your robot. Give it a name.
+7. **Share.** Each group gets one minute to present. Others can ask one question.
+
+> **Starter (Tumi's version)**
+> Play *Robot or Me?*
+> The facilitator calls out jobs, such as "lifting heavy bags", "hugging a friend", "counting 1,000 beans", "choosing a birthday present", "cleaning a dirty drain".
+> Stand up tall like a robot if a robot could help. Stay sitting and put your hand on your heart if it's a job for a person.
+
+### My robot design page
+
+| | |
+|---|---|
+| **The job** | |
+| **Dull, dirty or dangerous?** | |
+| **It senses…** | |
+| **It decides…** | |
+| **It acts by…** | |
+| **Who decides?** | |
+| **What it can't do (and who helps)** | |
+| **My robot's name** | |
+
+---
+
+### 6. Think about it
+
+1. Why do tired people make more mistakes on dull jobs? Would a robot have the same problem?
+2. Mr Dube wanted a robot to stack crates but not to work the till. Do you agree with him? Why?
+3. Can you think of a job that's dangerous but where you'd still want a person to do it?
+4. If a robot takes over a dull job, what new jobs might people do instead? (Think: who builds it, fixes it and checks on it?)
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi designed the "Ultimate Room-Cleaner 3000". It would sense mess, pick up everything on the floor and put it in the bin.
+
+The next morning, in his imagination, he couldn't find his school shoes, his homework or Tumi's toy car. The robot had put them all in the bin.
+
+**What went wrong?** The robot couldn't tell the difference between rubbish and things that matter. That needs judgement, and Lwazi didn't plan for it.
+
+**How to fix your thinking:** For every robot design, ask: **what could surprise it?** Then plan for it. Lwazi's fix: the robot only picks up things from a "rubbish list" (paper, wrappers, peels) and puts anything else in a box for a person to check.
+
+**Another common mistake:** "Robots will do *all* the jobs one day, so people won't be needed."
+Robots change jobs. Some jobs get smaller, and new jobs appear: people who design, build, program, repair and check robots. You'll find out more in Chapter 25.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The 3 D audit.**
+Choose one place: your school, a clinic, a taxi rank or a farm.
+1. List 5 jobs done there.
+2. For each job, give it a score from 0 to 3: one point each for dull, dirty and dangerous.
+3. For the job with the highest score, write **two reasons a robot could help** and **two reasons a person should still be involved**.
+4. **Fairness check:** if a robot did this job, who might lose work? What could be done to help them learn a new job? Write one idea.
+
+---
+
+### 9. Quick recap
+
+- People build robots for the **3 Ds**: jobs that are **dull, dirty or dangerous**.
+- Robots are good at repeating, measuring precisely and going where people can't.
+- Robots struggle with surprises, common sense, caring and looking after themselves.
+- The best plan is often **people and robots working together**.
+- When you design a robot, ask: **what could surprise it?**
+
+---
+
+### 10. Check your understanding
+
+**A. Dull, dirty or dangerous?** (Some may have more than one answer.)
+1. Checking 10,000 bottle caps for cracks
+2. Inspecting the inside of a sewer pipe
+3. Checking a suspicious bag at a bus station
+4. Exploring a shipwreck 4 kilometres under the sea
+
+**B. True or false?**
+5. Robots get bored doing the same job all day.
+6. A robot can understand how a sick person feels, just like a nurse.
+7. Robots need people to repair and check them.
+
+**C. Think and explain.**
+8. Give one reason why a person should still be involved, even when a robot does a dangerous job.
+
+> **Teach it back**
+> Ask someone at home which job they would hand to a robot. Tell them whether it's dull, dirty or dangerous, and one thing the robot still couldn't do. Then colour in your Chapter 4 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **the 3 Ds** | Dull, dirty and dangerous: the kinds of jobs robots are most useful for. |
+| **repetitive** | Done the same way again and again. |
+| **inspect** | To look at something carefully to check it's safe and working. |
+| **judgement** | Making a good choice when something is new or unclear. Robots find this hard. |
+| **design** | A plan for something you want to make, often with a labelled drawing. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+On Saturday, the crew pinned their robot designs next to the WANTED poster. Naledi's "Goat Guard" chased goats out of the vegetable garden. Ayanda's "Drain Crawler" checked the school drains. Lwazi's room-cleaner now came with a "Do Not Bin" box.
+
+Mam' Zola stopped at the Goat Guard. "How does it know a goat is there?"
+
+Naledi opened her mouth. Then she closed it.
+
+"It needs to… notice the goat," said Ayanda slowly.
+
+Lwazi grinned and tapped the WANTED poster. "A sensor. Every single design needs a sensor."
+
+Chommie's empty sensor space seemed to wait.
+
+"Then," said Mam' Zola, "next week we open up a robot and find out how it senses the world."
+
+---
+
+### Sharp sharp! Part 2 complete
+
+You've finished **Part 2: Robots Are Everywhere**. You can now:
+- spot robots at work in homes, hospitals, farms, mines and space
+- ask the detective question: who is deciding?
+- explain why people build robots (the 3 Ds) and what robots still can't do
+- design a robot for a real job, and plan for its weak spot
+
+Colour in your **Part 2 badge** in your Inventor Passport. You're officially a robot spotter.
+
+---
+
+## Chapter 5 · Robot Senses: Sensors
+
+> **Part 3 · Meet the Parts of a Robot**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - find out how robots notice the world around them
+> - meet six common sensors and the jobs they do
+> - learn that a sensor notices, but doesn't decide
+> - play the Human Sensor game
+
+---
+
+### 1. Chommie opens up
+
+Mam' Zola put Chommie on the table and unscrewed its back panel. Inside were wires, a small green board and an empty space with two little holes.
+
+"This is where a sensor goes," she said. "Right now, Chommie can't notice anything. Not a wall, not a goat, not even Lwazi."
+
+"Lucky Chommie," said Naledi.
+
+Lwazi waved his hand in front of Chommie's face. Nothing.
+
+"Instruction unclear," said Tumi in a robot voice. "Who is waving?"
+
+"Exactly," said Mam' Zola. "Without sensors, a robot is like a person with their eyes shut, ears blocked and hands in thick gloves. Today we find out what Chommie could be missing."
+
+---
+
+### 2. Meet the big idea: sensors are a robot's senses
+
+You notice the world with your senses. Your **eyes** see light, your **ears** hear sound, and your **skin** feels touch, heat and cold.
+
+A robot notices the world with **sensors**. A sensor is a part that **measures** something, such as light, sound, touch or distance, and turns it into a signal the robot's controller can read.
+
+| Your sense | A robot sensor that does a similar job |
+|---|---|
+| Eyes | Light sensor, camera |
+| Ears | Microphone (sound sensor) |
+| Skin: touch | Touch sensor (also called a bump sensor or switch) |
+| Skin: hot and cold | Temperature sensor |
+
+Some sensors can notice things **people can't**, like sound that's too high for our ears, or the warmth our bodies give off.
+
+> **Important:** A sensor only **notices**. It doesn't decide what to do. It sends its information to the robot's controller, and the controller decides. You'll meet the controller in Chapter 6.
+
+---
+
+### 3. Real life: six sensors you can find around you
+
+**1. Light sensor.** Measures how bright or dark it is. *Where you'll find it: some streetlights and outside lights switch on by themselves when it gets dark. Many phones dim or brighten the screen to match the room.*
+
+**2. Touch sensor.** A small switch that is pressed when something bumps into it. *Where you'll find it: a robot vacuum has a bumper at the front, and when it touches a chair leg, it turns away.*
+
+**3. Distance sensor.** Measures how far away something is. One common kind sends out a short burst of sound and times how long the echo takes to come back. *Where you'll find it: many cars beep faster and faster as they reverse closer to a wall.*
+
+**4. Motion sensor.** Notices when a warm body, like a person or a dog, moves nearby. It senses the invisible warmth (called **infrared**) that bodies give off. *Where you'll find it: security lights that switch on when someone walks past.*
+
+**5. Sound sensor (microphone).** Picks up sound. *Where you'll find it: in every phone, and in voice-controlled speakers that wake up when you say their name.*
+
+**6. Temperature sensor.** Measures how hot or cold something is. *Where you'll find it: an electric kettle switches off when the water boils; a fridge switches its cooling on and off to stay cold.*
+
+> **Hawu! Fun Fact**
+> Bats find insects in the dark by making squeaks and listening for the echoes. Many robot distance sensors work the same way. Their sound is so high that people can't hear it at all: it vibrates about 40,000 times a second, while human ears can only hear up to about 20,000.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Evening. The crew walks Lwazi home. As they reach Gogo Mabandla's gate, a light above the door clicks on.*
+
+**Tumi:** Yoh! The light saw us!
+
+**Gogo Mabandla** *(at the door)*: That light knows everything. It knows when the neighbour's dog comes for my bin.
+
+*Panel 2. Ayanda points up at a small white box under the light.*
+
+**Ayanda:** Gogo, I think that's a motion sensor. It feels the warmth from our bodies when we move.
+
+**Gogo Mabandla:** Feels us? From up there? Haibo.
+
+*Panel 3. Lwazi stands very, very still. After a while the light clicks off.*
+
+**Lwazi:** Watch. If I freeze, it forgets me. I'm a ninja.
+
+*Panel 4. He sneezes. The light clicks back on. The dog barks.*
+
+**Naledi:** Some ninja.
+
+**Gogo Mabandla:** Eish, Lwazi. Even the dog noticed you.
+
+---
+
+### 5. Let's try it: the Human Sensor game
+
+### What you need
+- A clear, flat space with no sharp corners or steps
+- Soft objects to be "obstacles": cushions, bags or empty boxes
+- A blindfold, or just close your eyes
+- Groups of three: a **Robot**, a **Sensor** and a **Safety Spotter**
+
+> **Safety:** Move slowly. The Safety Spotter stays next to the Robot and says "FREEZE!" if anything unsafe is about to happen. Everyone stops at "FREEZE!". Robots can walk, roll in a wheelchair, or move a toy car on a table, whatever works for your group.
+
+### The signals
+The Sensor can only **report**, never give orders. They use claps:
+- **1 clap:** something is close in front
+- **2 claps:** something is close on the left
+- **3 claps:** something is close on the right
+- **No claps:** all clear
+
+The Robot listens and **decides** what to do.
+
+### Steps
+1. Set up a short course with 3 or 4 obstacles and a "finish" spot.
+2. **Round 1:** The Robot, eyes closed, tries to reach the finish using only the Sensor's claps. Count how many times the Robot bumps an obstacle.
+3. **Round 2, broken sensor:** The Sensor turns their back and claps only every now and then. What happens?
+4. **Round 3, fooled sensor:** The Sensor uses the signals for the wrong sides (left for right). What happens?
+5. Swap jobs so everyone gets a turn as Robot and Sensor.
+6. Talk about it: which round was hardest? What does that tell you about real robots and their sensors?
+
+> **Starter (Tumi's version)**
+> Play *What Am I Sensing?*
+> With eyes closed, your partner gives you something to sense: a soft or rough thing to touch, a clap or a whistle to hear, a torch switched on and off in front of your closed eyes.
+> Say which sense you used, and which robot sensor would do the same job.
+
+---
+
+### 6. Think about it
+
+1. In the Human Sensor game, the Sensor reported and the Robot decided. Why is it important to keep those two jobs separate?
+2. What happened when the sensor was broken or fooled? Can you think of a real machine that might be fooled the same way?
+3. Which sensor would you choose for Naledi's Goat Guard from Chapter 4? Why?
+4. Chommie needs one sensor first. It should help Chommie follow a path or notice when it's dark. Which sensor would you choose?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Naledi tested her Goat Guard idea with a light sensor. The plan: when a goat's shadow falls on the sensor, sound the alarm.
+
+It worked! Then a cloud passed over the sun. The alarm went off. A bird flew past. The alarm went off. At sunset, the alarm went off and didn't stop.
+
+**What went wrong?** The light sensor did its job perfectly: it measured light. But a goat's shadow, a cloud and sunset all make the light change. The sensor can't tell *why* it got darker.
+
+**How to fix your thinking:**
+- Choose the sensor that measures the thing you really care about. A motion sensor that notices warm, moving bodies would be a better choice for goats.
+- **Test your sensor in real conditions**: in sun, cloud, morning and evening.
+- Sometimes two sensors together are better than one.
+
+**Another common mistake:** "The sensor decides what the robot does."
+No. The sensor only measures and reports. The controller decides. Next chapter, you'll *be* the controller.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Phone sensor detective.** *(Ask an adult's permission before using their phone.)*
+Most smartphones are packed with sensors. Try these tests and write what you notice:
+1. In a dim room, then near a window: does the screen brightness change by itself? (*light sensor*, if auto-brightness is on)
+2. During a phone call, hold the phone to your ear: does the screen switch off? (*proximity sensor*, a kind of distance sensor)
+3. With auto-rotate on, turn the phone sideways: does the screen turn too? (*motion and tilt sensors*)
+4. What other sensors can you find? Think: camera, microphone, touch screen, fingerprint reader.
+
+For each one, fill in: **What it senses · What the phone decides · What the phone does.**
+
+No phone? Do the same detective work on a kitchen appliance or a car (with an adult).
+
+---
+
+### 9. Quick recap
+
+- Sensors are a robot's senses. They **measure** things like light, touch, distance, movement, sound and temperature.
+- Some sensors notice things people can't, like very high sounds or body warmth.
+- A sensor **notices and reports**. The controller **decides**.
+- Sensors can be broken or fooled, so always **test in real conditions**.
+- Choose the sensor that measures the thing you really care about.
+
+---
+
+### 10. Check your understanding
+
+**A. Match the sensor to the job.**
+1. A security light that turns on when someone walks past
+2. A robot vacuum that turns after it bumps a chair
+3. A car that beeps when it reverses close to a wall
+4. A kettle that switches off when the water boils
+
+*Choose from: touch sensor · motion sensor · temperature sensor · distance sensor*
+
+**B. True or false?**
+5. A sensor decides what the robot should do.
+6. Some sensors can notice things people can't.
+7. A light sensor can always tell the difference between a shadow and a cloud.
+
+**C. Think and explain.**
+8. Why should you test a sensor in different conditions, like sunshine, cloud and evening?
+
+> **Teach it back**
+> Find one sensor at home or at school and show someone what it senses and what the machine does next. Then colour in your Chapter 5 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **sensor** | A part that helps a robot notice things, like light, sound, touch or distance. |
+| **measure** | To find out how much of something there is: how bright, how far, how hot. |
+| **signal** | Information sent from one part to another. |
+| **light sensor** | A sensor that measures how bright or dark it is. |
+| **distance sensor** | A sensor that measures how far away something is. |
+| **infrared** | A kind of light our eyes can't see. Warm bodies give it off. |
+| **echo** | A sound that bounces back off something. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+Back at the hall, the crew voted. Naledi wanted a motion sensor. Lwazi wanted "all of them". Ayanda made a list of what Chommie needed most: *notice a dark line on the floor, notice when the room is dark.*
+
+"Both of those are about light," she said.
+
+Mam' Zola held up a tiny part with two thin legs. "A light sensor. Chommie's first eye."
+
+Tumi clapped once. "Something in front!"
+
+Everyone laughed. Then Lwazi frowned. "But if the sensor only notices… who tells Chommie what to *do*?"
+
+Mam' Zola tapped the little green board inside Chommie. "Next week, you meet the brain."
+
+---
+
+## Chapter 6 · The Robot Brain: Controllers
+
+> **Part 3 · Meet the Parts of a Robot**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - meet the controller, the part that makes a robot's choices
+> - find out how a controller uses rules to turn inputs into outputs
+> - discover controllers hiding in everyday machines
+> - be the controller in a card game
+
+---
+
+### 1. The little green board
+
+Chommie sat on the table with its new light sensor taped to the front. Mam' Zola pointed to the little green board inside.
+
+"This is Chommie's controller," she said. "The brain."
+
+Lwazi squinted at it. "That's a brain? It's smaller than my thumb."
+
+"It doesn't need to be big," said Mam' Zola. "It doesn't think about lunch or soccer or what to say to Naledi. It does one thing: it reads the sensors, checks its rules and decides what to do next. Again and again, very fast."
+
+"So it's like Lwazi," said Naledi, "but it follows rules."
+
+"Haibo!"
+
+Tumi put his ear against Chommie. "I can't hear it thinking."
+
+"That's because," said Ayanda, "it's waiting for its rules."
+
+---
+
+### 2. Meet the big idea: the controller decides
+
+In Chapter 5 you learnt that a sensor **notices**. Now meet the part that **decides**: the **controller**.
+
+The controller is a small computer inside the robot. It does three things over and over:
+
+1. **Read the inputs.** It checks what the sensors are reporting. *Is it dark? Is the bumper pressed?*
+2. **Check the rules.** It looks at its instructions, called the **program**. *If the bumper is pressed, then stop.*
+3. **Send the outputs.** It tells the robot's parts what to do. *Motors: stop. Light: on.*
+
+This happens so fast that a robot can check its sensors many times every second.
+
+Many robots use a **microcontroller**: a whole tiny computer on one small chip, built to control a machine.
+
+> **Important:** The controller only does what its program says. If a rule is missing or wrong, the controller can't fix it by itself. People write the rules, so people are responsible for them.
+
+---
+
+### 3. Real life: controllers are hiding everywhere
+
+Many machines at home and in town have a small controller inside, even if they're not robots.
+
+- **Microwave oven.** *Input:* the buttons you press, and a switch that knows if the door is shut. *Rule:* heat for the time chosen, but only while the door is shut. *Output:* heating, a turning plate, a beep.
+- **Washing machine.** *Input:* the programme you choose and sensors for water level. *Rule:* fill, wash, rinse, spin, in order. *Output:* opening the water valve, turning the drum.
+- **Traffic lights (our robots!).** *Input:* a timer, and at some crossings a sensor that notices waiting cars. *Rule:* green, then amber, then red, in a safe order. *Output:* the lights.
+- **Robot vacuum.** *Input:* the bumper and other sensors. *Rule:* if the bumper is pressed, back up and turn. *Output:* the wheel motors and brushes.
+
+The washing machine and microwave aren't robots: they don't move around and decide where to go. But they have the same kind of brain inside.
+
+> **Hawu! Fun Fact**
+> The computer that helped fly astronauts to the Moon in 1969 had much less memory than a cheap phone today. A modern phone has many thousands of times more. The Moon computer worked because its programmers wrote very careful rules.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Mr Dube's spaza shop. He puts two pies into a small microwave and presses some buttons.*
+
+**Tumi:** Mr Dube, does the microwave have a brain?
+
+**Mr Dube:** Ha! A small one. Smaller than mine, I hope.
+
+*Panel 2. Lwazi reaches for the door while it's still humming.*
+
+**Lwazi:** I want to check if they're hot.
+
+**Mr Dube:** Wait, wait! …See? It stopped by itself.
+
+*Panel 3. Ayanda leans in, looking at the door hinge.*
+
+**Ayanda:** There must be a switch that senses the door opening. And a rule: door open, stop heating.
+
+**Mr Dube:** Somebody made that rule so nobody gets hurt. Clever person.
+
+*Panel 4. The microwave beeps. Mr Dube hands over the pies.*
+
+**Lwazi:** So the microwave is clever?
+
+**Naledi:** No, the person who wrote its rules is clever. The microwave just follows them.
+
+**Mr Dube:** Like you two follow my rule. Pay first, then eat.
+
+---
+
+### 5. Let's try it: Be the Controller
+
+### What you need
+- Paper cut into cards (or the cut-out page at the back of the book)
+- **Input cards:** DARK · BRIGHT · BUMPER PRESSED · CLAP · NOTHING
+- **Output cards:** MOVE FORWARD · STOP · TURN LEFT · TURN RIGHT · LIGHT ON · LIGHT OFF · BEEP
+- A **Rule sheet** (below)
+- Groups of three: **Sensor**, **Controller** and **Motor** (the motor acts out what the controller says)
+
+### Rule sheet: Program A
+| IF the input is… | THEN the output is… |
+|---|---|
+| BUMPER PRESSED | STOP, then TURN RIGHT |
+| DARK | LIGHT ON |
+| BRIGHT | LIGHT OFF |
+| CLAP | MOVE FORWARD |
+
+### Steps
+1. The **Sensor** shuffles the input cards and turns one over.
+2. The **Controller** reads it, checks the rule sheet and holds up the matching output card or cards. No guessing: only the rule sheet counts.
+3. The **Motor** acts it out: walk forward, stop, turn, switch on a torch, beep.
+4. Play 10 rounds, then swap jobs.
+5. **Round 2, new program:** Use the same input cards with this new rule sheet.
+
+### Rule sheet: Program B
+| IF the input is… | THEN the output is… |
+|---|---|
+| BUMPER PRESSED | BEEP, then TURN LEFT |
+| DARK | STOP |
+| BRIGHT | MOVE FORWARD |
+| CLAP | LIGHT ON |
+
+6. Talk about it: the robot's body didn't change. What changed? (The program, the rules in its brain.)
+
+> **Starter (Tumi's version)**
+> Play *Controller Says.*
+> The facilitator holds up a picture card: a sun, a moon or a hand clapping. The rules are on the wall:
+> **sun = walk, moon = sleep (crouch down), clap = jump.**
+> Follow the rule, not the facilitator's face! The facilitator might try to trick you by pointing the wrong way.
+
+---
+
+### 6. Think about it
+
+1. In Program A, the robot turned right after a bump. In Program B, it turned left. The robot's body was the same. What does that tell you about programs?
+2. What happened when the Sensor turned over the NOTHING card? Was there a rule for it?
+3. Mr Dube's microwave stops when the door opens. Why is it important that someone wrote that rule?
+4. If you could write one rule for Chommie with its new light sensor, what would it be?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** In the card game, Lwazi was the Controller. The Sensor turned over **NOTHING**.
+
+Lwazi looked at the rule sheet. No rule for NOTHING. He froze. The Motor froze. Everyone waited.
+
+"Do something!" said Naledi.
+
+"I can't," said Lwazi, in his best robot voice. "Instruction unclear."
+
+**What went wrong?** The rule sheet had no rule for "nothing is happening". A real controller with a missing rule might freeze, keep doing its last action, or do something nobody expected.
+
+**How to fix your thinking:** When you write rules, check that **every possible input** has a rule, including "nothing". The crew added:
+
+| IF the input is… | THEN the output is… |
+|---|---|
+| NOTHING | keep doing the last action |
+
+**Another common mistake:** "The controller is clever, so it will work out what we meant."
+No. A controller does exactly what the rules say, not what you meant. Chapter 9 is all about this.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Gogo's smart security light.**
+Gogo Mabandla's light switches on whenever it senses movement, even in the middle of the day. That wastes electricity.
+
+Write a rule sheet for a better controller. It has **two** sensors: a **motion sensor** and a **light sensor**.
+1. List every combination of inputs. (Hint: there are four. Moving + dark, moving + bright, still + dark, still + bright.)
+2. For each combination, write the output: LIGHT ON or LIGHT OFF.
+3. Which combination is the only one that should switch the light on?
+4. Extra challenge: add a rule so the light stays on for one minute after the movement stops. What new input does the controller need? (Hint: think about time.)
+
+---
+
+### 9. Quick recap
+
+- The **controller** is the robot's brain. It **decides**.
+- It reads the **inputs**, checks the **rules** in its **program**, and sends the **outputs**, over and over, very fast.
+- Many robots use a **microcontroller**, a tiny computer on one chip.
+- Change the program and the same robot behaves differently.
+- A controller does exactly what its rules say, so every possible input needs a rule.
+- People write the rules, so people are responsible for them.
+
+---
+
+### 10. Check your understanding
+
+**A. Put the controller's three jobs in order.**
+1. Send the outputs · Read the inputs · Check the rules
+
+**B. Input, rule or output?**
+2. "The bumper is pressed."
+3. "If the bumper is pressed, then stop."
+4. "The motors stop."
+
+**C. True or false?**
+5. A controller can work out what you meant, even if your rule is wrong.
+6. The same robot can behave differently if you change its program.
+7. A microwave has a small controller inside.
+
+**D. Think and explain.**
+8. Why should a rule sheet have a rule for "nothing is happening"?
+
+> **Teach it back**
+> Show someone at home a machine with a controller inside (a microwave, kettle, TV remote or washing machine). Explain one input, one rule and one output. Then colour in your Chapter 6 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **controller** | The robot's "brain": it follows instructions and makes choices. |
+| **microcontroller** | A tiny computer on one chip, made to control a machine. |
+| **program** | A set of instructions or rules that a computer follows. |
+| **rule** | An instruction that says what to do in a certain situation: "If this, then that." |
+| **input** | Information that goes into a robot, often from a sensor. |
+| **output** | What a robot does or shows, like moving or lighting up. |
+| **memory** | The part of a computer that stores the program and information. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+By the end of the session, Chommie had a sensor and a brain. Ayanda wrote its very first rule on a card and stuck it to the WANTED poster:
+
+> **IF it is dark, THEN move forward.**
+
+"Why forward?" asked Naledi.
+
+"The sensor will point down at the floor," said Ayanda. "While it sees the dark tape line, it keeps going. We'll make it better later."
+
+Mam' Zola switched off the lights. Chommie's sensor noticed. Chommie's controller checked the rule. Chommie's controller sent the output: *move forward.*
+
+Chommie didn't move.
+
+"Eish," said Lwazi. "It's broken."
+
+"It's not broken," said Mam' Zola, switching the lights back on. "It decided. But it has nothing to move *with*."
+
+Everyone looked at Chommie's two little wheels, sitting loose in a box.
+
+---
+
+## Chapter 7 · Making Things Move: Actuators and Motors
+
+> **Part 3 · Meet the Parts of a Robot**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - meet actuators, the parts that make a robot move
+> - find out how motors, wheels, arms and grippers work
+> - discover how water can push and lift
+> - build a hydraulic arm that uses no electricity
+
+---
+
+### 1. Wheels in a box
+
+Lwazi tipped the box onto the table. Out rolled two small wheels and two little motors with wires sticking out like tails.
+
+"These go on Chommie," said Mam' Zola. "Last week, Chommie's controller decided to move. But a decision is just a message. Something has to turn that message into movement."
+
+Naledi picked up a motor and turned it in her fingers. "So this is Chommie's legs?"
+
+"Its muscles," said Ayanda. "The wheels are the legs."
+
+Tumi held up a wheel. "Can Chommie dance?"
+
+"Not yet," said Mam' Zola. "First, let's find out how robots move at all. And today, you'll build an arm that moves with nothing but water."
+
+"Water?" said Lwazi. "Yoh. Now I've heard everything."
+
+---
+
+### 2. Meet the big idea: actuators make it happen
+
+A robot **senses** with sensors and **decides** with its controller. To **act**, it needs **actuators**.
+
+An **actuator** (say: AK-choo-ay-tor) is any part that makes something move or happen. It takes energy and turns it into action.
+
+The most common actuators in robots are:
+
+**1. Motors.** A motor spins when electricity flows through it. Put a wheel on a motor and you have a robot that rolls. *Example: the wheels of a robot vacuum.*
+
+**2. Servo motors.** A special motor that turns to an exact position and stops there, like the hand of a clock pointing to 3. *Example: a robot arm that lifts to just the right height.*
+
+**3. Hydraulics.** Liquid, usually oil or water, is pushed through a pipe to move a part. Liquids don't squash, so they can push very hard. *Example: the big digging arms on building sites.*
+
+**4. Pneumatics.** The same idea, but with air. Air is springy, so pneumatics are good for quick, soft movements. *Example: some factory grippers that pick things up.*
+
+Lights, speakers and screens are **outputs** too. They don't move anything, but they help a robot act, by showing or telling.
+
+> **Remember the chain:** sensor **notices** → controller **decides** → actuator **acts**.
+
+---
+
+### 3. Real life: things that move
+
+- **Wheels and tracks.** Most ground robots roll on wheels. Robots that work on rough ground, like some mining or rescue robots, use tracks like a tank, so they don't get stuck.
+- **Robot arms.** Factory robot arms have several joints, each moved by its own motor, a bit like your shoulder, elbow and wrist.
+- **Grippers.** The "hand" at the end of a robot arm. Some pinch with two fingers, some use soft rubber fingers for fruit and eggs, and some use suction to lift flat things like boxes.
+- **TLBs and excavators.** The big yellow digging machines you see fixing roads and pipes use hydraulic arms. The shiny metal rods on the arm are part of hydraulic cylinders. A person controls them with levers.
+- **Car brakes.** When a driver presses the brake pedal, liquid in thin pipes pushes the brakes against the wheels. That's hydraulics too.
+
+> **Hawu! Fun Fact**
+> Spiders use hydraulics! Some of their leg joints have no muscles to straighten them. Instead, a spider pushes body fluid into its legs to stretch them out. That's why a spider's legs curl up when it dies: the pressure is gone.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Outside Gogo Mabandla's house, a yellow TLB is digging a trench to fix a water pipe. The crew watches from behind the tape. Gogo stands with her arms folded.*
+
+**Lwazi:** Gogo, look! A giant robot!
+
+**Gogo Mabandla:** Robot? There's a man inside. I gave him tea this morning.
+
+*Panel 2. The operator, Bra Sipho, waves from the cab and moves a lever. The bucket scoops up soil.*
+
+**Ayanda:** It's remote-controlled, sort of. He decides. The machine just acts.
+
+**Naledi:** But what makes the arm so strong?
+
+*Panel 3. Bra Sipho climbs down for a break and points at the shiny rods on the arm.*
+
+**Bra Sipho:** Hydraulics. Oil gets pushed into those cylinders, and they push the arm. Oil doesn't squash, so it pushes hard.
+
+*Panel 4. Tumi flexes his arm as hard as he can.*
+
+**Tumi:** I have hydraulics too.
+
+**Gogo Mabandla:** Hawu, Tumi. Then come and dig my garden.
+
+---
+
+### 5. Let's try it: build a hydraulic arm
+
+### What you need
+- 2 plastic syringes **without needles**, the same size (10 ml or 20 ml), new from a pharmacy
+- About 30–40 cm of thin plastic tubing that fits tightly onto the syringe tips (fish-tank tubing usually works)
+- A cup of water (add a drop of food colouring so you can see it move)
+- Strong cardboard (a cereal box or delivery box)
+- 2–3 split pins (paper fasteners) or a skewer cut into short pieces
+- Masking tape, cable ties or rubber bands
+- Scissors, a pencil, a ruler
+- An old towel for spills
+
+> [Adult needed] An adult cuts any thick cardboard with a craft knife, and checks that the syringes have **no needles**. Never use a syringe with a needle, or one that has been used for medicine.
+
+> **No tubing?** A drinking straw can work if you seal both ends very tightly with tape or Prestik, but it may leak. Tubing works best.
+
+### Steps
+1. **Fill the system.** Push one syringe plunger all the way in. Put its tip in the water and pull the plunger out halfway to suck up water. Do the same with the second syringe, but push its plunger all the way in, so it is empty.
+2. **Connect them.** Push one end of the tube onto the first syringe and fill the tube with water by pushing gently. Then fit the other end onto the empty syringe. Try to keep out air bubbles.
+3. **Test it.** Push the first plunger. The second plunger should push out. Pull the first one back, and the second goes in. That's hydraulics!
+4. **Make the arm.** Cut two cardboard strips about 20 cm × 3 cm. Join them at one end with a split pin so they can bend like an elbow. Fix the bottom strip to a cardboard base.
+5. **Attach the actuator.** Tape the second syringe along the bottom strip, and tie or tape the tip of its plunger to the top strip, a little way above the elbow.
+6. **Control it.** The first syringe is your controller. Push it, and the arm lifts. Pull it, and the arm drops.
+7. **Add a gripper (optional).** Tape a paper clip hook or a small cardboard scoop to the end of the arm. Can you lift a bottle cap?
+
+> **Starter (Tumi's version)**
+> Do steps 1–3 only, with a grown-up helping. Push one syringe and watch the other one move. Then try a race: how slowly can you make it move? How fast?
+
+---
+
+### 6. Think about it
+
+1. When you pushed one syringe, the other moved. What carried the push from one to the other?
+2. In your arm, which part was the actuator? Which part were *you* acting as?
+3. Why do you think big digging machines use hydraulics instead of a small motor turning each joint?
+4. Chommie has two wheels and two motors. Why does it need **two** motors, not one? (Hint: think about turning.)
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi's hydraulic arm was "spongy". When he pushed his syringe, the arm moved a little, then a little more, and sometimes not at all.
+
+He pushed harder. The tube popped off and sprayed blue water all over Naledi's sketchbook.
+
+"LWAZI!"
+
+**What went wrong?** There was **air** in his tube. Air is springy: it squashes when you push it. So instead of pushing the arm, his push was squashing the air bubbles. Water doesn't squash, so a system full of water moves straight away.
+
+**How to fix it:**
+- Fill the syringes and tube under water if you can, so no air sneaks in.
+- Tap the tube to move bubbles to the end, and push them out.
+- Check that the tube fits tightly on both syringe tips.
+- Push gently. Hydraulics can push harder than you think.
+
+**Another common mistake:** "Pushing the controller syringe in will pull the arm syringe in too."
+No. When you push water *into* the tube, it pushes the other plunger *out*. Watch which way it moves before you attach it to the arm.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Big syringe, small syringe.**
+If you can get syringes of two different sizes (for example 5 ml and 20 ml), try this:
+1. Use the **small** syringe as the controller and the **big** syringe on the arm. Push. How far does the arm move? How hard is it to push?
+2. Swap them: **big** syringe as the controller, **small** on the arm. Push again.
+3. Write what you notice. In which setup did the arm move further? In which setup could it lift more weight?
+4. **Design question:** a TLB needs to lift a heavy bucket of soil. Which setup would its engineers choose? Why?
+
+Bonus: add a second joint, like a wrist, with another pair of syringes. Now you need two controllers. Can you work them both at the same time?
+
+---
+
+### 9. Quick recap
+
+- **Actuators** turn energy into action. They make a robot move or do something.
+- **Motors** spin. **Servo motors** turn to an exact position.
+- **Hydraulics** push with liquid, and **pneumatics** push with air.
+- Liquids don't squash, so hydraulics can push very hard. Air does squash, which is why bubbles make a hydraulic arm spongy.
+- The chain: sensor **notices** → controller **decides** → actuator **acts**.
+
+---
+
+### 10. Check your understanding
+
+**A. Sensor, controller or actuator?**
+1. A motor that turns a wheel
+2. A light sensor
+3. A tiny computer that checks the rules
+4. A hydraulic cylinder that lifts an arm
+
+**B. Finish the sentence.**
+5. A motor that turns to an exact position and stops is called a ______.
+6. Hydraulics use ______ to push. Pneumatics use ______.
+
+**C. True or false?**
+7. Air bubbles make a hydraulic arm stronger.
+8. A light or a speaker can be an output.
+
+**D. Think and explain.**
+9. Why does water work better than air for lifting heavy things?
+
+> **Teach it back**
+> Show someone at home your hydraulic arm (or draw it) and explain how pushing one syringe moves the other. Then colour in your Chapter 7 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **actuator** | A part that makes something move or happen, like a motor. |
+| **motor** | A machine that spins when electricity flows through it. |
+| **servo motor** | A motor that turns to an exact position and stops there. |
+| **hydraulics** | Using liquid pushed through pipes to move things. |
+| **pneumatics** | Using air pushed through pipes to move things. |
+| **gripper** | The "hand" at the end of a robot arm. |
+| **joint** | A place where two parts are joined and can bend or turn. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+Before they packed up, Mam' Zola helped the crew screw Chommie's two motors into place and push the wheels on.
+
+"Now Chommie has a sensor to notice, a controller to decide and motors to act," said Ayanda, ticking her list.
+
+Mam' Zola switched off the lights. Everyone held their breath.
+
+Nothing happened.
+
+"Eish, not again!" said Lwazi. "What now?"
+
+Tumi peered into Chommie's empty battery space. "Um. Where does it get its food?"
+
+Mam' Zola smiled. "That," she said, "is next week."
+
+---
+
+## Chapter 8 · No Power, No Party: Energy and Batteries
+
+> **Part 3 · Meet the Parts of a Robot**
+> Build level: [Real Robot] [Adult needed]
+> In this chapter you will:
+> - find out where robots get their energy
+> - learn how a battery and a circuit work
+> - learn the battery safety rules every builder must know
+> - build a safe paper circuit that lights an LED
+
+---
+
+### 1. Load shedding at the Mokoenas'
+
+The lights went out at seven o'clock, right in the middle of supper.
+
+"Eish, load shedding," said Naledi's mother, and switched on the rechargeable lamp on the shelf. A soft white light filled the kitchen.
+
+Tumi stared at it. "How does the lamp have light when the house doesn't?"
+
+"It ate earlier," said Naledi. "We charged it this afternoon. Now it's using what it stored."
+
+Tumi thought about this very seriously. "Like me and my lunchbox."
+
+"Exactly like you and your lunchbox."
+
+The next day at club, Tumi marched up to Mam' Zola. "Chommie needs a lunchbox. A battery lunchbox."
+
+Mam' Zola laughed. "Then today, we learn how to pack it safely."
+
+---
+
+### 2. Meet the big idea: energy makes things work
+
+Everything that moves, lights up or makes a sound needs **energy**. You get yours from food. A robot gets its energy from **electricity**.
+
+A robot can get electricity from:
+- **Batteries.** They store energy and release it as electricity. Most small robots use batteries so they can move around freely.
+- **Solar panels.** They turn sunlight into electricity. Some robots, like some lawnmowers and space rovers, use them.
+- **Charging from a plug.** Some robots drive back to a charging station to fill up their batteries. Plugs and wall sockets carry mains electricity, which is **dangerous**. Only adults handle those.
+
+### How a circuit works
+Electricity needs a complete path to flow along. This path is called a **circuit**.
+
+A simple circuit has:
+1. a **power source** (the battery), with a **positive (+)** end and a **negative (–)** end
+2. **wires** or other **conductors** that carry the electricity
+3. something that uses the electricity, like an LED, a motor or a buzzer
+
+The electricity flows out of the battery, through the wires and the LED, and back into the battery. If there's a gap anywhere, the flow stops. A **switch** is just a safe way to make and break that gap.
+
+> **Energy changes form:** in a battery, stored **chemical** energy becomes **electrical** energy. In a motor, it becomes **movement**. In an LED, it becomes **light**. Some always becomes **heat**.
+
+---
+
+### 3. Real life: power for robots
+
+- **Robot vacuums** drive back to their charging base by themselves when their batteries run low.
+- **Phones and laptops** use rechargeable batteries that can be filled up hundreds of times.
+- **Solar lights** in gardens charge during the day and switch on at night (using a light sensor, from Chapter 5).
+- **During load shedding**, many homes, clinics and shops use batteries, inverters and solar panels to keep important things running.
+
+### Builder's battery safety rules
+These rules are in your Builder's Promise. Learn them by heart.
+
+1. **Never use button or coin batteries in your builds.** They're very dangerous if swallowed, especially for small children. In this book we only use AA batteries in a holder.
+2. **Never connect the + and – ends of a battery straight to each other** with a wire or foil. This is called a **short circuit**. The battery and wire can get hot enough to burn you.
+3. **Never cut, bite, crush or open a battery.** Never put batteries in a fire.
+4. **Don't mix old and new batteries,** or different types, in the same holder.
+5. **If a battery or wire feels hot, let go and tell an adult.** Don't touch it again until an adult says it's safe.
+6. **Never** play with wall plugs, sockets, extension cords or mains electricity.
+7. **Recycle used batteries** at a battery drop-off point. Don't throw them in the bin.
+
+> **Hawu! Fun Fact**
+> A Mars rover called *Opportunity* landed in 2004 and was planned to work for about 90 Mars days. It ran on solar panels and kept going for more than 14 years, until a giant dust storm covered its panels in 2018.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Mr Dube's spaza shop during load shedding. The street is dark, but the shop's fridge is humming and a light is on.*
+
+**Lwazi:** Mr Dube, how is your shop still on? The whole street is off!
+
+**Mr Dube:** Solar panels on the roof, and a big battery in the back room.
+
+*Panel 2. Ayanda looks up at the roof through the doorway.*
+
+**Ayanda:** So in the day the sun fills the battery, and at night the battery runs the fridge?
+
+**Mr Dube:** You've got it. Cold drinks, even in load shedding. Good for business.
+
+*Panel 3. Lwazi reaches towards a tangle of thick cables behind the counter.*
+
+**Lwazi:** Can I see how it's connected?
+
+**Mr Dube** *(firmly)*: Aowa. Those cables carry big electricity. That's for the electrician, not for curious hands.
+
+*Panel 4. Naledi pulls Lwazi back by his collar.*
+
+**Naledi:** Rule number six, Lwazi.
+
+**Lwazi:** …Never play with mains electricity. Sharp sharp, I hear you.
+
+---
+
+### 5. Let's try it: build a paper circuit
+
+> [Adult needed] An adult must be present for the whole activity. Check every circuit before the battery holder is connected.
+
+### What you need
+- A **2 × AA battery holder** with two wires (red = +, black = –), and 2 AA batteries
+- **1 LED** in red, yellow or green (white and blue LEDs need more power)
+- **1 resistor** of about 100 ohms (Ω). It stops too much electricity flowing through the LED.
+- **Kitchen foil**, cut into strips about 1 cm wide, or copper tape
+- A sheet of thick paper or thin card
+- Clear tape
+- A pencil
+
+> **Why the resistor?** Without it, the LED can get too much electricity and burn out. The resistor is like a narrow pipe that slows the flow down.
+
+### Steps
+1. **Look at the LED.** One leg is longer than the other. The **long leg** goes towards **+**. The short leg goes towards **–**. (LEDs only work one way round.)
+2. **Draw your circuit.** On the card, draw a rectangle-shaped path about the size of your hand. Mark where the battery holder, the LED and the resistor will go. Leave small gaps in the path for each part.
+3. **Lay the foil.** Tape foil strips along your drawn path, leaving the gaps. Make sure the foil doesn't touch across the gaps.
+4. **Add the LED.** Bend its legs flat and tape each leg firmly onto the foil on either side of a gap. Long leg on the + side.
+5. **Add the resistor.** Tape it across another gap in the same path. (It can go either way round.)
+6. **Connect the battery holder** with the batteries **out**. Tape the red wire to the foil on the + side and the black wire to the – side.
+7. **Adult check.** Ask your adult to check that no foil touches across a gap, and that the + and – wires don't touch the same strip.
+8. **Power up.** Put the batteries in. Does your LED light up?
+9. **Add a switch (optional).** Make a gap in the foil with a flap of card covered in foil. Press the flap down to close the gap and light the LED. Lift it to switch off.
+
+> **Starter (Tumi's version)**
+> Be a human circuit! Stand in a circle holding hands. One person is the "battery" and squeezes a hand. Pass the squeeze all the way round. When it reaches the "LED" person, they shout "LIGHT!". Now one person lets go. Can the squeeze get through? That's a broken circuit.
+
+---
+
+### 6. Think about it
+
+1. Why did your LED only work one way round?
+2. What would happen if there was a gap in the foil? Why?
+3. Mr Dube's shop uses solar panels and a battery. Why does it need *both*?
+4. Chommie needs to drive around the hall. Should it use a battery, a solar panel or a plug? Why?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** Lwazi's LED wouldn't light. He pressed the foil harder. He shook the card. He said "Come on, Chommie" to it, even though it wasn't Chommie.
+
+Ayanda came over with her checklist. "Let's check step by step."
+
+**The Eish Loop: circuit checklist**
+1. **Is the LED the right way round?** Long leg to +. *Lwazi's was backwards.*
+2. **Is there a gap where there shouldn't be?** Check every join.
+3. **Is the tape covering the contact?** Tape doesn't conduct electricity. Foil must touch foil, or the LED leg.
+4. **Are the batteries in properly**, + to +?
+5. **Are the batteries flat?** Try new ones, all the same type.
+
+Lwazi turned his LED around. It glowed red.
+
+"Doctor Debug strikes again," said Naledi.
+
+"Not yet," said Ayanda. "First he has to stop talking to it."
+
+**Another common mistake:** "If one LED is good, I'll connect it straight to the battery without the resistor to make it brighter."
+No. The LED can burn out, and you might make a short circuit. Always use the resistor.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Power plan for Chommie.**
+Chommie will need power for its controller, its light sensor and two motors.
+1. Make a table comparing three options: **AA batteries**, **a rechargeable battery pack** and **a small solar panel**. For each, write one good thing and one problem.
+2. Chommie works indoors in a hall with no sunlight in the evening. Which option would you choose? Why?
+3. **Energy detective:** For one day, list every machine you use and where it gets its energy from: battery, solar, plug, petrol, or your own muscles!
+4. **Kindness check:** batteries contain materials that harm the soil and water if they're thrown away. Find out where your nearest battery recycling drop-off is (ask at a shop, school or library).
+
+---
+
+### 9. Quick recap
+
+- Robots need **energy**, usually electricity from **batteries**.
+- Electricity flows in a complete path called a **circuit**. A gap stops the flow.
+- LEDs only work one way: **long leg to +**. Use a **resistor** to protect them.
+- **Battery safety:** no button batteries, no short circuits, never open batteries, and never play with mains electricity.
+- Energy changes form: stored → electrical → movement, light and heat.
+
+---
+
+### 10. Check your understanding
+
+**A. Finish the sentence.**
+1. A complete path for electricity is called a ______.
+2. The long leg of an LED goes to the ______ side.
+3. A resistor protects the LED by ______.
+
+**B. Safe or not safe?**
+4. Using two AA batteries in a holder, with an adult present
+5. Connecting the + and – ends of a battery with a piece of foil
+6. Using a coin battery from an old watch in your robot
+7. Taking used batteries to a recycling drop-off point
+
+**C. Think and explain.**
+8. Your LED doesn't light. Name two things you'd check, in order.
+
+> **Teach it back**
+> Show someone at home your paper circuit and explain why it needs a complete path. Then teach them two battery safety rules. Colour in your Chapter 8 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **energy** | What is needed to make things move, light up or work. |
+| **battery** | A store of energy that gives out electricity. |
+| **circuit** | A complete path that electricity flows around. |
+| **conductor** | A material that lets electricity flow through it, like metal or foil. |
+| **LED** | A tiny light that uses very little electricity. |
+| **resistor** | A part that slows down the flow of electricity to protect other parts. |
+| **short circuit** | When electricity takes a shortcut straight from + to –. It can make things dangerously hot. |
+| **solar panel** | A panel that turns sunlight into electricity. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+At the end of the session, Mam' Zola clicked four AA batteries into Chommie's battery holder. The little screen on Chommie's face flickered and showed two dot eyes and a smile.
+
+"Yoh!" said everyone at once.
+
+Ayanda laid a strip of black tape on the floor. Mam' Zola switched off the main lights, leaving only the light by the door.
+
+Chommie's sensor noticed the dark tape. Chommie's controller checked the rule: *If it is dark, then move forward.* Chommie's motors turned.
+
+Chommie rolled forward. It followed the tape for one, two, three seconds…
+
+…then the tape curved left. Chommie kept going straight, rolled off the line and bumped gently into Ayanda's wheelchair.
+
+It sat there, motors whirring, pushing.
+
+"Eish," said Lwazi. "It doesn't know when to stop."
+
+"It only knows the rule we gave it," said Ayanda quietly. "We need to give it better instructions."
+
+Mam' Zola switched Chommie off and smiled. "Then you're ready for Part 4. Next week, you start thinking like a robot."
+
+---
+
+### Sharp sharp! Part 3 complete
+
+You've finished **Part 3: Meet the Parts of a Robot**. You can now:
+- explain how sensors help a robot notice the world
+- explain how a controller reads inputs, checks rules and sends outputs
+- name actuators like motors, servos, hydraulics and pneumatics, and build a hydraulic arm
+- build a safe circuit and follow the battery safety rules
+
+Colour in your **Part 3 badge** in your Inventor Passport. You've officially built your first robot body. Now it needs better instructions.
+
+---
+
+## Answer key
+
+### Chapter 1 · Yoh! What Even Is a Robot?
+
+1. Robot. It senses the chair, decides to turn and acts by turning.
+2. Machine. It acts (moves) only when a person pedals and steers. It doesn't sense or decide by itself.
+3. Robot, or a very simple robot. A sensor notices a person, the controller decides to open, and a motor opens the doors. (Accept "automatic machine" with a good reason.)
+4. Machine. It follows instructions to work with numbers, but it doesn't sense the world or move. It's a kind of computer.
+5. Sensor → b; Controller → a; Moving parts → c.
+6. Example: "A robot is a machine that can sense, decide and act on its own." Any answer that includes all three ideas is correct.
+
+### Chapter 2 · Machine, Computer, Robot: Eish, What's the Difference?
+
+1. Machine. It's a lever that helps lift weight. It has no computer and doesn't sense.
+2. Computer. It follows instructions to work with numbers. It doesn't sense the world or do physical work.
+3. Robot. It senses the chair, its computer decides to turn, and its motors make it turn.
+4. Input.
+5. Process.
+6. Output.
+7. False. Many computers are hidden inside things like microwaves and cars, with no screen.
+8. True. A ramp is a simple machine that makes it easier to move things up a height.
+
+**Three Circles guide (for facilitators):**
+- DOES WORK only: wheelbarrow, bicycle, ramp
+- FOLLOWS INSTRUCTIONS only: calculator, TV remote
+- SENSES only: thermometer (a simple glass thermometer senses temperature but has no computer and does no work)
+- DOES WORK + SENSES: kettle that switches off by itself
+- DOES WORK + FOLLOWS INSTRUCTIONS: microwave (a basic one with a timer)
+- FOLLOWS INSTRUCTIONS + SENSES: cellphone (it can vibrate, but it doesn't do physical work in the world by itself)
+- ALL THREE (robots): automatic gate with a sensor, robot vacuum cleaner
+Accept other placements when the learner gives a sensible reason.
+
+### Chapter 3 · Robots in the Kitchen, Clinic and Kraal
+
+1. Remote-controlled.
+2. Autonomous.
+3. Robot helper (the surgeon decides; the robot steadies and scales the movements).
+4. Autonomous.
+5. operator
+6. able to work by itself, without a person controlling each step (any similar wording)
+7. Messages between Earth and Mars take minutes to travel, so the rover has to make some decisions straight away by itself, for example to avoid a rock.
+
+### Chapter 4 · Robots Do the 3 Ds: Dull, Dirty, Dangerous
+
+1. Dull (and it matters a lot if one is missed).
+2. Dirty (and can be dangerous for a person).
+3. Dangerous.
+4. Dangerous (people can't survive that deep).
+5. False. Robots don't get bored or tired.
+6. False. A robot can't understand feelings the way a person can.
+7. True.
+8. Any sensible reason, for example: something unexpected could happen that the robot wasn't planned for; a person needs to decide what is safe and right; the robot may break and need fixing.
+
+**Robot design (for facilitators):** look for a clear job, a sensible sense–decide–act plan and an honest weak spot. There's no single right answer. Praise designs that plan for surprises and include people.
+
+### Chapter 5 · Robot Senses: Sensors
+
+1. Motion sensor.
+2. Touch sensor.
+3. Distance sensor.
+4. Temperature sensor.
+5. False. The sensor notices and reports; the controller decides.
+6. True. For example, very high sounds or the warmth (infrared) from bodies.
+7. False. A light sensor only measures how bright it is, not why it changed.
+8. Sensors can be fooled when conditions change, so testing shows whether the robot will still work properly. (Any similar answer.)
+
+**Human Sensor game (for facilitators):** the key learning is that the Sensor reports and the Robot decides, and that a broken or fooled sensor leads to bad decisions even when the Robot "thinks" well. Keep the course soft and slow, and keep the Safety Spotter close.
+
+### Chapter 6 · The Robot Brain: Controllers
+
+1. Read the inputs → Check the rules → Send the outputs.
+2. Input.
+3. Rule.
+4. Output.
+5. False. It does exactly what the rule says, not what you meant.
+6. True.
+7. True.
+8. Otherwise the controller doesn't know what to do when nothing happens. It might freeze or do something unexpected. (Any similar answer.)
+
+**Be the Controller (for facilitators):** the key learning is that the body stays the same while the program changes the behaviour, and that missing rules cause problems. Watch for Controllers who "help" by guessing: gently point them back to the rule sheet.
+
+**Level Up, Gogo's smart security light:**
+| Motion | Light | Output |
+|---|---|---|
+| moving | dark | LIGHT ON |
+| moving | bright | LIGHT OFF |
+| still | dark | LIGHT OFF |
+| still | bright | LIGHT OFF |
+Only "moving + dark" switches the light on. For the extra challenge, the controller needs a **timer** (a clock) as an extra input.
+
+### Chapter 7 · Making Things Move: Actuators and Motors
+
+1. Actuator.
+2. Sensor.
+3. Controller.
+4. Actuator.
+5. servo motor
+6. liquid (oil or water); air
+7. False. Air squashes, so bubbles make the arm spongy and weaker.
+8. True.
+9. Water doesn't squash, so all of your push goes into moving the arm. Air squashes and wastes the push. (Any similar answer.)
+
+**Level Up (for facilitators):** small controller syringe → big arm syringe: the arm moves a shorter distance but pushes with more force. Big controller → small arm syringe: the arm moves further but with less force. A TLB needs force, so its engineers choose the setup that gives more force.
+
+### Chapter 8 · No Power, No Party: Energy and Batteries
+
+1. circuit
+2. positive (+)
+3. slowing down (limiting) the flow of electricity
+4. Safe.
+5. Not safe. It's a short circuit and can get very hot.
+6. Not safe. Coin and button batteries are not used in this book because they're very dangerous if swallowed.
+7. Safe.
+8. Any two from the checklist, in a sensible order, for example: check the LED is the right way round (long leg to +), then check for gaps or tape over the contacts, then check the batteries.
+
+**Paper circuit (for facilitators):** check every circuit before batteries go in. Look for foil touching across gaps and for the battery wires touching the same strip (a short circuit). If anything feels warm, remove the batteries straight away. Use only red, yellow or green LEDs with a resistor of about 100 Ω on 2 × AA (3 V).
