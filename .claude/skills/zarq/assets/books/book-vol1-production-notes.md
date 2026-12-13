@@ -313,7 +313,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 13.4 · Hawu! first traffic light.** A Victorian London street with horse carts and a tall gas-lamp traffic signal with arms, a policeman operating it. Historic, gentle; no explosion shown.
 - **IMG 13.5 · Kasi conversation strip.** Four panels at a town pedestrian crossing as described in section 4: Gogo's arm out stopping Lwazi; a taxi passing safely in its lane; then the green signal and the crew crossing; Tumi with a vetkoek.
 - **IMG 13.6 · Traffic light game.** A child holding up a red paper plate while a line of children freeze in funny poses; one child wobbling.
-- **IMG 13.7 · Human line follower (diagram art).** Top view of a curvy tape line with footprints zigzagging along its left edge; a small "sensor spot" circle in front of the toes.
+- **IMG 13.7 · Human line follower (diagram art).** Top view of a curvy tape line with footprints zigzagging along its right-hand edge; a small "sensor spot" circle in front of the toes.
 - **IMG 13.8 · Ending.** Chommie at the end of the tape line pushing against Ayanda's toolbox; the crew groaning "Eish"; Gogo at the door.
 
 ## Notes for review
@@ -324,3 +324,52 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - Forward references: Chapter 14 (obstacles and sensors together), Chapter 15 (debugging), Chapter 22 (alarms).
 - Build level: Cardboard Model then Simulation (paper flowchart alternative given).
 - Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 14 · Watch Out! Obstacles and Sensors Together
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 14.1 · Chapter opener.** Mam' Zola holds a small distance sensor with two round silver "eyes"; Tumi delighted that it looks like a face; Lwazi's hand up with a cheeky grin.
+- **IMG 14.2 · Sense–decide–act loop (diagram art).** A circle with three stops: an eye/sensor icon, a chip with a question diamond, a wheel. Inside: a small robot with a line sensor underneath and a distance sensor in front. Teal highlight.
+- **IMG 14.3 · Robots that dodge.** Spot drawings: robot vacuum stopping at the edge of a step with a small sensor shown underneath; car reversing with beep lines; warehouse robot stopping as a worker walks past.
+- **IMG 14.4 · Hawu! laser map.** A robot vacuum with a small spinning tower, faint lines spreading out across a lounge, and a simple floor map appearing as a thought bubble.
+- **IMG 14.5 · Kasi conversation strip.** Four panels in Aunt Mpho's lounge as described in section 4. Aunt Mpho at home in casual clothes; a generic round robot vacuum (no brand); Tumi lying on the floor; the vacuum tapping his shoulder.
+- **IMG 14.6 · Obstacle course.** Four-person groups: a Robot with eyes closed, a Line Sensor kneeling and pointing at the tape, a Distance Sensor calling "CLOSE!", a Safety Spotter beside them.
+- **IMG 14.7 · Eish! corner spin.** Lwazi spinning in a corner with dizzy swirl lines; Naledi holding her head.
+- **IMG 14.8 · Ending.** Chommie wandering across the hall away from the line; Lwazi studying the program card closely, the others looking at him in surprise.
+
+## Notes for review
+- Fact checks before print: robot vacuum cliff sensors (downward infrared sensors); lidar towers on some robot vacuums for mapping; robotic mowers stopping blades when lifted (lift sensors); warehouse robots stopping for people. The right-hand (wall-follower) rule works for simply connected mazes and can loop forever around a free-standing wall.
+- The distance sensor in the story is described as ultrasonic (sound echo), matching Chapter 5; no kit or model named.
+- Forward references: Chapter 15 (debugging; Lwazi becomes Doctor Debug), Chapter 19 (programming a real robot).
+- Build level: Cardboard Model then Simulation.
+- Estimated class time: one 90-minute session.
+
+---
+
+## Chapter 15 · Eish, It's Broken! Becoming a Debugger
+
+### Illustration briefs
+
+Use the character "Look" lines from the book bible word for word, plus: "flat vector children's book illustration, light paper texture, warm natural light, South African setting".
+
+- **IMG 15.1 · Chapter opener.** Lwazi proudly placing a wobbly cardboard sign "DOCTOR IS IN" next to Chommie; Tumi puzzled; Naledi smiling while rolling her eyes.
+- **IMG 15.2 · The Eish Loop (diagram art).** The six-step circle icon at full size: Predict (thought bubble), Build (hands with cardboard), Test (play button), Eish! (exclamation burst), Fix (spanner), Explain (speech bubble). Teal ring with a Sunrise Yellow "Eish!" step.
+- **IMG 15.3 · Hawu! the moth.** An open 1940s logbook with a real moth taped to the page and handwritten notes; old computer panels with valves in the background. No real names.
+- **IMG 15.4 · Kasi conversation strip.** Four panels in Mr Dube's spaza shop as described in section 4: a generic card machine with an error beep, a queue of customers, Ayanda pointing at the unplugged cable, the queue cheering.
+- **IMG 15.5 · Bug hunt.** Pairs at tables with bug cards, red pencils and paper grids; one pair has a small "DOCTOR IS IN" sign.
+- **IMG 15.6 · Eish! Ayanda's step three.** Ayanda frowning at a program card with step three crossed out several times; Lwazi pulling up a chair beside her, gentle and kind.
+- **IMG 15.7 · Ending.** Chommie rolling around the toolbox and back onto the black line; the crew mid-cheer, Tumi running, Naledi hugging Ayanda; Lwazi standing straight beside his sign.
+- **IMG 15.8 · Part 5 badge.** Round passport badge: a magnifying glass over a tiny bug next to a loop arrow and an if-diamond, with "DEBUGGER" and "PART 5" lettering, Glacier Teal accent.
+
+## Notes for review
+- Fact checks before print: the 1947 moth found in the Harvard Mark II computer and taped into the logbook with the note "First actual case of bug being found" (the logbook is held by the Smithsonian); the word "bug" for technical faults is older (used in the 1800s, including by Edison). Text says this so it doesn't claim the moth invented the word.
+- Character arcs: Lwazi becomes "Doctor Debug" (bible: by Chapter 15) and Ayanda learns to share ideas before they're perfect (bible: her growth). Both happen here; later chapters can build on them.
+- Bug card 7 links to the hardware/software words.
+- Forward references: Part 6 (Chapters 16–19), Chapter 27 (Build, Test, Eish, Repeat).
+- Build level: Cardboard Model (unplugged).
+- Estimated class time: one 60–90 minute session.

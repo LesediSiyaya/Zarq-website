@@ -4,7 +4,7 @@
 
 ZARQ Young Inventors · Volume 1
 
-Review draft · 13 of 28 chapters compiled
+Review draft · 15 of 28 chapters compiled
 
 ---
 
@@ -23,6 +23,8 @@ Review draft · 13 of 28 chapters compiled
 11. Spot the Pattern, Save the Steps
 12. Again and Again: Loops
 13. If This, Then That: Conditions
+14. Watch Out! Obstacles and Sensors Together
+15. Eish, It's Broken! Becoming a Debugger
 
 ---
 
@@ -3222,6 +3224,529 @@ Ayanda looked at Chommie, then at her toolbox. "It needs a second sensor. One th
 
 ---
 
+## Chapter 14 · Watch Out! Obstacles and Sensors Together
+
+> **Part 5 · Teach Your Robot to Make Decisions**
+> Build level: [Cardboard Model] → [Simulation]
+> In this chapter you will:
+> - put sense, decide and act together in one loop
+> - give a robot two sensors and two jobs
+> - run an obstacle course with a "sensor" partner
+> - solve a maze with one simple rule
+
+---
+
+### 1. Chommie gets a second eye
+
+Mam' Zola opened a small bag and took out a new part. It had two round silver "eyes" side by side on a little board.
+
+"Yoh, it's got a face!" said Tumi.
+
+"It's a **distance sensor**," said Ayanda, who had read ahead. "One side sends out a sound that's too high for us to hear. The other side listens for the echo. Like the bat in Chapter 5."
+
+"So now Chommie has two sensors," said Naledi. "One looking down at the line, and one looking ahead."
+
+"And one brain to listen to both," said Mam' Zola. "That's today's puzzle. What should Chommie do when the line says *go* but the distance sensor says *something's in the way*?"
+
+Lwazi raised his hand. "Crash bravely?"
+
+"Try again," said everyone.
+
+---
+
+### 2. Meet the big idea: the sense–decide–act loop
+
+You've met all the pieces. Now we put them together.
+
+Every robot that moves safely runs a loop like this, again and again, many times a second:
+
+> **Repeat forever:**
+> 1. **Sense:** read all the sensors.
+> 2. **Decide:** check the conditions, in order of importance.
+> 3. **Act:** send the outputs to the motors, lights or speaker.
+
+This is called the **sense–decide–act loop** (some engineers call it the *sense–think–act* loop). Because it repeats so fast, a robot can react to things that change, like a person stepping in front of it.
+
+### Two sensors, one decision
+When a robot has more than one sensor, the controller must decide **which one matters most right now**. Safety comes first:
+
+> **Repeat forever:**
+> **If** something is close in front, **then** stop and turn.
+> **Else if** the line sensor sees dark, **then** move forward and turn a little right.
+> **Else** move forward and turn a little left.
+
+The obstacle question comes **first**. If something is in the way, the robot doesn't even bother with the line until the way is clear.
+
+---
+
+### 3. Real life: robots that dodge
+
+- **Robot vacuums** use bump sensors and other sensors to avoid walls, furniture and stairs. Some have "cliff sensors" underneath that notice when the floor drops away, so they don't fall down steps.
+- **Reversing sensors** in cars beep faster as the car gets closer to something. Some cars can even brake by themselves.
+- **Warehouse robots** use sensors to stop if a person walks into their path.
+- **Lawnmower robots** turn back at the boundary wire and stop their blades if they are lifted up.
+- **Self-driving test cars** use many sensors at once: cameras, radar and laser sensors. Their controllers combine all the information to decide what to do.
+
+> **Hawu! Fun Fact**
+> Some robot vacuums have a small spinning tower on top that shines an invisible laser around the room many times a second. By timing the reflections, the robot builds a map of the room, so it knows where it's been and where it still needs to clean.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Naledi's Aunt Mpho has a new robot vacuum. It hums across her lounge floor. The crew sits on the couch with their feet up.*
+
+**Aunt Mpho:** Watch it go around the coffee table. It never bumps the same leg twice.
+
+*Panel 2. The vacuum rolls towards the edge of the step down to the kitchen. It stops just at the edge and turns.*
+
+**Lwazi:** Hawu! It saw the step!
+
+**Ayanda:** There must be a sensor underneath, looking down. If the floor disappears, then stop.
+
+*Panel 3. Tumi lies on the floor in its path, giggling.*
+
+**Tumi:** Will it eat me?
+
+**Aunt Mpho:** It will bump you very gently and go around. You're just another obstacle, Tumi.
+
+*Panel 4. The vacuum taps Tumi's shoulder, turns and rolls away.*
+
+**Tumi** *(offended)*: It didn't even say sorry.
+
+**Naledi:** It doesn't have a sorry sensor.
+
+---
+
+### 5. Let's try it
+
+### Part A: Obstacle course with a sensor partner [Cardboard Model]
+
+This builds on the Human Sensor game from Chapter 5, but now the Robot follows a **written program**, just like a real controller.
+
+**What you need:** a clear space, soft obstacles (cushions, boxes, bags), a tape "line" on the floor that weaves between them, a blindfold (optional), and groups of four: **Robot**, **Line Sensor**, **Distance Sensor** and **Safety Spotter**.
+
+> **Safety:** Move slowly. The Safety Spotter stays beside the Robot and can call "FREEZE!" at any time. Robots can walk, roll or move a toy car on a table.
+
+**The program (stick it on the wall):**
+> **Repeat forever:**
+> **If** the Distance Sensor says "CLOSE!", **then** stop, turn right on the spot, and step forward once.
+> **Else if** the Line Sensor says "DARK", **then** step forward and turn a little right.
+> **Else** step forward and turn a little left.
+
+1. The Robot closes their eyes and stands at the start of the line.
+2. The **Line Sensor** watches the floor just in front of the Robot's feet and says "DARK" or "BRIGHT" before every step.
+3. The **Distance Sensor** watches ahead and says "CLOSE!" if an obstacle is within one step.
+4. The Robot follows the program exactly, one step at a time.
+5. Run the course. Then put an obstacle right **on** the line. What does the Robot do?
+6. Swap jobs. Then try changing the program so the robot gets back to the line after going around an obstacle.
+
+### Part B: Avoider in a simulator [Simulation]
+In your club's block-coding website or app:
+1. Make a sprite or robot move forward in a **forever** loop.
+2. Draw a few "walls" (coloured shapes) on the stage.
+3. Add: **if** touching the wall colour, **then** turn 90° (or back up and turn).
+4. Run it. Does it get stuck anywhere? Try turning a different amount.
+
+> **Starter (Tumi's version)**
+> Play *Bumper Cars, Robot Style.*
+> Everyone walks slowly around the room with arms held out in front like bumpers. **If** your bumper touches something, **then** stop, say "beep!", turn and walk again. No running, no pushing!
+
+---
+
+### 6. Think about it
+
+1. Why does the obstacle question come **before** the line question in the program?
+2. What happened when an obstacle was right on the line? How could you fix the program?
+3. Aunt Mpho's vacuum stops at the step. Which sensor do you think does that, and where is it?
+4. Tumi said the vacuum didn't say sorry. Should robots that work around people be polite? How could a robot show that it noticed someone?
+
+---
+
+### 7. Eish, something went wrong!
+
+**Mistake 1: stuck in the corner.**
+Lwazi was the Robot. His program said: *if close, then turn right.* He walked into a corner. Wall in front: turn right. Wall in front again: turn right. Wall in front again…
+
+He turned around and around in the corner until Naledi was dizzy just watching.
+
+"Lwazi, you're stuck in a loop!"
+
+"I'm following the program!" said Lwazi, still spinning.
+
+**What went wrong?** In a corner, turning right only a little brings the robot straight back to a wall. Turning the same small amount, the same way, every time, can trap a robot.
+
+**How to fix it:** Turn **further** (for example, a half turn), or **back up** a step before turning, or sometimes turn left and sometimes right.
+
+**Mistake 2: too fast to notice.**
+Naledi made her Robot take big, fast steps to win. The Distance Sensor shouted "CLOSE!", but by then the Robot was already in the cushions.
+
+**What went wrong?** The robot moved further between checks than its sensor could see. In real robots, the controller must check the sensors often enough for the speed it's going.
+
+**How to fix it:** Go slower, take smaller steps, or check the sensors more often.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**The right-hand rule maze.**
+There's a famous rule for getting out of many mazes:
+> **Keep your right hand on the wall, and keep walking.**
+
+1. Draw a maze on squared paper (or build one with books and boxes on the floor). Keep all the walls joined to the outside edge.
+2. Write the rule as a robot program with conditions. *(Hint: you'll need to ask: Is there a wall on my right? Is there a wall in front?)*
+3. Test it with a bottle cap or a person. Does it reach the exit?
+4. Now build a maze with a wall in the middle that **isn't** joined to anything (an "island"). Start next to the island. Does the rule still work? Why or why not?
+
+---
+
+### 9. Quick recap
+
+- Safe robots run a **sense–decide–act loop**, again and again, many times a second.
+- With **two or more sensors**, the controller must decide which matters most. **Safety first.**
+- Put the most important condition **first** in the program.
+- Robots can get **stuck** if they always react the same way. Plan for corners.
+- A robot must check its sensors **often enough** for how fast it moves.
+
+---
+
+### 10. Check your understanding
+
+**A. Put the loop in order.**
+1. Act · Sense · Decide
+
+**B. Which should come first in the program? Why?**
+2. "If the line is dark, then turn right" or "If something is close, then stop"?
+
+**C. True or false?**
+3. A robot only needs to check its sensors once, at the start.
+4. A robot vacuum can use a sensor underneath to notice a step.
+5. Turning the same small amount every time can make a robot get stuck in a corner.
+
+**D. Think and explain.**
+6. Why must a fast robot check its sensors more often than a slow one?
+
+> **Teach it back**
+> Play *Bumper Cars, Robot Style* with someone at home (slowly!). Then explain the sense–decide–act loop. Colour in your Chapter 14 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **sense–decide–act loop** | The loop a robot repeats: read the sensors, choose what to do, then do it. |
+| **obstacle** | Something in the way. |
+| **distance sensor** | A sensor that measures how far away something is. |
+| **priority** | Which thing is most important and must come first. |
+| **maze** | A puzzle of paths and walls with a way out. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+With its new distance sensor fitted and the new program loaded, Chommie rolled along the black tape. Wiggle right, wiggle left. Mam' Zola placed Ayanda's toolbox on the line.
+
+Chommie's distance sensor noticed it. Chommie stopped. Turned. Rolled forward. Then wandered off across the hall floor, nowhere near the line.
+
+"It didn't crash!" said Tumi.
+
+"But it's lost," said Naledi. "It went around and never came back to the line."
+
+Lwazi looked at the program. He looked at Chommie. He looked at the program again, his eyes moving slowly down each line.
+
+"I think," he said, "it's because after it turns, nothing tells it to turn *back*. Step three needs another step."
+
+Everyone stared at him.
+
+"What?" said Lwazi. "I've made enough mistakes this year. I know what they look like."
+
+Mam' Zola smiled. "Next week, Lwazi. Next week is your week."
+
+---
+
+## Chapter 15 · Eish, It's Broken! Becoming a Debugger
+
+> **Part 5 · Teach Your Robot to Make Decisions**
+> Build level: [Cardboard Model]
+> In this chapter you will:
+> - learn that bugs are normal, and how to find them
+> - use the Eish Loop to test and fix step by step
+> - meet the most common kinds of bugs
+> - go on a bug hunt with broken programs
+
+---
+
+### 1. Lwazi's week
+
+Lwazi arrived early again. This time he had brought a cardboard sign. It said, in big wobbly letters: **DOCTOR IS IN.**
+
+"What doctor?" asked Tumi.
+
+"Doctor Debug," said Lwazi, and pointed at himself.
+
+Naledi rolled her eyes, but she was smiling. "Since when?"
+
+"Since I realised something," said Lwazi. "Every week, I make the most mistakes. The robot crashes, the dance never stops, the sandwich has a whole jar of jam on it. And every week, I'm the one who has to work out what went wrong."
+
+He put the sign on the table next to Chommie.
+
+"So I've had the most practice," he said. "Bring me your broken programs."
+
+Mam' Zola laughed. "Then let's open the clinic."
+
+---
+
+### 2. Meet the big idea: bugs are normal
+
+A **bug** is a mistake in a program or a design that makes it do something you didn't want. **Debugging** means finding and fixing bugs.
+
+Here's a secret: **every programmer makes bugs.** Beginners, experts, people who build rockets. The difference is that good programmers have a plan for finding them.
+
+### The Eish Loop
+Every build in this book follows the same six steps. Now you know why:
+
+1. **Predict:** What do I think will happen?
+2. **Build:** Make it or write it.
+3. **Test:** Try it. Watch carefully.
+4. **Eish!** Something went wrong. That's normal!
+5. **Fix:** Find the bug and change *one thing*.
+6. **Explain:** What was wrong? How did I fix it? What did I learn?
+
+Then go round again: predict, build, test…
+
+### Doctor Debug's rules
+- **Stay calm.** Getting angry doesn't find bugs.
+- **Read the program slowly**, step by step, and act it out in your head.
+- **Find where it goes wrong.** Did the first step work? The second? Find the first step that's wrong.
+- **Change one thing at a time,** then test again. If you change five things at once, you won't know which one fixed it, or which one made it worse.
+- **Explain it to someone else** (or to a toy, or to Chommie!). Saying it out loud often helps you spot the bug yourself.
+
+---
+
+### 3. Real life: the most common bugs
+
+| Kind of bug | What it looks like | Example |
+|---|---|---|
+| **Wrong order** | Steps are there but in the wrong sequence | "Spread the jam" before "open the jar" (Chapter 9) |
+| **Missing step** | Something important is left out | No instruction to stop (Chapter 9) |
+| **Wrong number** | A count is too big or too small | 5 forwards instead of 4 in a loop (Chapter 12) |
+| **Wrong direction** | Left and right mixed up | Thinking from your own view, not the robot's (Chapter 10) |
+| **Never-ending loop** | A loop that never stops | The forever dance (Chapter 12) |
+| **Missing else** | The robot doesn't know what to do when the answer is "no" | The robot under the table (Chapter 13) |
+| **Wrong order of conditions** | A less important question is checked first | Line before obstacle (Chapter 14) |
+| **Hardware bug** | The program is fine, but a part isn't | A loose wire, a flat battery, a dirty sensor |
+
+> **Hawu! Fun Fact**
+> In 1947, engineers working on an early computer found a real moth stuck inside it, causing a problem. They taped the moth into their logbook with a note: "First actual case of bug being found." Engineers already used the word "bug" for problems before then, but this moth made the story famous.
+
+---
+
+### 4. Kasi conversation
+
+*Panel 1. Mr Dube's shop. His card machine beeps an error. A queue is forming. He looks stressed.*
+
+**Mr Dube:** Eish! This machine. It worked this morning!
+
+*Panel 2. Lwazi steps forward, standing tall.*
+
+**Lwazi:** Doctor Debug, at your service. What changed since this morning?
+
+**Mr Dube:** Nothing! …Well, I moved it to the other side of the counter.
+
+*Panel 3. Ayanda points at the plug lying on the floor behind the counter.*
+
+**Ayanda:** Is that its charging cable?
+
+**Mr Dube:** Hawu. It came out when I moved it. The battery is finished.
+
+*Panel 4. Mr Dube plugs it back in. The machine beeps happily. The queue cheers.*
+
+**Mr Dube:** Doctor Debug! What do I owe you?
+
+**Lwazi:** One cool drink. And remember: always ask *what changed?*
+
+**Naledi:** And always check the plug first.
+
+---
+
+### 5. Let's try it: the bug hunt
+
+### What you need
+- **Bug cards** (below), copied or written out
+- Your floor grid and arrow cards from Chapter 10, or paper grids and bottle caps
+- A red pen or pencil for marking bugs
+- A "DOCTOR IS IN" sign for each group (optional, but fun)
+
+### Steps
+1. Work in pairs. Take one bug card.
+2. **Predict:** read the goal and the program. What *should* happen?
+3. **Test:** act out the program exactly, on the grid or with your fingers.
+4. **Eish!** Find the **first** step where it goes wrong. Circle it in red.
+5. **Fix:** change **one thing**. Test again.
+6. **Explain:** write what kind of bug it was (use the table in section 3).
+7. Swap cards with another pair.
+
+### Bug cards
+
+**Bug card 1.** *Goal:* The robot starts in A5 (bottom-left) facing up. It should reach A1 (top-left) and stop.
+> Repeat 5 times: ⬆
+
+**Bug card 2.** *Goal:* Make a cup of tea.
+> 1. Pour the boiling water into the cup. 2. Switch on the kettle. 3. Put a teabag in the cup. 4. Fill the kettle with water.
+
+**Bug card 3.** *Goal:* A robot should stop when it bumps something, and move forward otherwise.
+> Repeat forever: If bumper pressed, then stop.
+
+**Bug card 4.** *Goal:* A night light should switch on when it's dark.
+> Repeat forever: If dark, then light off. Else, light on.
+
+**Bug card 5.** *Goal:* The robot starts in A5 facing up. It should walk to E5 (bottom-right).
+> ↰ ⬆ ⬆ ⬆ ⬆
+
+**Bug card 6.** *Goal:* Clap 3 times, then bow.
+> Repeat forever: clap. Then bow.
+
+**Bug card 7 (hardware).** *Goal:* Chommie should follow the line. The program has been checked by three people and it's correct. But Chommie just spins in circles.
+> What could be wrong? List three things you'd check.
+
+> **Starter (Tumi's version)**
+> Play *Spot the Silly Step.*
+> A grown-up gives instructions for something everyone knows, like getting ready for bed. One step is silly or in the wrong place: *"Put on your pyjamas, take off your shoes, take off your pyjamas, brush your teeth…"*
+> Shout **"BUG!"** when you hear it, and say how to fix it.
+
+---
+
+### 6. Think about it
+
+1. Why is it important to change only **one thing** at a time when debugging?
+2. Which bug card was the hardest? What made it hard?
+3. Mr Dube's machine problem wasn't in the program at all. Why is it good to check simple things first?
+4. How did Lwazi change from Chapter 1 to now? What does that tell you about making mistakes?
+
+---
+
+### 7. Eish, something went wrong!
+
+**The mistake:** this time, it wasn't Lwazi's. It was Ayanda's.
+
+Ayanda was helping fix Chommie's program from last week. She was sure the problem was in step three. She changed step three. Chommie still got lost. She changed step three again. Still lost. She changed it a third time.
+
+"Let's check step three again," she said quietly, for the fourth time.
+
+Lwazi pulled his chair next to hers. "Can I ask the doctor question?"
+
+Ayanda nodded.
+
+"Did you check step one?"
+
+She hadn't. Step one was fine. Step two was fine. Step three was fine. But at the very end of the program, there was no instruction to turn back towards the line. The bug was in the step that **wasn't there**.
+
+**What went wrong?** Ayanda was so sure where the bug was that she only looked in one place.
+
+**How to fix your thinking:**
+- Don't decide where the bug is before you test. Start at the **beginning** and check every step.
+- Remember: sometimes the bug is a step that's **missing**.
+- Ask someone else to look. A fresh pair of eyes helps, even for clever people.
+
+"Thank you, Doctor," said Ayanda. And for the first time, she didn't keep her idea to herself until it was perfect. She shared it, half-finished, with the whole crew.
+
+---
+
+### 8. Challenge accepted! [Level Up]
+
+**Make a bug card for someone else.**
+1. Write a short program (5–8 steps) that does something useful: a grid route, a recipe, a dance, a robot rule.
+2. Test it to make sure it works.
+3. Now hide **one** bug in it. Choose a kind from the table in section 3.
+4. Swap with a partner. Time how long it takes them to find and fix your bug.
+5. **Extra challenge:** hide **two** bugs of different kinds. Does your partner find both? Which one was harder to spot, and why?
+
+---
+
+### 9. Quick recap
+
+- A **bug** is a mistake that makes a program or design do the wrong thing. **Debugging** is finding and fixing it.
+- **Everyone makes bugs.** Good programmers have a plan for finding them.
+- Use the **Eish Loop:** Predict → Build → Test → Eish! → Fix → Explain.
+- Start at the beginning. Find the **first** wrong step. **Change one thing at a time.**
+- Check simple things first (power, plugs, wires), and ask **what changed?**
+- Sometimes the bug is a step that's **missing**.
+
+---
+
+### 10. Check your understanding
+
+**A. Put the Eish Loop in order.**
+1. Fix · Test · Predict · Explain · Build · Eish!
+
+**B. What kind of bug is it?** (Use the table in section 3.)
+2. A robot turns left when it should turn right.
+3. A loop repeats 6 times when it should repeat 5.
+4. A program has no instruction to stop.
+
+**C. True or false?**
+5. Expert programmers never make bugs.
+6. When debugging, it's best to change lots of things at once to save time.
+7. Sometimes a problem is in the hardware, not the program.
+
+**D. Think and explain.**
+8. Why is asking "What changed?" a good debugging question?
+
+> **Teach it back**
+> Play *Spot the Silly Step* with someone at home. Then teach them the six steps of the Eish Loop. Colour in your Chapter 15 stamp in your Inventor Passport.
+
+---
+
+### 11. New words, no stress
+
+| Word | What it means |
+|---|---|
+| **bug** | A mistake in a program or design. |
+| **debug** | To find and fix mistakes. |
+| **predict** | To say what you think will happen before you test. |
+| **test** | To try something out to see if it works. |
+| **hardware** | The physical parts of a robot or computer, like wires, motors and sensors. |
+| **software** | The programs and instructions that tell hardware what to do. |
+
+Sesotho and isiXhosa words to be added by first-language reviewers.
+
+---
+
+### Ending
+
+With the missing step added, Chommie rolled along the line, met the toolbox, stopped, turned, went around it, turned back and found the line again.
+
+The crew was silent for one second. Then the hall exploded with cheering. Tumi ran a lap. Naledi hugged Ayanda. Mam' Zola clapped slowly, the way she only did when something was truly earned.
+
+Lwazi stood very straight next to his sign.
+
+"Doctor Debug," said Naledi, and bowed. "Okay. You've earned it."
+
+From then on, nobody called him anything else when something broke.
+
+Mam' Zola put Chommie back in its box. "You've taught Chommie to sense, decide and act. You can find and fix your own mistakes. You're ready for the big one."
+
+"What big one?" asked Tumi.
+
+"Part 6," said Mam' Zola. "You're going to design and build your *own* robots."
+
+---
+
+### Sharp sharp! Part 5 complete
+
+You've finished **Part 5: Teach Your Robot to Make Decisions**. You can now:
+- use **loops** to repeat instructions
+- use **if… then… else** to help a robot choose
+- put sensors together in a **sense–decide–act loop**, safety first
+- find and fix bugs with the **Eish Loop**
+
+Colour in your **Part 5 badge** in your Inventor Passport. You're officially a debugger. Doctor Debug would be proud.
+
+---
+
 ## Answer key
 
 ### Chapter 1 · Yoh! What Even Is a Robot?
@@ -3401,6 +3926,39 @@ Only "moving + dark" switches the light on. For the extra challenge, the control
 7. False. Test both the "yes" and "no" paths.
 8. For example: If it is hot, then switch the fan on, else switch the fan off.
 
-**Part B (for facilitators):** the walker follows one edge of the tape, not the middle. Turning a little right on dark and a little left on bright makes them zigzag along the left edge of the line. Real single-sensor line followers work this way. Walkers who look up at the line ahead are "cheating" with extra sensors (their eyes!), which is a nice discussion point.
+**Part B (for facilitators):** the walker follows one edge of the tape, not the middle. Turning a little right on dark and a little left on bright makes them zigzag along the right-hand edge of the line (the tape stays on their left). Real single-sensor line followers work this way. Walkers who look up at the line ahead are "cheating" with extra sensors (their eyes!), which is a nice discussion point.
 
 **Level Up:** one good answer is: Repeat forever: if the soil is dry, then (if it's dark, then open the tap, else close the tap), else close the tap. A soil sensor already handles rain, because rain makes the soil wet. Either question can go first in this case, but a good reason should be given; many learners will choose "Is the soil dry?" first because there's no point checking the time if the soil is wet.
+
+### Chapter 14 · Watch Out! Obstacles and Sensors Together
+
+1. Sense → Decide → Act (then repeat).
+2. "If something is close, then stop" should come first, because safety matters most. If there's an obstacle, the robot should deal with it before following the line.
+3. False. It must keep checking, again and again.
+4. True (often called a cliff sensor).
+5. True.
+6. A fast robot travels further between checks. If it doesn't check often enough, it can hit something before it notices. (Any similar answer.)
+
+**Part A (for facilitators):** when an obstacle sits on the line, the program in the book turns the robot away but doesn't bring it back. That's on purpose: it sets up Chapter 15. Groups who fix it (for example by adding "then turn left and step forward until the Line Sensor says DARK") deserve praise.
+
+**Level Up:** the right-hand rule works in any maze where all the walls are connected to the outside edge. If the robot starts next to an "island" wall that isn't connected, it can walk around the island forever. (This is a nice link to forever loops.)
+
+### Chapter 15 · Eish, It's Broken! Becoming a Debugger
+
+1. Predict → Build → Test → Eish! → Fix → Explain.
+2. Wrong direction.
+3. Wrong number.
+4. Missing step.
+5. False. Everyone makes bugs.
+6. False. Change one thing at a time, so you know what fixed it.
+7. True.
+8. If something worked before and now doesn't, the change is often where the bug is. (Any similar answer.)
+
+**Bug cards (for facilitators):**
+1. Wrong number: from A5 to A1 is 4 moves, not 5. Fix: repeat 4 times.
+2. Wrong order: fill the kettle → switch on the kettle → put a teabag in the cup → pour the boiling water (the teabag step can also come first).
+3. Missing else: add "else, move forward".
+4. Wrong way round (swapped then and else): if dark, then light **on**; else, light **off**.
+5. Wrong direction: from A5 facing up, turn **right** (↱) to face E, then ⬆ ⬆ ⬆ ⬆.
+6. Never-ending loop: use "repeat 3 times: clap", then bow.
+7. Hardware: for example, one motor not connected or wired backwards, a loose wheel, flat or wrongly inserted batteries, a dirty or loose sensor.

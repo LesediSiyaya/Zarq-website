@@ -272,7 +272,7 @@ Ayanda looked at Chommie, then at her toolbox. "It needs a second sensor. One th
 7. False. Test both the "yes" and "no" paths.
 8. For example: If it is hot, then switch the fan on, else switch the fan off.
 
-**Part B (for facilitators):** the walker follows one edge of the tape, not the middle. Turning a little right on dark and a little left on bright makes them zigzag along the left edge of the line. Real single-sensor line followers work this way. Walkers who look up at the line ahead are "cheating" with extra sensors (their eyes!), which is a nice discussion point.
+**Part B (for facilitators):** the walker follows one edge of the tape, not the middle. Turning a little right on dark and a little left on bright makes them zigzag along the right-hand edge of the line (the tape stays on their left). Real single-sensor line followers work this way. Walkers who look up at the line ahead are "cheating" with extra sensors (their eyes!), which is a nice discussion point.
 
 **Level Up:** one good answer is: Repeat forever: if the soil is dry, then (if it's dark, then open the tap, else close the tap), else close the tap. A soil sensor already handles rain, because rain makes the soil wet. Either question can go first in this case, but a good reason should be given; many learners will choose "Is the soil dry?" first because there's no point checking the time if the soil is wet.
 
@@ -288,7 +288,7 @@ Use the character "Look" lines from the book bible word for word, plus: "flat ve
 - **IMG 13.4 · Hawu! first traffic light.** A Victorian London street with horse carts and a tall gas-lamp traffic signal with arms, a policeman operating it. Historic, gentle; no explosion shown.
 - **IMG 13.5 · Kasi conversation strip.** Four panels at a town pedestrian crossing as described in section 4: Gogo's arm out stopping Lwazi; a taxi passing safely in its lane; then the green signal and the crew crossing; Tumi with a vetkoek.
 - **IMG 13.6 · Traffic light game.** A child holding up a red paper plate while a line of children freeze in funny poses; one child wobbling.
-- **IMG 13.7 · Human line follower (diagram art).** Top view of a curvy tape line with footprints zigzagging along its left edge; a small "sensor spot" circle in front of the toes.
+- **IMG 13.7 · Human line follower (diagram art).** Top view of a curvy tape line with footprints zigzagging along its right-hand edge; a small "sensor spot" circle in front of the toes.
 - **IMG 13.8 · Ending.** Chommie at the end of the tape line pushing against Ayanda's toolbox; the crew groaning "Eish"; Gogo at the door.
 
 ## Notes for review
