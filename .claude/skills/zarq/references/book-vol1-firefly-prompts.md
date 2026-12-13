@@ -98,6 +98,10 @@ Front view only plus three expressions; **3:2 landscape**.
 |---|---|---|
 | V1-A1-storeroom-v2 | Inside a small, dusty storeroom … goT | Approved as style reference (13 Dec 2026). Chommie, crew and hands checked at full size. **To do later:** remove the words "Community Hall", "Old Chairs" and "Hall Supplies" with Generative fill. |
 | V1-A2-eishloop | Simple clean line diagram six ro … YJK | Approved. Predict sits at the top; steps run clockwise. |
+| V1-B5-chommie-found | Character reference sheet of a s … t0g | Approved. One box, no arms, screen off, empty sensor hole. The "FRONT/SIDE/BACK VIEW" labels are fine on a reference sheet (not printed in the book). |
+| V1-B6-chommie-sensor | … INv | Approved. Light sensor taped beside the button. |
+| V1-B7-chommie-on | … aKV | Approved. Teal screen face, sensor, AA holder on the back. The button is a little redder than rose; match it to rose in layout. |
+| V1-B7-chommie-screens | … n4W | Approved **for the five screen faces only**. The body differs (power symbol on the button, no sensor), so don't use it as a body reference. |
 
 Rejected: the first storeroom (Chommie had an arm), the Eish Loop version BNu (loop starts at Explain), and "Create a cartoon illustration…" (readable signs, humanoid robot, Ayanda without her wheelchair).
 
