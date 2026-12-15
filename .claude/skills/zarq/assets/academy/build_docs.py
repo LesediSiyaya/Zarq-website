@@ -24,13 +24,13 @@ EXTRA = """
 .val{font-size:10.5pt;padding:.6mm 0 1.6mm;min-height:6.2mm}
 .val.blank{min-height:6.2mm}
 .lt p{font-size:9.8pt;line-height:1.55;margin:0 0 3mm}
-.lt .to{font-size:9.8pt;line-height:1.5;margin:0 0 5mm}
+.lt .to{font-size:9.8pt;line-height:1.5;margin:0 0 3mm}
 .meta{display:flex;justify-content:space-between;font-family:GM;font-size:7.2pt;letter-spacing:.1em;text-transform:uppercase;color:#444;margin-bottom:5mm}
 ul.nx{margin:0 0 3mm 5mm;font-size:9.4pt;line-height:1.5}
 ul.nx li{margin-bottom:1.2mm}
-.sigblock{display:flex;gap:6mm;align-items:flex-end;margin-top:5mm}
+.sigblock{display:flex;gap:6mm;align-items:flex-end;margin-top:2mm}
 .sigblock .who{flex:1}
-.sigline{border-bottom:.6pt solid #111;height:13mm;width:70mm;margin-bottom:1.6mm}
+.sigline{border-bottom:.6pt solid #111;height:11mm;width:70mm;margin-bottom:1.6mm}
 .who .nm{font-family:IS;font-size:15pt;line-height:1.1}
 .who .ds{font-family:GM;font-size:7pt;letter-spacing:.12em;text-transform:uppercase;color:#444;margin-top:.8mm}
 
