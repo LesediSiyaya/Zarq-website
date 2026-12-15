@@ -221,7 +221,7 @@ def skills():
 </table>
 <div class="ex"><div class="eh">Example CV entry</div>
 <b>ZARQ Academy, Matatiele</b> · Youth technology programme · 2027<br>
-Completed hands-on training in coding and cybersecurity awareness, with mentorship from ZARQ facilitators. Built and presented a personal website (link). ZARQ certificate of completion, no. 2027-0000.</div>
+Completed hands-on training in coding and cybersecurity awareness, with mentorship from ZARQ facilitators. Built and presented a personal website (link). ZARQ certificate of completion, no. 273000123.</div>
 <p class="small">Only list what you have completed. If you are still busy with a course, write "in progress".</p>"""
     pages = [f'<section class="page"><div class="wmark">{seal(150, ring=False, uid="w")}</div>{p1}{foot2("Form ZA-08", 1, 2)}</section>',
              f'<section class="page">{p2}{foot2("Form ZA-08", 2, 2)}</section>']
